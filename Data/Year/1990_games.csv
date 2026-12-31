@@ -1,0 +1,64 @@
+"w_seed","w_team","w_score","l_seed","l_team","l_score","game_margin","w_digit","l_digit","digit_margin","round","year"
+1,"Connecticut",76,16,"Boston University",52,24,6,2,4,64,1990
+9,"California",65,8,"Indiana",63,2,5,3,2,64,1990
+5,"Clemson",49,12,"BYU",47,2,9,7,2,64,1990
+4,"La Salle",79,13,"Southern Miss",63,16,9,3,6,64,1990
+6,"St. John's",81,11,"Temple",65,16,1,5,6,64,1990
+3,"Duke",81,14,"Richmond",46,35,1,6,5,64,1990
+7,"UCLA",68,10,"UAB",56,12,8,6,2,64,1990
+2,"Kansas",79,15,"Robert Morris",71,8,9,1,8,64,1990
+1,"Oklahoma",77,16,"Towson State",68,9,7,8,9,64,1990
+8,"North Carolina",83,9,"SW Missouri State",70,13,3,0,3,64,1990
+12,"Dayton",88,5,"Illinois",86,2,8,6,2,64,1990
+4,"Arkansas",68,13,"Princeton",64,4,8,4,4,64,1990
+6,"Xavier",87,11,"Kansas State",79,8,7,9,8,64,1990
+3,"Georgetown",70,14,"Texas Southern",52,18,0,2,8,64,1990
+10,"Texas",100,7,"Georgia",88,12,0,8,2,64,1990
+2,"Purdue",75,15,"Northeast Louisiana",63,12,5,3,2,64,1990
+1,"Michigan State",75,16,"Murray State",71,4,5,1,4,64,1990
+9,"UC Santa Barbara",70,8,"Houston",66,4,0,6,4,64,1990
+5,"LSU",70,12,"Villanova",63,7,0,3,7,64,1990
+4,"Georgia Tech",99,13,"East Tennessee State",83,16,9,3,6,64,1990
+6,"Minnesota",64,11,"UTEP",61,3,4,1,3,64,1990
+14,"Northern Iowa",74,3,"Missouri",71,3,4,1,3,64,1990
+7,"Virginia",75,10,"Notre Dame",67,8,5,7,8,64,1990
+2,"Syracuse",70,15,"Coppin State",48,22,0,8,2,64,1990
+1,"UNLV",102,16,"Arkansas–Little Rock",72,30,2,2,0,64,1990
+8,"Ohio State",84,9,"Providence",83,1,4,3,1,64,1990
+12,"Ball State",54,5,"Oregon State",53,1,4,3,1,64,1990
+4,"Louisville",78,13,"Idaho",59,19,8,9,9,64,1990
+11,"Loyola Marymount",111,6,"New Mexico State",92,19,1,2,9,64,1990
+3,"Michigan",76,14,"Illinois State",70,6,6,0,6,64,1990
+7,"Alabama",71,10,"Colorado State",54,17,1,4,7,64,1990
+2,"Arizona",79,15,"South Florida",67,12,9,7,2,64,1990
+1,"Connecticut",74,9,"California",54,20,4,4,0,32,1990
+5,"Clemson",79,4,"La Salle",75,4,9,5,4,32,1990
+3,"Duke",76,6,"St. John's",72,4,6,2,4,32,1990
+7,"UCLA",71,2,"Kansas",70,1,1,0,1,32,1990
+8,"North Carolina",79,1,"Oklahoma",77,2,9,7,2,32,1990
+4,"Arkansas",86,12,"Dayton",84,2,6,4,2,32,1990
+6,"Xavier",74,3,"Georgetown",71,3,4,1,3,32,1990
+10,"Texas",73,2,"Purdue",72,1,3,2,1,32,1990
+1,"Michigan State",62,9,"UC Santa Barbara",58,4,2,8,4,32,1990
+4,"Georgia Tech",94,5,"LSU",91,3,4,1,3,32,1990
+6,"Minnesota",81,14,"Northern Iowa",78,3,1,8,3,32,1990
+2,"Syracuse",63,7,"Virginia",61,2,3,1,2,32,1990
+1,"UNLV",76,8,"Ohio State",65,11,6,5,1,32,1990
+12,"Ball State",62,4,"Louisville",60,2,2,0,2,32,1990
+11,"Loyola Marymount",149,3,"Michigan",115,34,9,5,4,32,1990
+7,"Alabama",77,2,"Arizona",55,22,7,5,2,32,1990
+1,"Connecticut",71,5,"Clemson",70,1,1,0,1,16,1990
+3,"Duke",90,7,"UCLA",81,9,0,1,9,16,1990
+4,"Arkansas",96,8,"North Carolina",73,23,6,3,3,16,1990
+10,"Texas",102,6,"Xavier",89,13,2,9,3,16,1990
+4,"Georgia Tech",81,1,"Michigan State",80,1,1,0,1,16,1990
+6,"Minnesota",82,2,"Syracuse",75,7,2,5,7,16,1990
+1,"UNLV",69,12,"Ball State",67,2,9,7,2,16,1990
+11,"Loyola Marymount",62,7,"Alabama",60,2,2,0,2,16,1990
+3,"Duke",79,1,"Connecticut",78,1,9,8,1,8,1990
+4,"Arkansas",88,10,"Texas",85,3,8,5,3,8,1990
+4,"Georgia Tech",93,6,"Minnesota",91,2,3,1,2,8,1990
+1,"UNLV",131,11,"Loyola Marymount",101,30,1,1,0,8,1990
+3,"Duke",97,4,"Arkansas",83,14,7,3,4,4,1990
+1,"UNLV",90,4,"Georgia Tech",81,9,0,1,9,4,1990
+1,"UNLV",103,3,"Duke",73,30,3,3,0,2,1990

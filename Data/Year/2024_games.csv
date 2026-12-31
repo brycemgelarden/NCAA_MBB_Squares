@@ -1,0 +1,64 @@
+"w_seed","w_team","w_score","l_seed","l_team","l_score","game_margin","w_digit","l_digit","digit_margin","round","year"
+1,"UConn",91,16,"Stetson",52,39,1,2,9,64,2024
+9,"Northwestern",77,8,"Florida Atlantic",65,12,7,5,2,64,2024
+5,"San Diego State",69,12,"UAB",65,4,9,5,4,64,2024
+13,"Yale",78,4,"Auburn",76,2,8,6,2,64,2024
+11,"Duquesne",71,6,"BYU",67,4,1,7,4,64,2024
+3,"Illinois",85,14,"Morehead State",69,16,5,9,6,64,2024
+7,"Washington State",66,10,"Drake",61,5,6,1,5,64,2024
+2,"Iowa State",82,15,"South Dakota State",65,17,2,5,7,64,2024
+1,"North Carolina",90,16,"Wagner",62,28,0,2,8,64,2024
+9,"Michigan State",69,8,"Mississippi State",51,18,9,1,8,64,2024
+12,"Grand Canyon",75,5,"Saint Mary's",66,9,5,6,9,64,2024
+4,"Alabama",109,13,"Charleston",96,13,9,6,3,64,2024
+6,"Clemson",77,11,"New Mexico",56,21,7,6,1,64,2024
+3,"Baylor",92,14,"Colgate",67,25,2,7,5,64,2024
+7,"Dayton",63,10,"Nevada",60,3,3,0,3,64,2024
+2,"Arizona",85,15,"Long Beach State",65,20,5,5,0,64,2024
+1,"Houston",86,16,"Longwood",46,40,6,6,0,64,2024
+9,"Texas A&M",98,8,"Nebraska",83,15,8,3,5,64,2024
+12,"James Madison",72,5,"Wisconsin",61,11,2,1,1,64,2024
+4,"Duke",64,13,"Vermont",47,17,4,7,7,64,2024
+11,"NC State",80,6,"Texas Tech",67,13,0,7,3,64,2024
+14,"Oakland",80,3,"Kentucky",76,4,0,6,4,64,2024
+10,"Colorado",102,7,"Florida",100,2,2,0,2,64,2024
+2,"Marquette",87,15,"Western Kentucky",69,18,7,9,8,64,2024
+1,"Purdue",78,16,"Grambling State",50,28,8,0,8,64,2024
+8,"Utah State",88,9,"TCU",72,16,8,2,6,64,2024
+5,"Gonzaga",86,12,"McNeese",65,21,6,5,1,64,2024
+4,"Kansas",93,13,"Samford",89,4,3,9,4,64,2024
+11,"Oregon",87,6,"South Carolina",73,14,7,3,4,64,2024
+3,"Creighton",77,14,"Akron",60,17,7,0,7,64,2024
+7,"Texas",56,10,"Colorado State",44,12,6,4,2,64,2024
+2,"Tennessee",83,15,"Saint Peter's",49,34,3,9,4,64,2024
+1,"UConn",75,9,"Northwestern",58,17,5,8,7,32,2024
+5,"San Diego State",85,13,"Yale",57,28,5,7,8,32,2024
+3,"Illinois",89,11,"Duquesne",63,26,9,3,6,32,2024
+2,"Iowa State",67,7,"Washington State",56,11,7,6,1,32,2024
+1,"North Carolina",85,9,"Michigan State",69,16,5,9,6,32,2024
+4,"Alabama",72,12,"Grand Canyon",61,11,2,1,1,32,2024
+6,"Clemson",72,3,"Baylor",64,8,2,4,8,32,2024
+2,"Arizona",78,7,"Dayton",68,10,8,8,0,32,2024
+1,"Houston",100,9,"Texas A&M",95,5,0,5,5,32,2024
+4,"Duke",93,12,"James Madison",55,38,3,5,8,32,2024
+11,"NC State",79,14,"Oakland",73,6,9,3,6,32,2024
+2,"Marquette",81,10,"Colorado",77,4,1,7,4,32,2024
+1,"Purdue",106,8,"Utah State",67,39,6,7,9,32,2024
+5,"Gonzaga",89,4,"Kansas",68,21,9,8,1,32,2024
+3,"Creighton",86,11,"Oregon",73,13,6,3,3,32,2024
+2,"Tennessee",62,7,"Texas",58,4,2,8,4,32,2024
+1,"UConn",82,5,"San Diego State",52,30,2,2,0,16,2024
+3,"Illinois",72,2,"Iowa State",69,3,2,9,3,16,2024
+4,"Alabama",89,1,"North Carolina",87,2,9,7,2,16,2024
+6,"Clemson",77,2,"Arizona",72,5,7,2,5,16,2024
+4,"Duke",54,1,"Houston",51,3,4,1,3,16,2024
+11,"NC State",67,2,"Marquette",58,9,7,8,9,16,2024
+1,"Purdue",80,5,"Gonzaga",68,12,0,8,2,16,2024
+2,"Tennessee",82,3,"Creighton",75,7,2,5,7,16,2024
+1,"UConn",77,3,"Illinois",52,25,7,2,5,8,2024
+4,"Alabama",89,6,"Clemson",82,7,9,2,7,8,2024
+11,"NC State",76,4,"Duke",64,12,6,4,2,8,2024
+1,"Purdue",72,2,"Tennessee",66,6,2,6,6,8,2024
+1,"UConn",86,4,"Alabama",72,14,6,2,4,4,2024
+1,"Purdue",63,11,"NC State",50,13,3,0,3,4,2024
+1,"UConn",75,1,"Purdue",60,15,5,0,5,2,2024

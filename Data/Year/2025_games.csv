@@ -1,0 +1,64 @@
+"w_seed","w_team","w_score","l_seed","l_team","l_score","game_margin","w_digit","l_digit","digit_margin","round","year"
+1,"Auburn",83,16,"Alabama State",63,20,3,3,0,64,2025
+9,"Creighton",89,8,"Louisville",75,14,9,5,4,64,2025
+5,"Michigan",68,12,"UC San Diego",65,3,8,5,3,64,2025
+4,"Texas A&M",80,13,"Yale",71,9,0,1,9,64,2025
+6,"Ole Miss",71,11,"North Carolina",64,7,1,4,7,64,2025
+3,"Iowa State",82,14,"Lipscomb",55,27,2,5,7,64,2025
+10,"New Mexico",75,7,"Marquette",66,9,5,6,9,64,2025
+2,"Michigan State",87,15,"Bryant",62,25,7,2,5,64,2025
+1,"Florida",95,16,"Norfolk State",69,26,5,9,6,64,2025
+8,"UConn",67,9,"Oklahoma",59,8,7,9,8,64,2025
+12,"Colorado State",78,5,"Memphis",70,8,8,0,8,64,2025
+4,"Maryland",81,13,"Grand Canyon",49,32,1,9,2,64,2025
+11,"Drake",67,6,"Missouri",57,10,7,7,0,64,2025
+3,"Texas Tech",82,14,"UNC Wilmington",72,10,2,2,0,64,2025
+10,"Arkansas",79,7,"Kansas",72,7,9,2,7,64,2025
+2,"St. John's",83,15,"Omaha",53,30,3,3,0,64,2025
+1,"Duke",93,16,"Mount St. Mary's",49,44,3,9,4,64,2025
+9,"Baylor",75,8,"Mississippi State",72,3,5,2,3,64,2025
+5,"Oregon",81,12,"Liberty",52,29,1,2,9,64,2025
+4,"Arizona",93,13,"Akron",65,28,3,5,8,64,2025
+6,"BYU",80,11,"VCU",71,9,0,1,9,64,2025
+3,"Wisconsin",85,14,"Montana",66,19,5,6,9,64,2025
+7,"Saint Mary's",59,10,"Vanderbilt",56,3,9,6,3,64,2025
+2,"Alabama",90,15,"Robert Morris",81,9,0,1,9,64,2025
+1,"Houston",78,16,"SIU Edwardsville",40,38,8,0,8,64,2025
+8,"Gonzaga",89,9,"Georgia",68,21,9,8,1,64,2025
+12,"McNeese",69,5,"Clemson",67,2,9,7,2,64,2025
+4,"Purdue",75,13,"High Point",63,12,5,3,2,64,2025
+6,"Illinois",86,11,"Xavier",73,13,6,3,3,64,2025
+3,"Kentucky",76,14,"Troy",57,19,6,7,9,64,2025
+7,"UCLA",72,10,"Utah State",47,25,2,7,5,64,2025
+2,"Tennessee",77,15,"Wofford",62,15,7,2,5,64,2025
+1,"Auburn",82,9,"Creighton",70,12,2,0,2,32,2025
+5,"Michigan",91,4,"Texas A&M",79,12,1,9,2,32,2025
+6,"Ole Miss",91,3,"Iowa State",78,13,1,8,3,32,2025
+2,"Michigan State",71,10,"New Mexico",63,8,1,3,8,32,2025
+1,"Florida",77,8,"UConn",75,2,7,5,2,32,2025
+4,"Maryland",72,12,"Colorado State",71,1,2,1,1,32,2025
+3,"Texas Tech",77,11,"Drake",64,13,7,4,3,32,2025
+10,"Arkansas",75,2,"St. John's",66,9,5,6,9,32,2025
+1,"Duke",89,9,"Baylor",66,23,9,6,3,32,2025
+4,"Arizona",87,5,"Oregon",83,4,7,3,4,32,2025
+6,"BYU",91,3,"Wisconsin",89,2,1,9,2,32,2025
+2,"Alabama",80,7,"Saint Mary's",66,14,0,6,4,32,2025
+1,"Houston",81,8,"Gonzaga",76,5,1,6,5,32,2025
+4,"Purdue",76,12,"McNeese",62,14,6,2,4,32,2025
+3,"Kentucky",84,6,"Illinois",75,9,4,5,9,32,2025
+2,"Tennessee",67,7,"UCLA",58,9,7,8,9,32,2025
+1,"Auburn",78,5,"Michigan",65,13,8,5,3,16,2025
+2,"Michigan State",73,6,"Ole Miss",70,3,3,0,3,16,2025
+1,"Florida",87,4,"Maryland",71,16,7,1,6,16,2025
+3,"Texas Tech",85,10,"Arkansas",83,2,5,3,2,16,2025
+1,"Duke",100,4,"Arizona",93,7,0,3,7,16,2025
+2,"Alabama",113,6,"BYU",88,25,3,8,5,16,2025
+1,"Houston",62,4,"Purdue",60,2,2,0,2,16,2025
+2,"Tennessee",78,3,"Kentucky",65,13,8,5,3,16,2025
+1,"Auburn",70,2,"Michigan State",64,6,0,4,6,8,2025
+1,"Florida",84,3,"Texas Tech",79,5,4,9,5,8,2025
+1,"Duke",85,2,"Alabama",65,20,5,5,0,8,2025
+1,"Houston",69,2,"Tennessee",50,19,9,0,9,8,2025
+1,"Florida",79,1,"Auburn",73,6,9,3,6,4,2025
+1,"Houston",70,1,"Duke",67,3,0,7,3,4,2025
+1,"Florida",65,1,"Houston",63,2,5,3,2,2,2025

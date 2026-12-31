@@ -1,0 +1,64 @@
+"w_seed","w_team","w_score","l_seed","l_team","l_score","game_margin","w_digit","l_digit","digit_margin","round","year"
+1,"Duke",82,16,"Campbell",56,26,2,6,6,64,1992
+9,"Iowa",98,8,"Texas",92,6,8,2,6,64,1992
+5,"Missouri",89,12,"West Virginia",78,11,9,8,1,64,1992
+4,"Seton Hall",78,13,"La Salle",76,2,8,6,2,64,1992
+6,"Syracuse",51,11,"Princeton",43,8,1,3,8,64,1992
+3,"Massachusetts",85,14,"Fordham",58,27,5,8,7,64,1992
+10,"Iowa State",76,7,"Charlotte",74,2,6,4,2,64,1992
+2,"Kentucky",88,15,"Old Dominion",69,19,8,9,9,64,1992
+1,"UCLA",73,16,"Robert Morris",53,20,3,3,0,64,1992
+8,"Louisville",81,9,"Wake Forest",58,23,1,8,3,64,1992
+12,"New Mexico State",81,5,"DePaul",73,8,1,3,8,64,1992
+13,"Southwest Louisiana",87,4,"Oklahoma",83,4,7,3,4,64,1992
+6,"Georgetown",75,11,"South Florida",60,15,5,0,5,64,1992
+3,"Florida State",78,14,"Montana",68,10,8,8,0,64,1992
+7,"LSU",94,10,"BYU",83,11,4,3,1,64,1992
+2,"Indiana",94,15,"Eastern Illinois",55,39,4,5,9,64,1992
+1,"Ohio State",83,16,"Mississippi Valley State",56,27,3,6,7,64,1992
+9,"Connecticut",86,8,"Nebraska",65,21,6,5,1,64,1992
+5,"Alabama",80,12,"Stanford",75,5,0,5,5,64,1992
+4,"North Carolina",68,13,"Miami (OH)",63,5,8,3,5,64,1992
+6,"Michigan",73,11,"Temple",66,7,3,6,7,64,1992
+14,"East Tennessee State",87,3,"Arizona",80,7,7,0,7,64,1992
+10,"Tulane",61,7,"St. John's",57,4,1,7,4,64,1992
+2,"Oklahoma State",100,15,"Georgia Southern",73,27,0,3,7,64,1992
+1,"Kansas",100,16,"Howard",67,33,0,7,3,64,1992
+9,"UTEP",55,8,"Evansville",50,5,5,0,5,64,1992
+5,"Michigan State",61,12,"Southwest Missouri State",54,7,1,4,7,64,1992
+4,"Cincinnati",85,13,"Delaware",47,38,5,7,8,64,1992
+6,"Memphis State",80,11,"Pepperdine",70,10,0,0,0,64,1992
+3,"Arkansas",80,14,"Murray State",69,11,0,9,1,64,1992
+7,"Georgia Tech",65,10,"Houston",60,5,5,0,5,64,1992
+2,"USC",84,15,"Northeast Louisiana",54,30,4,4,0,64,1992
+1,"Duke",75,9,"Iowa",62,13,5,2,3,32,1992
+4,"Seton Hall",88,5,"Missouri",71,17,8,1,7,32,1992
+3,"Massachusetts",77,6,"Syracuse",71,6,7,1,6,32,1992
+2,"Kentucky",106,10,"Iowa State",98,8,6,8,8,32,1992
+1,"UCLA",85,8,"Louisville",69,16,5,9,6,32,1992
+12,"New Mexico State",81,13,"Southwest Louisiana",73,8,1,3,8,32,1992
+3,"Florida State",78,6,"Georgetown",68,10,8,8,0,32,1992
+2,"Indiana",89,7,"LSU",79,10,9,9,0,32,1992
+1,"Ohio State",78,9,"Connecticut",55,23,8,5,3,32,1992
+4,"North Carolina",64,5,"Alabama",55,9,4,5,9,32,1992
+6,"Michigan",102,14,"East Tennessee State",90,12,2,0,2,32,1992
+2,"Oklahoma State",87,10,"Tulane",71,16,7,1,6,32,1992
+9,"UTEP",66,1,"Kansas",60,6,6,0,6,32,1992
+4,"Cincinnati",77,5,"Michigan State",65,12,7,5,2,32,1992
+6,"Memphis State",82,3,"Arkansas",80,2,2,0,2,32,1992
+7,"Georgia Tech",79,2,"USC",78,1,9,8,1,32,1992
+1,"Duke",81,4,"Seton Hall",68,13,1,8,3,16,1992
+2,"Kentucky",87,3,"Massachusetts",77,10,7,7,0,16,1992
+1,"UCLA",85,12,"New Mexico State",78,7,5,8,7,16,1992
+2,"Indiana",85,3,"Florida State",74,11,5,4,1,16,1992
+1,"Ohio State",80,4,"North Carolina",73,7,0,3,7,16,1992
+6,"Michigan",75,2,"Oklahoma State",72,3,5,2,3,16,1992
+4,"Cincinnati",69,9,"UTEP",67,2,9,7,2,16,1992
+6,"Memphis State",83,7,"Georgia Tech",79,4,3,9,4,16,1992
+1,"Duke",104,2,"Kentucky",103,1,4,3,1,8,1992
+2,"Indiana",106,1,"UCLA",79,27,6,9,7,8,1992
+6,"Michigan",75,1,"Ohio State",71,4,5,1,4,8,1992
+4,"Cincinnati",88,6,"Memphis State",57,31,8,7,1,8,1992
+1,"Duke",81,2,"Indiana",78,3,1,8,3,4,1992
+6,"Michigan",76,4,"Cincinnati",72,4,6,2,4,4,1992
+1,"Duke",71,6,"Michigan",51,20,1,1,0,2,1992

@@ -1,0 +1,64 @@
+"w_seed","w_team","w_score","l_seed","l_team","l_score","game_margin","w_digit","l_digit","digit_margin","round","year"
+1,"Florida",67,16,"Albany",55,12,7,5,2,64,2014
+9,"Pittsburgh",77,8,"Colorado",48,29,7,8,9,64,2014
+12,"Stephen F. Austin",77,5,"VCU",75,2,7,5,2,64,2014
+4,"UCLA",76,13,"Tulsa",59,17,6,9,7,64,2014
+11,"Dayton",60,6,"Ohio State",59,1,0,9,1,64,2014
+3,"Syracuse",77,14,"Western Michigan",53,24,7,3,4,64,2014
+10,"Stanford",58,7,"New Mexico",53,5,8,3,5,64,2014
+2,"Kansas",80,15,"Eastern Kentucky",69,11,0,9,1,64,2014
+1,"Virginia",70,16,"Coastal Carolina",59,11,0,9,1,64,2014
+8,"Memphis",71,9,"George Washington",66,5,1,6,5,64,2014
+12,"Harvard",61,5,"Cincinnati",57,4,1,7,4,64,2014
+4,"Michigan State",93,13,"Delaware",78,15,3,8,5,64,2014
+6,"North Carolina",79,11,"Providence",77,2,9,7,2,64,2014
+3,"Iowa State",93,14,"NC Central",75,18,3,5,8,64,2014
+7,"UConn",89,10,"Saint Joseph's",81,8,9,1,8,64,2014
+2,"Villanova",73,15,"Milwaukee",53,20,3,3,0,64,2014
+1,"Arizona",68,16,"Weber State",59,9,8,9,9,64,2014
+8,"Gonzaga",85,9,"Oklahoma State",77,8,5,7,8,64,2014
+12,"North Dakota State",80,5,"Oklahoma",75,5,0,5,5,64,2014
+4,"San Diego State",73,13,"New Mexico State",69,4,3,9,4,64,2014
+6,"Baylor",74,11,"Nebraska",60,14,4,0,4,64,2014
+3,"Creighton",76,14,"Louisiana–Lafayette",66,10,6,6,0,64,2014
+7,"Oregon",87,10,"BYU",68,19,7,8,9,64,2014
+2,"Wisconsin",75,15,"American",35,40,5,5,0,64,2014
+1,"Wichita State",64,16,"Cal Poly",37,27,4,7,7,64,2014
+8,"Kentucky",56,9,"Kansas State",49,7,6,9,7,64,2014
+5,"Saint Louis",83,12,"NC State",80,3,3,0,3,64,2014
+4,"Louisville",71,13,"Manhattan",64,7,1,4,7,64,2014
+11,"Tennessee",86,6,"Massachusetts",67,19,6,7,9,64,2014
+14,"Mercer",78,3,"Duke",71,7,8,1,7,64,2014
+7,"Texas",87,10,"Arizona State",85,2,7,5,2,64,2014
+2,"Michigan",57,15,"Wofford",40,17,7,0,7,64,2014
+1,"Florida",61,9,"Pittsburgh",45,16,1,5,6,32,2014
+4,"UCLA",77,12,"Stephen F. Austin",60,17,7,0,7,32,2014
+11,"Dayton",55,3,"Syracuse",53,2,5,3,2,32,2014
+10,"Stanford",60,2,"Kansas",57,3,0,7,3,32,2014
+1,"Virginia",78,8,"Memphis",60,18,8,0,8,32,2014
+4,"Michigan State",80,12,"Harvard",73,7,0,3,7,32,2014
+3,"Iowa State",85,6,"North Carolina",83,2,5,3,2,32,2014
+7,"UConn",77,2,"Villanova",65,12,7,5,2,32,2014
+1,"Arizona",84,8,"Gonzaga",61,23,4,1,3,32,2014
+4,"San Diego State",63,12,"North Dakota State",44,19,3,4,9,32,2014
+6,"Baylor",85,3,"Creighton",55,30,5,5,0,32,2014
+2,"Wisconsin",85,7,"Oregon",77,8,5,7,8,32,2014
+8,"Kentucky",78,1,"Wichita State",76,2,8,6,2,32,2014
+4,"Louisville",66,5,"Saint Louis",51,15,6,1,5,32,2014
+11,"Tennessee",83,14,"Mercer",63,20,3,3,0,32,2014
+2,"Michigan",79,7,"Texas",65,14,9,5,4,32,2014
+1,"Florida",79,4,"UCLA",68,11,9,8,1,16,2014
+11,"Dayton",82,10,"Stanford",72,10,2,2,0,16,2014
+4,"Michigan State",61,1,"Virginia",59,2,1,9,2,16,2014
+7,"UConn",81,3,"Iowa State",76,5,1,6,5,16,2014
+1,"Arizona",70,4,"San Diego State",64,6,0,4,6,16,2014
+2,"Wisconsin",69,6,"Baylor",52,17,9,2,7,16,2014
+8,"Kentucky",74,4,"Louisville",69,5,4,9,5,16,2014
+2,"Michigan",73,11,"Tennessee",71,2,3,1,2,16,2014
+1,"Florida",62,11,"Dayton",52,10,2,2,0,8,2014
+7,"UConn",60,4,"Michigan State",54,6,0,4,6,8,2014
+2,"Wisconsin",64,1,"Arizona",63,1,4,3,1,8,2014
+8,"Kentucky",75,2,"Michigan",72,3,5,2,3,8,2014
+8,"Kentucky",74,2,"Wisconsin",73,1,4,3,1,4,2014
+7,"UConn",63,1,"Florida",53,10,3,3,0,4,2014
+7,"UConn",60,8,"Kentucky",54,6,0,4,6,2,2014

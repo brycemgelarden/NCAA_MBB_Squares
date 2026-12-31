@@ -1,0 +1,74 @@
+---
+title: "00: Introduction"
+subtitle: "Pricing the Madness: The Fair Value of Every Square in an NCAA Men's Basketball Tournament Pool"
+author: "Bryce M. Gelarden"
+date: "December 2026"
+output:
+  pdf_document:
+    number_sections: true
+bibliography: ../references.bib
+link-citations: true
+---
+
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE, message = FALSE, warning = FALSE)
+library(ggplot2)
+```
+
+# What Is a Squares Pool?
+
+A squares pool is played on a 10-by-10 grid. The columns stand for the last digit of the winning team's score, and the rows stand for the last digit of the losing team's score. Players buy squares, usually at one flat price. Once the board is full, the digits 0 through 9 are drawn at random for each side.
+
+When a game ends, the last digit of each score picks out one winning square. In the 2026 championship game, Michigan beat UConn 69--63. The winner's digit was 9 and the loser's was 3, so the square (9,3) won.
+
+```{r board, fig.width=4.5, fig.height=4.5, fig.align="center", out.width="60%", fig.cap="A squares board, with the winning square from the 2026 championship game, (9,3), marked"}
+board <- expand.grid(w_digit = 0:9, l_digit = 0:9)
+board$hit <- board$w_digit == 9 & board$l_digit == 3
+
+ggplot(board, aes(factor(w_digit), factor(l_digit), fill = hit)) +
+  geom_tile(color = "gray60") +
+  scale_fill_manual(values = c("white", "#e31a1c"), guide = "none") +
+  scale_x_discrete(position = "top") +
+  scale_y_discrete(limits = rev(as.character(0:9))) +
+  coord_equal() +
+  labs(x = "Winner's last digit", y = "Loser's last digit") +
+  theme_minimal() +
+  theme(panel.grid = element_blank())
+```
+
+The Super Bowl version of this pool covers a single game and usually pays out at the end of each quarter. A March Madness board can stay in play for all 63 games, from the Round of 64 to the championship, and many pools pay more in the later rounds.
+
+# Fair Draw, Unfair Squares
+
+Before the digits are drawn, the pool is fair. Every player has the same chance of getting any square. @huddy2026 call this *a priori* fair.
+
+After the draw, that changes. Some pairs of digits come up more often than others, so some players hold better squares, even though everyone paid the same. A pool is *a posteriori* fair only if each square costs what it is worth. Huddy and Jones build such a pool for the Super Bowl, using a model of football scoring to price each square.
+
+This project asks the same question of March Madness, where one board covers six rounds, the games change from round to round, and so do the payouts.
+
+# The Question
+
+> What is each square worth in an NCAA Tournament pool, and why?
+
+The *fair price* of a square is the amount it pays out on average. For the square $(i, j)$,
+
+$$V_{ij} = \sum_{r=1}^{6} n_r \, p_r(i,j) \, c_r$$
+
+where $n_r$ is the number of games in round $r$, $p_r(i,j)$ is the chance that a game in that round lands on the square, and $c_r$ is the payout for each game in that round. The number of games is fixed and the organizer sets the payouts. The work of this project is estimating $p_r(i,j)$.
+
+# The Reports
+
+| Report | Question |
+|:--------------------|:----------------------|
+| 01: Exploring the Data | What do 41 tournaments of scores look like? |
+| 02: Uniformity and Independence | Are some squares more likely than others? |
+| 03: Why Squares Differ | What makes one square better than another? |
+| 04: Modeling the Scores | Can we build a model that produces realistic scores? |
+| 05: Pricing the Board | What is each square worth? |
+
+# Scope
+
+The project covers the NCAA Division I Men's Basketball Tournament from 1985, when the field expanded to 64 teams, through 2026. It does not try to predict which teams will win, and it is not betting advice.
+
+# References {-}

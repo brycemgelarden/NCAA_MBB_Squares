@@ -1,0 +1,64 @@
+"w_seed","w_team","w_score","l_seed","l_team","l_score","game_margin","w_digit","l_digit","digit_margin","round","year"
+1,"Massachusetts",92,16,"UCF",70,22,2,0,2,64,1996
+9,"Stanford",66,8,"Bradley",58,8,6,8,8,64,1996
+12,"Arkansas",86,5,"Penn State",80,6,6,0,6,64,1996
+4,"Marquette",68,13,"Monmouth",44,24,8,4,4,64,1996
+6,"North Carolina",83,11,"New Orleans",62,21,3,2,1,64,1996
+3,"Texas Tech",74,14,"Northern Illinois",73,1,4,3,1,64,1996
+7,"New Mexico",69,10,"Kansas State",48,21,9,8,1,64,1996
+2,"Georgetown",93,15,"Mississippi Valley State",56,37,3,6,7,64,1996
+1,"Kentucky",110,16,"San Jose State",72,38,0,2,8,64,1996
+9,"Virginia Tech",61,8,"UW–Green Bay",49,12,1,9,2,64,1996
+5,"Iowa State",74,12,"California",64,10,4,4,0,64,1996
+4,"Utah",72,13,"Canisius",43,29,2,3,9,64,1996
+6,"Louisville",82,11,"Tulsa",80,2,2,0,2,64,1996
+3,"Villanova",92,14,"Portland",58,34,2,8,4,64,1996
+10,"Texas",80,7,"Michigan",76,4,0,6,4,64,1996
+2,"Wake Forest",62,15,"Northeast Louisiana",50,12,2,0,2,64,1996
+1,"Connecticut",68,16,"Colgate",59,9,8,9,9,64,1996
+9,"Eastern Michigan",75,8,"Duke",60,15,5,0,5,64,1996
+5,"Mississippi State",58,12,"VCU",51,7,8,1,7,64,1996
+13,"Princeton",43,4,"UCLA",41,2,3,1,2,64,1996
+11,"Boston College",64,6,"Indiana",51,13,4,1,3,64,1996
+3,"Georgia Tech",90,14,"Austin Peay",79,11,0,9,1,64,1996
+7,"Temple",61,10,"Oklahoma",43,18,1,3,8,64,1996
+2,"Cincinnati",66,15,"UNC Greensboro",61,5,6,1,5,64,1996
+1,"Purdue",73,16,"Western Carolina",71,2,3,1,2,64,1996
+8,"Georgia",81,9,"Clemson",74,7,1,4,7,64,1996
+12,"Drexel",75,5,"Memphis",63,12,5,3,2,64,1996
+4,"Syracuse",88,13,"Montana State",55,33,8,5,3,64,1996
+6,"Iowa",81,11,"George Washington",79,2,1,9,2,64,1996
+3,"Arizona",90,14,"Valparaiso",51,39,0,1,9,64,1996
+10,"Santa Clara",91,7,"Maryland",79,12,1,9,2,64,1996
+2,"Kansas",92,15,"South Carolina State",54,38,2,4,8,64,1996
+1,"Massachusetts",79,9,"Stanford",74,5,9,4,5,32,1996
+12,"Arkansas",65,4,"Marquette",56,9,5,6,9,32,1996
+3,"Texas Tech",92,6,"North Carolina",73,19,2,3,9,32,1996
+2,"Georgetown",75,7,"New Mexico",65,10,5,5,0,32,1996
+1,"Kentucky",84,9,"Virginia Tech",60,24,4,0,4,32,1996
+4,"Utah",73,5,"Iowa State",67,6,3,7,6,32,1996
+6,"Louisville",68,3,"Villanova",64,4,8,4,4,32,1996
+2,"Wake Forest",65,10,"Texas",62,3,5,2,3,32,1996
+1,"Connecticut",95,9,"Eastern Michigan",81,14,5,1,4,32,1996
+5,"Mississippi State",63,13,"Princeton",41,22,3,1,2,32,1996
+3,"Georgia Tech",103,11,"Boston College",89,14,3,9,4,32,1996
+2,"Cincinnati",78,7,"Temple",65,13,8,5,3,32,1996
+8,"Georgia",76,1,"Purdue",69,7,6,9,7,32,1996
+4,"Syracuse",69,12,"Drexel",58,11,9,8,1,32,1996
+3,"Arizona",87,6,"Iowa",73,14,7,3,4,32,1996
+2,"Kansas",76,10,"Santa Clara",51,25,6,1,5,32,1996
+1,"Massachusetts",79,12,"Arkansas",63,16,9,3,6,16,1996
+2,"Georgetown",98,3,"Texas Tech",90,8,8,0,8,16,1996
+1,"Kentucky",101,4,"Utah",70,31,1,0,1,16,1996
+2,"Wake Forest",60,6,"Louisville",59,1,0,9,1,16,1996
+5,"Mississippi State",60,1,"Connecticut",55,5,0,5,5,16,1996
+2,"Cincinnati",87,3,"Georgia Tech",70,17,7,0,7,16,1996
+4,"Syracuse",83,8,"Georgia",81,2,3,1,2,16,1996
+2,"Kansas",83,3,"Arizona",80,3,3,0,3,16,1996
+1,"Massachusetts",86,2,"Georgetown",62,24,6,2,4,8,1996
+1,"Kentucky",83,2,"Wake Forest",63,20,3,3,0,8,1996
+5,"Mississippi State",73,2,"Cincinnati",63,10,3,3,0,8,1996
+4,"Syracuse",60,2,"Kansas",57,3,0,7,3,8,1996
+1,"Kentucky",81,1,"Massachusetts",74,7,1,4,7,4,1996
+4,"Syracuse",77,5,"Mississippi State",69,8,7,9,8,4,1996
+1,"Kentucky",76,4,"Syracuse",67,9,6,7,9,2,1996

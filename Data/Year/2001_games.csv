@@ -1,0 +1,64 @@
+"w_seed","w_team","w_score","l_seed","l_team","l_score","game_margin","w_digit","l_digit","digit_margin","round","year"
+1,"Duke",95,16,"Monmouth",52,43,5,2,3,64,2001
+9,"Missouri",70,8,"Georgia",68,2,0,8,2,64,2001
+12,"Utah State",77,5,"Ohio State",68,9,7,8,9,64,2001
+4,"UCLA",61,13,"Hofstra",48,13,1,8,3,64,2001
+6,"USC",69,11,"Oklahoma State",54,15,9,4,5,64,2001
+3,"Boston College",68,14,"Southern Utah",65,3,8,5,3,64,2001
+7,"Iowa",69,10,"Creighton",56,13,9,6,3,64,2001
+2,"Kentucky",72,15,"Holy Cross",68,4,2,8,4,64,2001
+1,"Stanford",88,16,"UNC-Greensboro",60,28,8,0,8,64,2001
+9,"Saint Joseph's",66,8,"Georgia Tech",62,4,6,2,4,64,2001
+5,"Cincinnati",84,12,"BYU",59,25,4,9,5,64,2001
+13,"Kent State",77,4,"Indiana",73,4,7,3,4,64,2001
+11,"Georgia State",50,6,"Wisconsin",49,1,0,9,1,64,2001
+3,"Maryland",83,14,"George Mason",80,3,3,0,3,64,2001
+10,"Georgetown",63,7,"Arkansas",61,2,3,1,2,64,2001
+15,"Hampton",58,2,"Iowa State",57,1,8,7,1,64,2001
+1,"Michigan State",69,16,"Alabama State",35,34,9,5,4,64,2001
+9,"Fresno State",82,8,"California",70,12,2,0,2,64,2001
+12,"Gonzaga",86,5,"Virginia",85,1,6,5,1,64,2001
+13,"Indiana State",70,4,"Oklahoma",68,2,0,8,2,64,2001
+11,"Temple",79,6,"Texas",65,14,9,5,4,64,2001
+3,"Florida",69,14,"Western Kentucky",56,13,9,6,3,64,2001
+7,"Penn State",69,10,"Providence",59,10,9,9,0,64,2001
+2,"North Carolina",70,15,"Princeton",48,22,0,8,2,64,2001
+1,"Illinois",96,16,"Northwestern State",54,42,6,4,2,64,2001
+9,"Charlotte",70,8,"Tennessee",63,7,0,3,7,64,2001
+5,"Syracuse",79,12,"Hawaii",69,10,9,9,0,64,2001
+4,"Kansas",99,13,"Cal State Northridge",75,24,9,5,4,64,2001
+6,"Notre Dame",83,11,"Xavier",71,12,3,1,2,64,2001
+3,"Ole Miss",72,14,"Iona",70,2,2,0,2,64,2001
+10,"Butler",79,7,"Wake Forest",63,16,9,3,6,64,2001
+2,"Arizona",101,15,"Eastern Illinois",76,25,1,6,5,64,2001
+1,"Duke",94,9,"Missouri",81,13,4,1,3,32,2001
+4,"UCLA",75,12,"Utah State",50,25,5,0,5,32,2001
+6,"USC",74,3,"Boston College",71,3,4,1,3,32,2001
+2,"Kentucky",92,7,"Iowa",79,13,2,9,3,32,2001
+1,"Stanford",90,9,"Saint Joseph's",83,7,0,3,7,32,2001
+5,"Cincinnati",66,13,"Kent State",43,23,6,3,3,32,2001
+3,"Maryland",79,11,"Georgia State",60,19,9,0,9,32,2001
+10,"Georgetown",76,15,"Hampton",57,19,6,7,9,32,2001
+1,"Michigan State",81,9,"Fresno State",65,16,1,5,6,32,2001
+12,"Gonzaga",85,13,"Indiana State",68,17,5,8,7,32,2001
+11,"Temple",75,3,"Florida",54,21,5,4,1,32,2001
+7,"Penn State",82,2,"North Carolina",74,8,2,4,8,32,2001
+1,"Illinois",79,9,"Charlotte",61,18,9,1,8,32,2001
+4,"Kansas",87,5,"Syracuse",58,29,7,8,9,32,2001
+3,"Ole Miss",59,6,"Notre Dame",56,3,9,6,3,32,2001
+2,"Arizona",73,10,"Butler",52,21,3,2,1,32,2001
+1,"Duke",76,4,"UCLA",63,13,6,3,3,16,2001
+6,"USC",80,2,"Kentucky",76,4,0,6,4,16,2001
+1,"Stanford",78,5,"Cincinnati",65,13,8,5,3,16,2001
+3,"Maryland",76,10,"Georgetown",66,10,6,6,0,16,2001
+1,"Michigan State",77,12,"Gonzaga",62,15,7,2,5,16,2001
+11,"Temple",84,7,"Penn State",72,12,4,2,2,16,2001
+1,"Illinois",80,4,"Kansas",64,16,0,4,6,16,2001
+2,"Arizona",66,3,"Ole Miss",56,10,6,6,0,16,2001
+1,"Duke",79,6,"USC",69,10,9,9,0,8,2001
+3,"Maryland",87,1,"Stanford",73,14,7,3,4,8,2001
+1,"Michigan State",69,11,"Temple",62,7,9,2,7,8,2001
+2,"Arizona",87,1,"Illinois",81,6,7,1,6,8,2001
+1,"Duke",95,3,"Maryland",84,11,5,4,1,4,2001
+2,"Arizona",80,1,"Michigan State",61,19,0,1,9,4,2001
+1,"Duke",82,2,"Arizona",72,10,2,2,0,2,2001

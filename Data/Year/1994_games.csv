@@ -1,0 +1,64 @@
+"w_seed","w_team","w_score","l_seed","l_team","l_score","game_margin","w_digit","l_digit","digit_margin","round","year"
+1,"North Carolina",71,16,"Liberty",51,20,1,1,0,64,1994
+9,"Boston College",67,8,"Washington State",64,3,7,4,3,64,1994
+5,"Indiana",84,12,"Ohio",72,12,4,2,2,64,1994
+4,"Temple",61,13,"Drexel",39,22,1,9,2,64,1994
+11,"Penn",90,6,"Nebraska",80,10,0,0,0,64,1994
+3,"Florida",64,14,"James Madison",62,2,4,2,2,64,1994
+10,"George Washington",51,7,"UAB",46,5,1,6,5,64,1994
+2,"Connecticut",64,15,"Rider",46,18,4,6,8,64,1994
+1,"Purdue",98,16,"UCF",67,31,8,7,1,64,1994
+9,"Alabama",76,8,"Providence",70,6,6,0,6,64,1994
+5,"Wake Forest",68,12,"College of Charleston",58,10,8,8,0,64,1994
+4,"Kansas",102,13,"Chattanooga",73,29,2,3,9,64,1994
+6,"Marquette",81,11,"Southwest Louisiana",59,22,1,9,2,64,1994
+3,"Kentucky",83,14,"Tennessee State",70,13,3,0,3,64,1994
+7,"Michigan State",84,10,"Seton Hall",73,11,4,3,1,64,1994
+2,"Duke",82,15,"Texas Southern",70,12,2,0,2,64,1994
+1,"Arkansas",94,16,"North Carolina A&T",79,15,4,9,5,64,1994
+9,"Georgetown",84,8,"Illinois",77,7,4,7,7,64,1994
+12,"Tulsa",112,5,"UCLA",102,10,2,2,0,64,1994
+4,"Oklahoma State",65,13,"New Mexico State",55,10,5,5,0,64,1994
+6,"Texas",91,11,"Western Kentucky",77,14,1,7,4,64,1994
+3,"Michigan",78,14,"Pepperdine",74,4,8,4,4,64,1994
+10,"Maryland",74,7,"Saint Louis",66,8,4,6,8,64,1994
+2,"Massachusetts",78,15,"Southwest Texas State",60,18,8,0,8,64,1994
+1,"Missouri",76,16,"Navy",53,23,6,3,3,64,1994
+9,"Wisconsin",80,8,"Cincinnati",72,8,0,2,8,64,1994
+12,"UW–Green Bay",61,5,"California",57,4,1,7,4,64,1994
+4,"Syracuse",92,13,"Hawaii",78,14,2,8,4,64,1994
+6,"Minnesota",74,11,"Southern Illinois",60,14,4,0,4,64,1994
+3,"Louisville",67,14,"Boise State",58,9,7,8,9,64,1994
+7,"Virginia",57,10,"New Mexico",54,3,7,4,3,64,1994
+2,"Arizona",81,15,"Loyola (MD)",55,26,1,5,6,64,1994
+9,"Boston College",75,1,"North Carolina",72,3,5,2,3,32,1994
+5,"Indiana",67,4,"Temple",58,9,7,8,9,32,1994
+3,"Florida",70,11,"Penn",58,12,0,8,2,32,1994
+2,"Connecticut",75,10,"George Washington",63,12,5,3,2,32,1994
+1,"Purdue",83,9,"Alabama",73,10,3,3,0,32,1994
+4,"Kansas",69,5,"Wake Forest",58,11,9,8,1,32,1994
+6,"Marquette",75,3,"Kentucky",63,12,5,3,2,32,1994
+2,"Duke",85,7,"Michigan State",74,11,5,4,1,32,1994
+1,"Arkansas",85,9,"Georgetown",73,12,5,3,2,32,1994
+12,"Tulsa",82,4,"Oklahoma State",80,2,2,0,2,32,1994
+3,"Michigan",84,6,"Texas",79,5,4,9,5,32,1994
+10,"Maryland",95,2,"Massachusetts",87,8,5,7,8,32,1994
+1,"Missouri",109,9,"Wisconsin",96,13,9,6,3,32,1994
+4,"Syracuse",64,12,"UW–Green Bay",59,5,4,9,5,32,1994
+3,"Louisville",60,6,"Minnesota",55,5,0,5,5,32,1994
+2,"Arizona",71,7,"Virginia",58,13,1,8,3,32,1994
+9,"Boston College",77,5,"Indiana",68,9,7,8,9,16,1994
+3,"Florida",69,2,"Connecticut",60,9,9,0,9,16,1994
+1,"Purdue",83,4,"Kansas",78,5,3,8,5,16,1994
+2,"Duke",59,6,"Marquette",49,10,9,9,0,16,1994
+1,"Arkansas",103,12,"Tulsa",84,19,3,4,9,16,1994
+3,"Michigan",78,10,"Maryland",71,7,8,1,7,16,1994
+1,"Missouri",98,4,"Syracuse",88,10,8,8,0,16,1994
+2,"Arizona",82,3,"Louisville",70,12,2,0,2,16,1994
+3,"Florida",74,9,"Boston College",66,8,4,6,8,8,1994
+2,"Duke",69,1,"Purdue",60,9,9,0,9,8,1994
+1,"Arkansas",76,3,"Michigan",68,8,6,8,8,8,1994
+2,"Arizona",92,1,"Missouri",72,20,2,2,0,8,1994
+2,"Duke",70,3,"Florida",65,5,0,5,5,4,1994
+1,"Arkansas",91,2,"Arizona",82,9,1,2,9,4,1994
+1,"Arkansas",76,2,"Duke",72,4,6,2,4,2,1994

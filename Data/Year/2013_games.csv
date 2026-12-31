@@ -1,0 +1,64 @@
+"w_seed","w_team","w_score","l_seed","l_team","l_score","game_margin","w_digit","l_digit","digit_margin","round","year"
+1,"Louisville",79,16,"North Carolina A&T",48,31,9,8,1,64,2013
+8,"Colorado State",84,9,"Missouri",72,12,4,2,2,64,2013
+12,"Oregon",68,5,"Oklahoma State",55,13,8,5,3,64,2013
+4,"Saint Louis",64,13,"New Mexico State",44,20,4,4,0,64,2013
+6,"Memphis",54,11,"Saint Mary's",52,2,4,2,2,64,2013
+3,"Michigan State",65,14,"Valparaiso",54,11,5,4,1,64,2013
+7,"Creighton",67,10,"Cincinnati",63,4,7,3,4,64,2013
+2,"Duke",73,15,"Albany",61,12,3,1,2,64,2013
+1,"Gonzaga",64,16,"Southern",58,6,4,8,6,64,2013
+9,"Wichita State",73,8,"Pittsburgh",55,18,3,5,8,64,2013
+12,"Ole Miss",57,5,"Wisconsin",46,11,7,6,1,64,2013
+13,"La Salle",63,4,"Kansas State",61,2,3,1,2,64,2013
+6,"Arizona",81,11,"Belmont",64,17,1,4,7,64,2013
+14,"Harvard",68,3,"New Mexico",62,6,8,2,6,64,2013
+10,"Iowa State",76,7,"Notre Dame",58,18,6,8,8,64,2013
+2,"Ohio State",95,15,"Iona",70,25,5,0,5,64,2013
+1,"Kansas",64,16,"Western Kentucky",57,7,4,7,7,64,2013
+8,"North Carolina",78,9,"Villanova",71,7,8,1,7,64,2013
+5,"VCU",88,12,"Akron",42,46,8,2,6,64,2013
+4,"Michigan",71,13,"South Dakota State",56,15,1,6,5,64,2013
+11,"Minnesota",83,6,"UCLA",63,20,3,3,0,64,2013
+3,"Florida",79,14,"Northwestern State",47,32,9,7,2,64,2013
+7,"San Diego State",70,10,"Oklahoma",55,15,0,5,5,64,2013
+15,"Florida Gulf Coast",78,2,"Georgetown",68,10,8,8,0,64,2013
+1,"Indiana",83,16,"James Madison",62,21,3,2,1,64,2013
+9,"Temple",76,8,"NC State",72,4,6,2,4,64,2013
+12,"California",64,5,"UNLV",61,3,4,1,3,64,2013
+4,"Syracuse",81,13,"Montana",34,47,1,4,7,64,2013
+6,"Butler",68,11,"Bucknell",56,12,8,6,2,64,2013
+3,"Marquette",59,14,"Davidson",58,1,9,8,1,64,2013
+7,"Illinois",57,10,"Colorado",49,8,7,9,8,64,2013
+2,"Miami (FL)",78,15,"Pacific",49,29,8,9,9,64,2013
+1,"Louisville",82,8,"Colorado State",56,26,2,6,6,32,2013
+12,"Oregon",74,4,"Saint Louis",57,17,4,7,7,32,2013
+3,"Michigan State",70,6,"Memphis",48,22,0,8,2,32,2013
+2,"Duke",66,7,"Creighton",50,16,6,0,6,32,2013
+9,"Wichita State",76,1,"Gonzaga",70,6,6,0,6,32,2013
+13,"La Salle",76,12,"Ole Miss",74,2,6,4,2,32,2013
+6,"Arizona",74,14,"Harvard",51,23,4,1,3,32,2013
+2,"Ohio State",78,10,"Iowa State",75,3,8,5,3,32,2013
+1,"Kansas",70,8,"North Carolina",58,12,0,8,2,32,2013
+4,"Michigan",78,5,"VCU",53,25,8,3,5,32,2013
+3,"Florida",78,11,"Minnesota",64,14,8,4,4,32,2013
+15,"Florida Gulf Coast",81,7,"San Diego State",71,10,1,1,0,32,2013
+1,"Indiana",58,9,"Temple",52,6,8,2,6,32,2013
+4,"Syracuse",66,12,"California",60,6,6,0,6,32,2013
+3,"Marquette",74,6,"Butler",72,2,4,2,2,32,2013
+2,"Miami (FL)",63,7,"Illinois",59,4,3,9,4,32,2013
+1,"Louisville",77,12,"Oregon",69,8,7,9,8,16,2013
+2,"Duke",71,3,"Michigan State",61,10,1,1,0,16,2013
+9,"Wichita State",72,13,"La Salle",58,14,2,8,4,16,2013
+2,"Ohio State",73,6,"Arizona",70,3,3,0,3,16,2013
+4,"Michigan",87,1,"Kansas",85,2,7,5,2,16,2013
+3,"Florida",62,15,"Florida Gulf Coast",50,12,2,0,2,16,2013
+4,"Syracuse",61,1,"Indiana",50,11,1,0,1,16,2013
+3,"Marquette",71,2,"Miami (FL)",61,10,1,1,0,16,2013
+1,"Louisville",85,2,"Duke",63,22,5,3,2,8,2013
+9,"Wichita State",70,2,"Ohio State",66,4,0,6,4,8,2013
+4,"Michigan",79,3,"Florida",59,20,9,9,0,8,2013
+4,"Syracuse",55,3,"Marquette",39,16,5,9,6,8,2013
+1,"Louisville",72,9,"Wichita State",68,4,2,8,4,4,2013
+4,"Michigan",61,4,"Syracuse",56,5,1,6,5,4,2013
+1,"Louisville",82,4,"Michigan",76,6,2,6,6,2,2013

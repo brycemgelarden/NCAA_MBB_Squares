@@ -1,0 +1,64 @@
+"w_seed","w_team","w_score","l_seed","l_team","l_score","game_margin","w_digit","l_digit","digit_margin","round","year"
+1,"Kansas",90,16,"Lehigh",74,16,0,4,6,64,2010
+9,"Northern Iowa",69,8,"UNLV",66,3,9,6,3,64,2010
+5,"Michigan State",70,12,"New Mexico State",67,3,0,7,3,64,2010
+4,"Maryland",89,13,"Houston",77,12,9,7,2,64,2010
+6,"Tennessee",62,11,"San Diego State",59,3,2,9,3,64,2010
+14,"Ohio",97,3,"Georgetown",83,14,7,3,4,64,2010
+10,"Georgia Tech",64,7,"Oklahoma State",59,5,4,9,5,64,2010
+2,"Ohio State",68,15,"UC Santa Barbara",51,17,8,1,7,64,2010
+1,"Syracuse",79,16,"Vermont",56,23,9,6,3,64,2010
+8,"Gonzaga",67,9,"Florida State",60,7,7,0,7,64,2010
+5,"Butler",77,12,"UTEP",59,18,7,9,8,64,2010
+13,"Murray State",66,4,"Vanderbilt",65,1,6,5,1,64,2010
+6,"Xavier",65,11,"Minnesota",54,11,5,4,1,64,2010
+3,"Pittsburgh",89,14,"Oakland",66,23,9,6,3,64,2010
+7,"BYU",99,10,"Florida",92,7,9,2,7,64,2010
+2,"Kansas State",82,15,"North Texas",62,20,2,2,0,64,2010
+1,"Kentucky",100,16,"East Tennessee State",71,29,0,1,9,64,2010
+9,"Wake Forest",81,8,"Texas",80,1,1,0,1,64,2010
+12,"Cornell",78,5,"Temple",65,13,8,5,3,64,2010
+4,"Wisconsin",53,13,"Wofford",49,4,3,9,4,64,2010
+11,"Washington",80,6,"Marquette",78,2,0,8,2,64,2010
+3,"New Mexico",62,14,"Montana",57,5,2,7,5,64,2010
+10,"Missouri",86,7,"Clemson",78,8,6,8,8,64,2010
+2,"West Virginia",77,15,"Morgan State",50,27,7,0,7,64,2010
+1,"Duke",73,16,"Arkansas-Pine Bluff",44,29,3,4,9,64,2010
+8,"California",77,9,"Louisville",62,15,7,2,5,64,2010
+5,"Texas A&M",69,12,"Utah State",53,16,9,3,6,64,2010
+4,"Purdue",72,13,"Siena",64,8,2,4,8,64,2010
+11,"Old Dominion",51,6,"Notre Dame",50,1,1,0,1,64,2010
+3,"Baylor",68,14,"Sam Houston State",59,9,8,9,9,64,2010
+10,"Saint Mary's",80,7,"Richmond",71,9,0,1,9,64,2010
+2,"Villanova",73,15,"Robert Morris",70,3,3,0,3,64,2010
+9,"Northern Iowa",69,1,"Kansas",67,2,9,7,2,32,2010
+5,"Michigan State",85,4,"Maryland",83,2,5,3,2,32,2010
+6,"Tennessee",83,14,"Ohio",68,15,3,8,5,32,2010
+2,"Ohio State",75,10,"Georgia Tech",66,9,5,6,9,32,2010
+1,"Syracuse",87,8,"Gonzaga",65,22,7,5,2,32,2010
+5,"Butler",54,13,"Murray State",52,2,4,2,2,32,2010
+6,"Xavier",71,3,"Pittsburgh",68,3,1,8,3,32,2010
+2,"Kansas State",84,7,"BYU",72,12,4,2,2,32,2010
+1,"Kentucky",90,9,"Wake Forest",60,30,0,0,0,32,2010
+12,"Cornell",87,4,"Wisconsin",69,18,7,9,8,32,2010
+11,"Washington",82,3,"New Mexico",64,18,2,4,8,32,2010
+2,"West Virginia",68,10,"Missouri",59,9,8,9,9,32,2010
+1,"Duke",68,8,"California",53,15,8,3,5,32,2010
+4,"Purdue",63,5,"Texas A&M",61,2,3,1,2,32,2010
+3,"Baylor",76,11,"Old Dominion",68,8,6,8,8,32,2010
+10,"Saint Mary's",75,2,"Villanova",68,7,5,8,7,32,2010
+5,"Michigan State",59,9,"Northern Iowa",52,7,9,2,7,16,2010
+6,"Tennessee",76,2,"Ohio State",73,3,6,3,3,16,2010
+5,"Butler",63,1,"Syracuse",59,4,3,9,4,16,2010
+2,"Kansas State",101,6,"Xavier",96,5,1,6,5,16,2010
+1,"Kentucky",62,12,"Cornell",45,17,2,5,7,16,2010
+2,"West Virginia",69,11,"Washington",56,13,9,6,3,16,2010
+1,"Duke",70,4,"Purdue",57,13,0,7,3,16,2010
+3,"Baylor",72,10,"Saint Mary's",49,23,2,9,3,16,2010
+5,"Michigan State",70,6,"Tennessee",69,1,0,9,1,8,2010
+5,"Butler",63,2,"Kansas State",56,7,3,6,7,8,2010
+2,"West Virginia",73,1,"Kentucky",66,7,3,6,7,8,2010
+1,"Duke",78,3,"Baylor",71,7,8,1,7,8,2010
+5,"Butler",52,5,"Michigan State",50,2,2,0,2,4,2010
+1,"Duke",78,2,"West Virginia",57,21,8,7,1,4,2010
+1,"Duke",61,5,"Butler",59,2,1,9,2,2,2010
