@@ -1,0 +1,118 @@
+---
+title: "02: Uniformity and Independence Testing"
+subtitle: "NCAA MBB Squares Analysis"
+author: "Gelarden, Bryce M."
+output: 
+  pdf_document:
+    toc: true
+---
+
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
+library(tidyverse)
+games <- read.csv("02_Game_Results.csv")
+```
+
+\newpage
+
+## Introduction
+
+This report (`02_NCAA_MBB_Squares`) is intended to expand on the initial report (`01_NCAA_MBB_Squares`).
+
+The initial report showed that some squares have hit far more often than others. 
+
+Even in a perfectly fair board, some squares would come out ahead by luck. This report uses 41 tournaments (1985 - 2026, less 2020) and asks:
+
+1. **Are all 100 squares equally likely to hit?** If so, each would appear about `r round(nrow(games) / 100)` times.
+
+2. **Is either digit uneven on its own?** We test the winner's and loser's last digits separately.
+
+3. **Are the two digits related?** If not, knowing one would tell us nothing about the other.
+
+
+
+\newpage
+
+## The Data
+
+The data covers `r nrow(games)` games. Scores through 2025 come from [KStreet13's repository](https://github.com/kstreet13/marchMadnessScores), and 2026 was added by hand. First Four games are excluded, since most squares pools start at the Round of 64. The 2021 Oregon/VCU no contest is kept as 0-0, as in the source.
+
+## The Board (Updated)
+
+```{r heatmap, echo=FALSE, fig.cap="Times each square has hit, 1985-2026"}
+squares <- games %>% count(digit1, digit2)
+
+ggplot(squares, aes(factor(digit1), factor(digit2), fill = n)) +
+  geom_tile(color = "white") +
+  geom_text(aes(label = n)) +
+  scale_fill_gradient(low = "white", high = "#e31a1c") +
+  scale_x_discrete(position = "top") +
+  scale_y_discrete(limits = rev(as.character(0:9))) +
+  labs(x = "Winner's last digit", y = "Loser's last digit", fill = "Hits") +
+  theme_minimal()
+```
+
+The hottest squares, (2,0), (2,8) and (4,1), have each hit 45 times. The coldest, (7,7), has hit 12.
+
+\newpage
+
+## Test 1: Are All Squares Created Equal?
+
+If every square had the same chance of hitting, each would appear about `r round(nrow(games) / 100, 1)` times. We test that using a chi-square goodness-of-fit test.
+
+- $H_0$: all 100 squares are equally likely
+- $H_a$: at least some squares are more likely than others
+
+$$\chi^2 = \sum_{i=1}^{100} \frac{(O_i - E)^2}{E}, \qquad df = 100 - 1 = 99$$
+
+```{r chisq-squares}
+squares <- games %>% count(digit1, digit2)
+stopifnot(nrow(squares) == 100)
+
+test_squares <- chisq.test(squares$n)
+test_squares
+```
+
+We reject $H_0$: $\chi^2(99) = `r round(test_squares$statistic, 1)`$. If all squares were equally likely, results this uneven would almost never happen by chance.
+
+\newpage
+
+## Test 2: Is Either Digit Uneven on Its Own?
+
+$H_0$: each last digit (0-9) is equally likely, with $df = 10 - 1 = 9$.
+
+```{r chisq-single}
+test_winner <- chisq.test(table(games$digit1))
+test_loser  <- chisq.test(table(games$digit2))
+test_winner
+test_loser
+```
+
+We fail to reject $H_0$ for either digit (winner: $p = `r round(test_winner$p.value, 2)`$, loser: $p = `r round(test_loser$p.value, 2)`$). Neither shows a clear pattern on its own.
+
+\newpage
+
+
+## Test 3: Are the Two Digits Related?
+
+- $H_0$: the winner's and loser's last digits are independent
+- $H_a$: the two digits are related
+
+```{r chisq-digits}
+test_digits <- chisq.test(table(games$digit1, games$digit2))
+test_digits
+```
+
+They are: $\chi^2(81) = `r round(test_digits$statistic, 1)`$. Knowing the winner's last digit tells us something about the loser's.
+
+\newpage
+
+## Conclusion
+
+The board is uneven, coming from how the two digits pair up (Test 3), not from either digit alone (Test 2).  The 100 squares are not equally likely:
+
+- Neither the winner's nor the loser's digit shows a clear pattern alone
+- The two digits are not independent
+
+Tests in this report show that the pairing matters, but not exactly why.  Winning margins and the way basketball scores cluster would be the next place to look.
