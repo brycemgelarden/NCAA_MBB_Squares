@@ -488,7 +488,7 @@
 4,"Cincinnati",77,5,"Michigan State",65,12,7,5,2,1,32,1992
 6,"Memphis State",82,3,"Arkansas",80,2,2,0,2,3,32,1992
 7,"Georgia Tech",79,2,"USC",78,1,9,8,1,5,32,1992
-1,"Duke",81,4,"Seton Hall",68,13,1,8,3,3,16,1992
+1,"Duke",81,4,"Seton Hall",69,12,1,9,2,3,16,1992
 2,"Kentucky",87,3,"Massachusetts",77,10,7,7,0,1,16,1992
 1,"UCLA",85,12,"New Mexico State",78,7,5,8,7,11,16,1992
 2,"Indiana",85,3,"Florida State",74,11,5,4,1,1,16,1992
@@ -701,7 +701,7 @@
 7,"New Mexico",69,10,"Kansas State",48,21,9,8,1,3,64,1996
 2,"Georgetown",93,15,"Mississippi Valley State",56,37,3,6,7,13,64,1996
 1,"Kentucky",110,16,"San Jose State",72,38,0,2,8,15,64,1996
-9,"Virginia Tech",61,8,"UW–Green Bay",49,12,1,9,2,1,64,1996
+9,"Virginia Tech",61,8,"UW–Green Bay",48,13,1,8,3,1,64,1996
 5,"Iowa State",74,12,"California",64,10,4,4,0,7,64,1996
 4,"Utah",72,13,"Canisius",43,29,2,3,9,9,64,1996
 6,"Louisville",82,11,"Tulsa",80,2,2,0,2,5,64,1996
@@ -727,7 +727,7 @@
 1,"Massachusetts",79,9,"Stanford",74,5,9,4,5,8,32,1996
 12,"Arkansas",65,4,"Marquette",56,9,5,6,9,8,32,1996
 3,"Texas Tech",92,6,"North Carolina",73,19,2,3,9,3,32,1996
-2,"Georgetown",75,7,"New Mexico",65,10,5,5,0,5,32,1996
+2,"Georgetown",73,7,"New Mexico",62,11,3,2,1,5,32,1996
 1,"Kentucky",84,9,"Virginia Tech",60,24,4,0,4,8,32,1996
 4,"Utah",73,5,"Iowa State",67,6,3,7,6,1,32,1996
 6,"Louisville",68,3,"Villanova",64,4,8,4,4,3,32,1996
@@ -1015,7 +1015,7 @@
 3,"Boston College",68,14,"Southern Utah",65,3,8,5,3,11,64,2001
 7,"Iowa",69,10,"Creighton",56,13,9,6,3,3,64,2001
 2,"Kentucky",72,15,"Holy Cross",68,4,2,8,4,13,64,2001
-1,"Stanford",88,16,"UNC-Greensboro",60,28,8,0,8,15,64,2001
+1,"Stanford",89,16,"UNC-Greensboro",60,29,9,0,9,15,64,2001
 9,"Saint Joseph's",66,8,"Georgia Tech",62,4,6,2,4,1,64,2001
 5,"Cincinnati",84,12,"BYU",59,25,4,9,5,7,64,2001
 13,"Kent State",77,4,"Indiana",73,4,7,3,4,9,64,2001
@@ -1179,7 +1179,7 @@
 2,"Pittsburgh",74,7,"Indiana",52,22,4,2,2,5,32,2003
 1,"Arizona",96,9,"Gonzaga",95,1,6,5,1,8,32,2003
 5,"Notre Dame",68,4,"Illinois",60,8,8,0,8,1,32,2003
-3,"Duke",68,11,"Central Michigan",60,8,8,0,8,8,32,2003
+3,"Duke",86,11,"Central Michigan",60,26,6,0,6,8,32,2003
 2,"Kansas",108,10,"Arizona State",76,32,8,6,2,8,32,2003
 1,"Oklahoma",65,12,"Butler",54,11,5,4,1,11,16,2003
 3,"Syracuse",79,10,"Auburn",78,1,9,8,1,7,16,2003

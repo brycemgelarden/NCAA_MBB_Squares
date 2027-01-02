@@ -1,0 +1,318 @@
+---
+title: "01: Data and Descriptive Statistics"
+subtitle: "Pricing the Madness: The Fair Value of Every Square in an NCAA Men's Basketball Tournament Pool"
+author: "Bryce M. Gelarden"
+date: "January 2027"
+output:
+  pdf_document:
+    toc: true
+    number_sections: true
+    extra_dependencies:
+      float: null
+      caption: ["labelfont=bf"]
+bibliography: ../references.bib
+link-citations: true
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE, fig.pos = "H")
+library(dplyr)
+library(ggplot2)
+
+games <- read.csv("../Data/games.csv")
+```
+
+\newpage
+
+# Data
+
+## Source
+
+Game-level results for the Men's NCAA Tournament from 1985 through 2025 were compiled by @street2025 by scraping Wikipedia. Results for the 2026 tournament were entered by hand. Each record gives the year, the round, both teams and their seeds, and the final score.
+
+Because neither source is official, every score has been verified. The 2026 results were compared with @sportsref2026, and all 63 games agreed. The earlier results were compared with a separately compiled dataset [@sonas2026], which agreed on 2,513 of the 2,519 games played from the Round of 64 onward. The remaining six were verified against Sports Reference, which supported the original score in one case and the second dataset in the remaining five.  Those five scores have been corrected, and all results in this study use the corrected data.
+
+## Exclusions
+
+Three exclusions define the final dataset. First, all 70 First Four contests are removed, because squares pools typically begin with the Round of 64 [@lewis2026]. Second, the 2021 first-round contest between Oregon and VCU is removed. The NCAA officially declared it a no contest due to COVID-19 protocols with Oregon advancing to the Round of 32 without a preceding game being played [@ncaa2021]. Third, 2020 is entirely absent from the data, because the tournament was canceled before it began [@ncaa2020].
+
+The final dataset contains 2,582 games from 41 tournaments (**Table 1**).
+
+| Round | Games per tournament | Games in dataset |
+|:---------------------|---------------------:|-----------------:|
+| Round of 64 | 32 | 1,311 |
+| Round of 32 | 16 | 656 |
+| Sweet 16 | 8 | 328 |
+| Elite Eight | 4 | 164 |
+| Final Four | 2 | 82 |
+| Championship | 1 | 41 |
+| **Total** | **63** | **2,582** |
+
+Table: Games in the final dataset (`games.csv`), by round
+
+## Variables
+
+Each row of the final dataset represents a single game. Eight variables are recorded in the original data, and five are derived from them (**Table 2**).
+
+| Variable | Description |
+|:----------------|:------------------------------------------------------|
+| *Recorded* | |
+| `year` | Year of the tournament |
+| `round` | Teams remaining at the start of the round: 64, 32, 16, 8, 4, or 2 |
+| `w_team`, `l_team` | Names of winning and losing teams |
+| `w_seed`, `l_seed` | Seeds of winning and losing teams, 1 to 16 |
+| `w_score`, `l_score` | Final scores of winning and losing teams |
+| *Derived* | |
+| `w_digit`, `l_digit` | Last digit of each final score |
+| `game_margin` | Winning score minus losing score |
+| `digit_margin` | Last digit of the winning margin |
+| `seed_gap` | Absolute difference between the two seeds |
+
+Table: Variables in the final dataset (`games.csv`)
+
+The last digits of the two scores place each game on the board at $(w, l)$. They also determine the last digit of the winning margin, which we call the digit margin:
+
+$$d = (w - l) \bmod 10$$
+
+If $w \geq l$, the digit margin is simply $w - l$. If $w < l$, the difference is negative, so 10 is added to it. Two games from the 1985 first round show both cases:
+
+- Georgetown defeated Lehigh 68--43. The game lands on $(8, 3)$, and $8 - 3 = 5$. The winning margin is 25, which ends in 5.
+- Temple defeated Virginia Tech 60--57. The game lands on $(0, 7)$, and $0 - 7 = -7$, so the digit margin is $-7 + 10 = 3$. The winning margin is 3.
+
+In both games, the two digits alone give the last digit of the winning margin. The code for each derived variable is given in the [Appendix](#appendix).
+
+## Preprocessing
+
+All cleaning is done by a single script, which applies the five score corrections, removes the excluded games, and adds the derived variables. It also checks that each tournament has the expected number of games and that every winner appears in the following round with the same seed.  The full script is given in the [Appendix](#appendix) and is also available as `Data/preprocessing.R` in the project's [GitHub repository](https://github.com/brycemgelarden/NCAA_MBB_Squares).
+
+# Scores and Margins
+
+```{r score-summary, echo=FALSE}
+summarize_scores <- function(x) {
+  c(Mean = mean(x), Median = median(x), SD = sd(x), Min = min(x), Max = max(x))
+}
+
+score_table <- rbind(
+  "Winning score"  = summarize_scores(games$w_score),
+  "Losing score"   = summarize_scores(games$l_score),
+  "Total points"   = summarize_scores(games$w_score + games$l_score),
+  "Winning margin" = summarize_scores(games$game_margin)
+)
+```
+
+\begingroup
+\large
+\setlength{\tabcolsep}{12pt}
+\renewcommand{\arraystretch}{1.25}
+
+```{r score-table, echo=FALSE}
+knitr::kable(score_table, digits = 1, caption = "Scores, totals, and margins")
+```
+
+\endgroup
+
+**Table 3** acknowledges that a typical NCAA Tournament game finishes around 77--65. The average winning margin is 12 points, but the median is 10 due to a small number of blowout games that pull the average up.
+
+```{r margin-plot, echo=FALSE, fig.width=6.5, fig.height=3.2, fig.align="center", fig.cap="Winning margins, with the two most common, 2 and 3 points, marked"}
+ggplot(games, aes(game_margin, fill = game_margin %in% 2:3)) +
+  geom_bar(width = 0.8) +
+  scale_fill_manual(values = c("gray65", "#e31a1c"), guide = "none") +
+  scale_x_continuous(breaks = c(1, seq(5, 60, 5)), expand = expansion(add = 0.5)) +
+  scale_y_continuous(expand = expansion(mult = c(0, 0.05))) +
+  labs(x = "Winning margin (points)", y = "Games") +
+  theme_minimal() +
+  theme(panel.grid.major.x = element_blank(), panel.grid.minor = element_blank())
+```
+
+**Figure 1** shows the winning margins across all games, with the two most common, 2 and 3 points, in red. Most games (84 percent) are decided by 20 points or fewer. The remaining 16 percent are what pull the average up: without them, it would fall from 12 to 9. A square, however, depends only on how the margin ends, which **Figure 2** shows.
+
+```{r digit-margin-plot, echo=FALSE, fig.width=6.5, fig.height=3, fig.align="center", fig.cap="Digit margins, with a dashed line where all ten would fall if they were equally common"}
+digit_counts <- games %>% count(digit_margin)
+
+ggplot(digit_counts, aes(factor(digit_margin), n, fill = digit_margin %in% 2:3)) +
+  geom_col(width = 0.75) +
+  geom_hline(yintercept = nrow(games) / 10, linetype = "dashed", color = "gray30") +
+  geom_text(aes(y = 18, label = n), size = 3.3) +
+  scale_fill_manual(values = c("gray65", "#e31a1c"), guide = "none") +
+  scale_y_continuous(expand = expansion(mult = c(0, 0.05))) +
+  labs(x = "Digit margin", y = "Games") +
+  theme_minimal() +
+  theme(panel.grid.major.x = element_blank(), panel.grid.minor = element_blank())
+```
+
+Each margin collapses to its last digit, so every game falls into one of ten digit margins. Margins of 2 and 3 were already the most common, and they pull further ahead as 12, 13, 22, and 23 join them. A digit margin of 0 is the least common, because a game cannot end in a tie, leaving only margins of 10, 20, 30, and so on.
+
+# Sources of Variation
+
+## By Year
+
+```{r year-plot, echo=FALSE, fig.width=6.5, fig.height=4.2, fig.align="center", fig.cap="Each tournament's average compared with the 1985--2026 average. The shaded bands show the range expected from chance alone."}
+year_change <- function(x, label) {
+  games %>%
+    mutate(value = x) %>%
+    group_by(year) %>%
+    summarize(n = n(), mean = mean(value), var = var(value)) %>%
+    mutate(
+      change  = mean - mean(x),
+      band    = 1.96 * sqrt(mean(var) / n),
+      outside = abs(change) > band,
+      measure = label
+    )
+}
+
+by_year <- bind_rows(
+  year_change(games$w_score + games$l_score, "Total points"),
+  year_change(games$game_margin, "Winning margin")
+)
+
+ggplot(by_year, aes(year, change)) +
+  geom_ribbon(aes(ymin = -band, ymax = band), fill = "gray88") +
+  geom_hline(yintercept = 0, color = "gray50") +
+  geom_segment(aes(xend = year, yend = 0, color = outside), linewidth = 0.6) +
+  geom_point(aes(color = outside), size = 1.8) +
+  facet_wrap(~ measure, ncol = 1) +
+  scale_color_manual(values = c("gray55", "#e31a1c"), guide = "none") +
+  scale_x_continuous(breaks = seq(1985, 2025, 5)) +
+  labs(x = NULL, y = "Points above or below average") +
+  theme_minimal() +
+  theme(panel.grid.minor = element_blank(), panel.grid.major.x = element_blank(),
+        strip.text = element_text(face = "bold", hjust = 0))
+```
+
+```{r score-correlation, include=FALSE}
+year_scores <- games %>%
+  group_by(year) %>%
+  summarize(winning = mean(w_score), losing = mean(l_score))
+
+score_cor <- cor(year_scores$winning, year_scores$losing)
+```
+
+Scoring has changed substantially since 1985, but winning margins have barely moved (**Figure 3**). Average total points fall outside the range expected from chance in 20 of 41 tournaments, compared with 4 for winning margins. Across tournaments, average winning and losing scores are strongly positively correlated ($r = `r round(score_cor, 2)`$), so a higher-scoring year raises both and leaves the margin largely unchanged.
+
+## By Round
+
+```{r round-plot, echo=FALSE, fig.width=6.5, fig.height=3.6, fig.align="center", fig.cap="Average winning margin by round, with 95 percent confidence intervals"}
+by_round <- games %>%
+  group_by(round) %>%
+  summarize(
+    n    = n(),
+    mean = mean(game_margin),
+    low  = t.test(game_margin)$conf.int[1],
+    high = t.test(game_margin)$conf.int[2]
+  ) %>%
+  arrange(desc(round)) %>%
+  mutate(
+    name  = c("Round of 64", "Round of 32", "Sweet 16",
+              "Elite Eight", "Final Four", "Championship"),
+    name  = paste0(name, "\n", format(n, big.mark = ",", trim = TRUE), " games"),
+    name  = factor(name, levels = name),
+    label = sprintf("%.1f\n(%.1f, %.1f)", mean, low, high)
+  )
+
+ggplot(by_round, aes(name, mean)) +
+  geom_errorbar(aes(ymin = low, ymax = high), width = 0.15,
+                color = "gray45", linewidth = 0.7) +
+  geom_point(color = "#e31a1c", size = 3) +
+  geom_text(aes(y = high, label = label), vjust = -0.35, size = 3.1, lineheight = 0.95) +
+  scale_y_continuous(limits = c(0, 17), breaks = seq(0, 15, 5),
+                     expand = expansion(mult = c(0, 0))) +
+  labs(x = NULL, y = "Average winning margin") +
+  theme_minimal() +
+  theme(panel.grid = element_blank(), axis.line = element_line(color = "gray60"))
+```
+
+```{r round-tests, include=FALSE}
+margin_64   <- games$game_margin[games$round == 64]
+margin_32   <- games$game_margin[games$round == 32]
+margin_late <- games$game_margin[games$round <= 16]
+
+t.test(margin_64, margin_32)
+t.test(margin_32, margin_late)
+```
+
+Margins shrink in the early rounds (**Figure 4**). The average falls from 13.2 points in the Round of 64 to 11.4 in the Round of 32 and 9.8 from the Sweet 16 onward, and each drop is statistically significant ($p < 0.001$, Welch's $t$-tests). From the Sweet 16 on, the rounds cannot be told apart.
+
+## By Seed Gap
+
+```{r seed-plot, echo=FALSE, fig.width=6.5, fig.height=3.6, fig.align="center", fig.cap="Average winning margin by seed gap, with 95 percent confidence intervals"}
+by_seed <- games %>%
+  mutate(gap = cut(seed_gap, c(-1, 3, 7, 11, 15),
+                   labels = c("0 to 3", "4 to 7", "8 to 11", "12 to 15"))) %>%
+  group_by(gap) %>%
+  summarize(
+    n    = n(),
+    mean = mean(game_margin),
+    low  = t.test(game_margin)$conf.int[1],
+    high = t.test(game_margin)$conf.int[2]
+  ) %>%
+  mutate(
+    name  = paste0(gap, "\n", n, " games"),
+    name  = factor(name, levels = name),
+    label = sprintf("%.1f\n(%.1f, %.1f)", mean, low, high)
+  )
+
+ggplot(by_seed, aes(name, mean)) +
+  geom_errorbar(aes(ymin = low, ymax = high), width = 0.1,
+                color = "gray45", linewidth = 0.7) +
+  geom_point(color = "#e31a1c", size = 3) +
+  geom_text(aes(y = high, label = label), vjust = -0.35, size = 3.1, lineheight = 0.95) +
+  scale_y_continuous(limits = c(0, 26), breaks = seq(0, 25, 5),
+                     expand = expansion(mult = c(0, 0))) +
+  labs(x = "Difference between the two seeds", y = "Average winning margin") +
+  theme_minimal() +
+  theme(panel.grid = element_blank(), axis.line = element_line(color = "gray60"))
+```
+
+Margins grow with the gap between the two seeds, from an average of 9.7 points when the teams are within three seeds of each other to 21.1 when they are at least twelve apart (**Figure 5**). This is consistent with the pattern by round: the average seed gap falls from 8.0 in the Round of 64 to 1.8 in the championship, so the lopsided matchups disappear as the tournament goes on.
+
+# Square Frequencies
+
+```{r square-heatmap, echo=FALSE, fig.width=6, fig.height=6, fig.align="center", out.width="85%", fig.cap="Times each square has hit, 1985--2026. Red squares have hit more often than the average of 25.8, and blue squares less often."}
+squares <- games %>% count(w_digit, l_digit)
+average <- nrow(games) / 100
+
+ggplot(squares, aes(factor(w_digit), factor(l_digit), fill = n)) +
+  geom_tile(color = "white", linewidth = 0.8) +
+  geom_text(aes(label = n, color = n > 38), size = 3.8) +
+  scale_fill_gradient2(low = "#2166ac", mid = "#f7f7f7", high = "#b2182b",
+                       midpoint = average, guide = "none") +
+  scale_color_manual(values = c("black", "white"), guide = "none") +
+  scale_x_discrete(position = "top") +
+  scale_y_discrete(limits = rev(as.character(0:9))) +
+  coord_equal() +
+  labs(x = "Winner's last digit", y = "Loser's last digit") +
+  theme_minimal(base_size = 12) +
+  theme(panel.grid = element_blank())
+```
+
+**Figure 6** shows how often each square has hit. If all squares were equally likely, each would have hit about 26 times. Instead, $(2, 0)$, $(2, 8)$, and $(4, 1)$ have each hit 45 times, while $(7, 7)$ has hit only 12. The most frequent squares form a diagonal band, which corresponds to digit margins of 2, 3, and 4.
+
+```{r empty-squares, echo=FALSE}
+empty_squares <- games %>%
+  group_by(round) %>%
+  summarize(
+    games      = n(),
+    per_square = n() / 100,
+    never_hit  = 100 - n_distinct(w_digit, l_digit)
+  ) %>%
+  arrange(desc(round)) %>%
+  mutate(round = c("Round of 64", "Round of 32", "Sweet 16",
+                   "Elite Eight", "Final Four", "Championship"))
+
+knitr::kable(empty_squares, digits = 1, format.args = list(big.mark = ","),
+             col.names = c("Round", "Games", "Games per square", "Squares never hit"),
+             caption = "How thinly each round covers the board")
+```
+
+These counts combine all six rounds, and they cannot be separated with confidence. **Table 4** shows why. The Round of 64 averages 13 games per square, but the championship has fewer games than squares, and 63 of the 100 have never hit. Counting describes the full board, but it cannot describe the board in each round. Pricing a square requires both, and that requires a model.
+
+\newpage
+
+# Appendix: Preprocessing Script {- #appendix}
+
+```{r, eval=FALSE, code=readLines("../Data/preprocessing.R")}
+```
+
+___
+
+# References {-}
