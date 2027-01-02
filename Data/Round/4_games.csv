@@ -1,0 +1,83 @@
+"w_seed","w_team","w_score","l_seed","l_team","l_score","game_margin","w_digit","l_digit","digit_margin","seed_gap","round","year"
+1,"Georgetown",77,1,"St. John's",59,18,7,9,8,0,4,1985
+8,"Villanova",52,2,"Memphis State",45,7,2,5,7,6,4,1985
+1,"Duke",71,1,"Kansas",67,4,1,7,4,0,4,1986
+2,"Louisville",88,11,"LSU",77,11,8,7,1,9,4,1986
+2,"Syracuse",77,6,"Providence",63,14,7,3,4,4,4,1987
+1,"Indiana",97,1,"UNLV",93,4,7,3,4,0,4,1987
+6,"Kansas",66,2,"Duke",59,7,6,9,7,4,4,1988
+1,"Oklahoma",86,1,"Arizona",78,8,6,8,8,0,4,1988
+3,"Seton Hall",95,2,"Duke",78,17,5,8,7,1,4,1989
+3,"Michigan",83,1,"Illinois",81,2,3,1,2,2,4,1989
+3,"Duke",97,4,"Arkansas",83,14,7,3,4,1,4,1990
+1,"UNLV",90,4,"Georgia Tech",81,9,0,1,9,3,4,1990
+3,"Kansas",79,1,"North Carolina",73,6,9,3,6,2,4,1991
+2,"Duke",79,1,"UNLV",77,2,9,7,2,1,4,1991
+1,"Duke",81,2,"Indiana",78,3,1,8,3,1,4,1992
+6,"Michigan",76,4,"Cincinnati",72,4,6,2,4,2,4,1992
+1,"North Carolina",78,2,"Kansas",68,10,8,8,0,1,4,1993
+1,"Michigan",81,1,"Kentucky",78,3,1,8,3,0,4,1993
+2,"Duke",70,3,"Florida",65,5,0,5,5,1,4,1994
+1,"Arkansas",91,2,"Arizona",82,9,1,2,9,1,4,1994
+1,"UCLA",74,4,"Oklahoma State",61,13,4,1,3,3,4,1995
+2,"Arkansas",75,2,"North Carolina",68,7,5,8,7,0,4,1995
+1,"Kentucky",81,1,"Massachusetts",74,7,1,4,7,0,4,1996
+4,"Syracuse",77,5,"Mississippi State",69,8,7,9,8,1,4,1996
+4,"Arizona",66,1,"North Carolina",58,8,6,8,8,3,4,1997
+1,"Kentucky",78,1,"Minnesota",69,9,8,9,9,0,4,1997
+3,"Utah",65,1,"North Carolina",59,6,5,9,6,2,4,1998
+2,"Kentucky",86,3,"Stanford",85,1,6,5,1,1,4,1998
+1,"Duke",68,1,"Michigan State",62,6,8,2,6,0,4,1999
+1,"Connecticut",64,4,"Ohio State",58,6,4,8,6,3,4,1999
+5,"Florida",71,8,"North Carolina",59,12,1,9,2,3,4,2000
+1,"Michigan State",53,8,"Wisconsin",41,12,3,1,2,7,4,2000
+1,"Duke",95,3,"Maryland",84,11,5,4,1,2,4,2001
+2,"Arizona",80,1,"Michigan State",61,19,0,1,9,1,4,2001
+1,"Maryland",97,1,"Kansas",88,9,7,8,9,0,4,2002
+5,"Indiana",73,2,"Oklahoma",64,9,3,4,9,3,4,2002
+3,"Syracuse",95,1,"Texas",84,11,5,4,1,2,4,2003
+2,"Kansas",94,3,"Marquette",61,33,4,1,3,1,4,2003
+3,"Georgia Tech",67,2,"Oklahoma State",65,2,7,5,2,1,4,2004
+2,"Connecticut",79,1,"Duke",78,1,9,8,1,1,4,2004
+1,"Illinois",72,4,"Louisville",57,15,2,7,5,3,4,2005
+1,"North Carolina",87,5,"Michigan State",71,16,7,1,6,4,4,2005
+2,"UCLA",59,4,"LSU",45,14,9,5,4,2,4,2006
+3,"Florida",73,11,"George Mason",58,15,3,8,5,8,4,2006
+1,"Florida",76,2,"UCLA",66,10,6,6,0,1,4,2007
+1,"Ohio State",67,2,"Georgetown",60,7,7,0,7,1,4,2007
+1,"Kansas",84,1,"North Carolina",66,18,4,6,8,0,4,2008
+1,"Memphis",78,1,"UCLA",63,15,8,3,5,0,4,2008
+2,"Michigan State",82,1,"Connecticut",73,9,2,3,9,1,4,2009
+1,"North Carolina",83,3,"Villanova",69,14,3,9,4,2,4,2009
+5,"Butler",52,5,"Michigan State",50,2,2,0,2,0,4,2010
+1,"Duke",78,2,"West Virginia",57,21,8,7,1,1,4,2010
+3,"Connecticut",56,4,"Kentucky",55,1,6,5,1,1,4,2011
+8,"Butler",70,11,"VCU",62,8,0,2,8,3,4,2011
+1,"Kentucky",69,4,"Louisville",61,8,9,1,8,3,4,2012
+2,"Kansas",64,2,"Ohio State",62,2,4,2,2,0,4,2012
+1,"Louisville",72,9,"Wichita State",68,4,2,8,4,8,4,2013
+4,"Michigan",61,4,"Syracuse",56,5,1,6,5,0,4,2013
+8,"Kentucky",74,2,"Wisconsin",73,1,4,3,1,6,4,2014
+7,"UConn",63,1,"Florida",53,10,3,3,0,6,4,2014
+1,"Wisconsin",71,1,"Kentucky",64,7,1,4,7,0,4,2015
+1,"Duke",81,7,"Michigan State",61,20,1,1,0,6,4,2015
+2,"Villanova",95,2,"Oklahoma",51,44,5,1,4,0,4,2016
+1,"North Carolina",83,10,"Syracuse",66,17,3,6,7,9,4,2016
+1,"Gonzaga",77,7,"South Carolina",73,4,7,3,4,6,4,2017
+1,"North Carolina",77,3,"Oregon",76,1,7,6,1,2,4,2017
+3,"Michigan",69,11,"Loyola Chicago",57,12,9,7,2,8,4,2018
+1,"Villanova",95,1,"Kansas",79,16,5,9,6,0,4,2018
+3,"Texas Tech",61,2,"Michigan State",51,10,1,1,0,1,4,2019
+1,"Virginia",63,5,"Auburn",62,1,3,2,1,4,4,2019
+1,"Gonzaga",93,11,"UCLA",90,3,3,0,3,10,4,2021
+1,"Baylor",78,2,"Houston",59,19,8,9,9,1,4,2021
+8,"North Carolina",81,2,"Duke",77,4,1,7,4,6,4,2022
+1,"Kansas",81,2,"Villanova",65,16,1,5,6,1,4,2022
+5,"San Diego State",72,9,"Florida Atlantic",71,1,2,1,1,4,4,2023
+4,"UConn",72,5,"Miami (FL)",59,13,2,9,3,1,4,2023
+1,"UConn",86,4,"Alabama",72,14,6,2,4,3,4,2024
+1,"Purdue",63,11,"NC State",50,13,3,0,3,10,4,2024
+1,"Florida",79,1,"Auburn",73,6,9,3,6,0,4,2025
+1,"Houston",70,1,"Duke",67,3,0,7,3,0,4,2025
+2,"UConn",71,3,"Illinois",62,9,1,2,9,1,4,2026
+1,"Michigan",91,1,"Arizona",73,18,1,3,8,0,4,2026

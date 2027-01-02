@@ -1,64 +1,64 @@
-"w_seed","w_team","w_score","l_seed","l_team","l_score","game_margin","w_digit","l_digit","digit_margin","round","year"
-1,"North Carolina",88,16,"Navy",52,36,8,2,6,64,1998
-8,"Charlotte",77,9,"UIC",62,15,7,2,5,64,1998
-5,"Princeton",69,12,"UNLV",57,12,9,7,2,64,1998
-4,"Michigan State",83,13,"Eastern Michigan",71,12,3,1,2,64,1998
-11,"Washington",69,6,"Xavier",68,1,9,8,1,64,1998
-14,"Richmond",62,3,"South Carolina",61,1,2,1,1,64,1998
-7,"Indiana",94,10,"Oklahoma",87,7,4,7,7,64,1998
-2,"Connecticut",93,15,"Fairleigh Dickinson",85,8,3,5,8,64,1998
-1,"Arizona",99,16,"Nicholls State",60,39,9,0,9,64,1998
-9,"Illinois State",82,8,"Tennessee",81,1,2,1,1,64,1998
-5,"Illinois",64,12,"South Alabama",51,13,4,1,3,64,1998
-4,"Maryland",82,13,"Utah State",68,14,2,8,4,64,1998
-6,"Arkansas",74,11,"Nebraska",65,9,4,5,9,64,1998
-3,"Utah",85,14,"San Francisco",68,17,5,8,7,64,1998
-10,"West Virginia",82,7,"Temple",52,30,2,2,0,64,1998
-2,"Cincinnati",65,15,"Northern Arizona",62,3,5,2,3,64,1998
-1,"Duke",99,16,"Radford",63,36,9,3,6,64,1998
-8,"Oklahoma State",74,9,"George Washington",59,15,4,9,5,64,1998
-5,"Syracuse",63,12,"Iona",61,2,3,1,2,64,1998
-4,"New Mexico",79,13,"Butler",62,17,9,2,7,64,1998
-6,"UCLA",65,11,"Miami (FL)",62,3,5,2,3,64,1998
-3,"Michigan",80,14,"Davidson",61,19,0,1,9,64,1998
-10,"Saint Louis",51,7,"Massachusetts",46,5,1,6,5,64,1998
-2,"Kentucky",82,15,"South Carolina State",67,15,2,7,5,64,1998
-1,"Kansas",110,16,"Prairie View A&M",52,58,0,2,8,64,1998
-8,"Rhode Island",97,9,"Murray State",74,23,7,4,3,64,1998
-12,"Florida State",96,5,"TCU",87,9,6,7,9,64,1998
-13,"Valparaiso",70,4,"Ole Miss",69,1,0,9,1,64,1998
-11,"Western Michigan",75,6,"Clemson",72,3,5,2,3,64,1998
-3,"Stanford",67,14,"College of Charleston",57,10,7,7,0,64,1998
-10,"Detroit",66,7,"St. John's",64,2,6,4,2,64,1998
-2,"Purdue",95,15,"Delaware",56,39,5,6,9,64,1998
-1,"North Carolina",93,8,"Charlotte",83,10,3,3,0,32,1998
-4,"Michigan State",63,5,"Princeton",56,7,3,6,7,32,1998
-11,"Washington",81,14,"Richmond",66,15,1,6,5,32,1998
-2,"Connecticut",78,7,"Indiana",68,10,8,8,0,32,1998
-1,"Arizona",82,9,"Illinois State",49,33,2,9,3,32,1998
-4,"Maryland",67,5,"Illinois",61,6,7,1,6,32,1998
-3,"Utah",75,6,"Arkansas",69,6,5,9,6,32,1998
-10,"West Virginia",75,2,"Cincinnati",74,1,5,4,1,32,1998
-1,"Duke",79,8,"Oklahoma State",73,6,9,3,6,32,1998
-5,"Syracuse",56,4,"New Mexico",46,10,6,6,0,32,1998
-6,"UCLA",85,3,"Michigan",82,3,5,2,3,32,1998
-2,"Kentucky",88,10,"Saint Louis",61,27,8,1,7,32,1998
-8,"Rhode Island",80,1,"Kansas",75,5,0,5,5,32,1998
-13,"Valparaiso",83,12,"Florida State",77,6,3,7,6,32,1998
-3,"Stanford",83,11,"Western Michigan",65,18,3,5,8,32,1998
-2,"Purdue",80,10,"Detroit",65,15,0,5,5,32,1998
-1,"North Carolina",73,4,"Michigan State",58,15,3,8,5,16,1998
-2,"Connecticut",75,11,"Washington",74,1,5,4,1,16,1998
-1,"Arizona",87,4,"Maryland",79,8,7,9,8,16,1998
-3,"Utah",65,10,"West Virginia",62,3,5,2,3,16,1998
-1,"Duke",80,5,"Syracuse",67,13,0,7,3,16,1998
-2,"Kentucky",94,6,"UCLA",68,26,4,8,6,16,1998
-8,"Rhode Island",74,13,"Valparaiso",68,6,4,8,6,16,1998
-3,"Stanford",67,2,"Purdue",59,8,7,9,8,16,1998
-1,"North Carolina",75,2,"Connecticut",64,11,5,4,1,8,1998
-3,"Utah",76,1,"Arizona",51,25,6,1,5,8,1998
-2,"Kentucky",86,1,"Duke",84,2,6,4,2,8,1998
-3,"Stanford",79,8,"Rhode Island",77,2,9,7,2,8,1998
-3,"Utah",65,1,"North Carolina",59,6,5,9,6,4,1998
-2,"Kentucky",86,3,"Stanford",85,1,6,5,1,4,1998
-2,"Kentucky",78,3,"Utah",69,9,8,9,9,2,1998
+"w_seed","w_team","w_score","l_seed","l_team","l_score","game_margin","w_digit","l_digit","digit_margin","seed_gap","round","year"
+1,"North Carolina",88,16,"Navy",52,36,8,2,6,15,64,1998
+8,"Charlotte",77,9,"UIC",62,15,7,2,5,1,64,1998
+5,"Princeton",69,12,"UNLV",57,12,9,7,2,7,64,1998
+4,"Michigan State",83,13,"Eastern Michigan",71,12,3,1,2,9,64,1998
+11,"Washington",69,6,"Xavier",68,1,9,8,1,5,64,1998
+14,"Richmond",62,3,"South Carolina",61,1,2,1,1,11,64,1998
+7,"Indiana",94,10,"Oklahoma",87,7,4,7,7,3,64,1998
+2,"Connecticut",93,15,"Fairleigh Dickinson",85,8,3,5,8,13,64,1998
+1,"Arizona",99,16,"Nicholls State",60,39,9,0,9,15,64,1998
+9,"Illinois State",82,8,"Tennessee",81,1,2,1,1,1,64,1998
+5,"Illinois",64,12,"South Alabama",51,13,4,1,3,7,64,1998
+4,"Maryland",82,13,"Utah State",68,14,2,8,4,9,64,1998
+6,"Arkansas",74,11,"Nebraska",65,9,4,5,9,5,64,1998
+3,"Utah",85,14,"San Francisco",68,17,5,8,7,11,64,1998
+10,"West Virginia",82,7,"Temple",52,30,2,2,0,3,64,1998
+2,"Cincinnati",65,15,"Northern Arizona",62,3,5,2,3,13,64,1998
+1,"Duke",99,16,"Radford",63,36,9,3,6,15,64,1998
+8,"Oklahoma State",74,9,"George Washington",59,15,4,9,5,1,64,1998
+5,"Syracuse",63,12,"Iona",61,2,3,1,2,7,64,1998
+4,"New Mexico",79,13,"Butler",62,17,9,2,7,9,64,1998
+6,"UCLA",65,11,"Miami (FL)",62,3,5,2,3,5,64,1998
+3,"Michigan",80,14,"Davidson",61,19,0,1,9,11,64,1998
+10,"Saint Louis",51,7,"Massachusetts",46,5,1,6,5,3,64,1998
+2,"Kentucky",82,15,"South Carolina State",67,15,2,7,5,13,64,1998
+1,"Kansas",110,16,"Prairie View A&M",52,58,0,2,8,15,64,1998
+8,"Rhode Island",97,9,"Murray State",74,23,7,4,3,1,64,1998
+12,"Florida State",96,5,"TCU",87,9,6,7,9,7,64,1998
+13,"Valparaiso",70,4,"Ole Miss",69,1,0,9,1,9,64,1998
+11,"Western Michigan",75,6,"Clemson",72,3,5,2,3,5,64,1998
+3,"Stanford",67,14,"College of Charleston",57,10,7,7,0,11,64,1998
+10,"Detroit",66,7,"St. John's",64,2,6,4,2,3,64,1998
+2,"Purdue",95,15,"Delaware",56,39,5,6,9,13,64,1998
+1,"North Carolina",93,8,"Charlotte",83,10,3,3,0,7,32,1998
+4,"Michigan State",63,5,"Princeton",56,7,3,6,7,1,32,1998
+11,"Washington",81,14,"Richmond",66,15,1,6,5,3,32,1998
+2,"Connecticut",78,7,"Indiana",68,10,8,8,0,5,32,1998
+1,"Arizona",82,9,"Illinois State",49,33,2,9,3,8,32,1998
+4,"Maryland",67,5,"Illinois",61,6,7,1,6,1,32,1998
+3,"Utah",75,6,"Arkansas",69,6,5,9,6,3,32,1998
+10,"West Virginia",75,2,"Cincinnati",74,1,5,4,1,8,32,1998
+1,"Duke",79,8,"Oklahoma State",73,6,9,3,6,7,32,1998
+5,"Syracuse",56,4,"New Mexico",46,10,6,6,0,1,32,1998
+6,"UCLA",85,3,"Michigan",82,3,5,2,3,3,32,1998
+2,"Kentucky",88,10,"Saint Louis",61,27,8,1,7,8,32,1998
+8,"Rhode Island",80,1,"Kansas",75,5,0,5,5,7,32,1998
+13,"Valparaiso",83,12,"Florida State",77,6,3,7,6,1,32,1998
+3,"Stanford",83,11,"Western Michigan",65,18,3,5,8,8,32,1998
+2,"Purdue",80,10,"Detroit",65,15,0,5,5,8,32,1998
+1,"North Carolina",73,4,"Michigan State",58,15,3,8,5,3,16,1998
+2,"Connecticut",75,11,"Washington",74,1,5,4,1,9,16,1998
+1,"Arizona",87,4,"Maryland",79,8,7,9,8,3,16,1998
+3,"Utah",65,10,"West Virginia",62,3,5,2,3,7,16,1998
+1,"Duke",80,5,"Syracuse",67,13,0,7,3,4,16,1998
+2,"Kentucky",94,6,"UCLA",68,26,4,8,6,4,16,1998
+8,"Rhode Island",74,13,"Valparaiso",68,6,4,8,6,5,16,1998
+3,"Stanford",67,2,"Purdue",59,8,7,9,8,1,16,1998
+1,"North Carolina",75,2,"Connecticut",64,11,5,4,1,1,8,1998
+3,"Utah",76,1,"Arizona",51,25,6,1,5,2,8,1998
+2,"Kentucky",86,1,"Duke",84,2,6,4,2,1,8,1998
+3,"Stanford",79,8,"Rhode Island",77,2,9,7,2,5,8,1998
+3,"Utah",65,1,"North Carolina",59,6,5,9,6,2,4,1998
+2,"Kentucky",86,3,"Stanford",85,1,6,5,1,1,4,1998
+2,"Kentucky",78,3,"Utah",69,9,8,9,9,1,2,1998

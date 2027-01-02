@@ -1,64 +1,64 @@
-"w_seed","w_team","w_score","l_seed","l_team","l_score","game_margin","w_digit","l_digit","digit_margin","round","year"
-1,"Illinois",67,16,"Fairleigh Dickinson",55,12,7,5,2,64,2005
-9,"Nevada",61,8,"Texas",57,4,1,7,4,64,2005
-12,"UW–Milwaukee",83,5,"Alabama",73,10,3,3,0,64,2005
-4,"Boston College",85,13,"Pennsylvania",65,20,5,5,0,64,2005
-11,"UAB",82,6,"LSU",68,14,2,8,4,64,2005
-3,"Arizona",66,14,"Utah State",53,13,6,3,3,64,2005
-7,"Southern Illinois",65,10,"St. Mary's",56,9,5,6,9,64,2005
-2,"Oklahoma State",63,15,"Southeastern Louisiana",50,13,3,0,3,64,2005
-1,"Washington",88,16,"Montana",77,11,8,7,1,64,2005
-8,"Pacific",79,9,"Pittsburgh",71,8,9,1,8,64,2005
-5,"Georgia Tech",80,12,"George Washington",68,12,0,8,2,64,2005
-4,"Louisville",68,13,"Louisiana-Lafayette",62,6,8,2,6,64,2005
-6,"Texas Tech",78,11,"UCLA",66,12,8,6,2,64,2005
-3,"Gonzaga",74,14,"Winthrop",64,10,4,4,0,64,2005
-7,"West Virginia",63,10,"Creighton",61,2,3,1,2,64,2005
-2,"Wake Forest",70,15,"UT-Chattanooga",54,16,0,4,6,64,2005
-1,"North Carolina",96,16,"Oakland",68,28,6,8,8,64,2005
-9,"Iowa State",64,8,"Minnesota",53,11,4,3,1,64,2005
-5,"Villanova",55,12,"New Mexico",47,8,5,7,8,64,2005
-4,"Florida",67,13,"Ohio",62,5,7,2,5,64,2005
-6,"Wisconsin",57,11,"Northern Iowa",52,5,7,2,5,64,2005
-14,"Bucknell",64,3,"Kansas",63,1,4,3,1,64,2005
-10,"NC State",75,7,"Charlotte",63,12,5,3,2,64,2005
-2,"Connecticut",77,15,"UCF",71,6,7,1,6,64,2005
-1,"Duke",57,16,"Delaware State",46,11,7,6,1,64,2005
-9,"Mississippi State",93,8,"Stanford",70,23,3,0,3,64,2005
-5,"Michigan State",89,12,"Old Dominion",81,8,9,1,8,64,2005
-13,"Vermont",60,4,"Syracuse",57,3,0,7,3,64,2005
-6,"Utah",60,11,"UTEP",54,6,0,4,6,64,2005
-3,"Oklahoma",84,14,"Niagara",67,17,4,7,7,64,2005
-7,"Cincinnati",76,10,"Iowa",64,12,6,4,2,64,2005
-2,"Kentucky",72,15,"Eastern Kentucky",64,8,2,4,8,64,2005
-1,"Illinois",71,9,"Nevada",59,12,1,9,2,32,2005
-12,"UW–Milwaukee",83,4,"Boston College",75,8,3,5,8,32,2005
-3,"Arizona",85,11,"UAB",63,22,5,3,2,32,2005
-2,"Oklahoma State",85,7,"Southern Illinois",77,8,5,7,8,32,2005
-1,"Washington",97,8,"Pacific",79,18,7,9,8,32,2005
-4,"Louisville",76,5,"Georgia Tech",54,22,6,4,2,32,2005
-6,"Texas Tech",71,3,"Gonzaga",69,2,1,9,2,32,2005
-7,"West Virginia",111,2,"Wake Forest",105,6,1,5,6,32,2005
-1,"North Carolina",92,9,"Iowa State",65,27,2,5,7,32,2005
-5,"Villanova",76,4,"Florida",65,11,6,5,1,32,2005
-6,"Wisconsin",71,14,"Bucknell",62,9,1,2,9,32,2005
-10,"NC State",65,2,"Connecticut",62,3,5,2,3,32,2005
-1,"Duke",63,9,"Mississippi State",55,8,3,5,8,32,2005
-5,"Michigan State",72,13,"Vermont",61,11,2,1,1,32,2005
-6,"Utah",67,3,"Oklahoma",58,9,7,8,9,32,2005
-2,"Kentucky",69,7,"Cincinnati",60,9,9,0,9,32,2005
-1,"Illinois",77,12,"UW–Milwaukee",63,14,7,3,4,16,2005
-3,"Arizona",79,2,"Oklahoma State",78,1,9,8,1,16,2005
-4,"Louisville",93,1,"Washington",79,14,3,9,4,16,2005
-7,"West Virginia",65,6,"Texas Tech",60,5,5,0,5,16,2005
-1,"North Carolina",67,5,"Villanova",66,1,7,6,1,16,2005
-6,"Wisconsin",65,10,"NC State",56,9,5,6,9,16,2005
-5,"Michigan State",78,1,"Duke",68,10,8,8,0,16,2005
-2,"Kentucky",62,6,"Utah",52,10,2,2,0,16,2005
-1,"Illinois",90,3,"Arizona",89,1,0,9,1,8,2005
-4,"Louisville",93,7,"West Virginia",85,8,3,5,8,8,2005
-1,"North Carolina",88,6,"Wisconsin",82,6,8,2,6,8,2005
-5,"Michigan State",94,2,"Kentucky",88,6,4,8,6,8,2005
-1,"Illinois",72,4,"Louisville",57,15,2,7,5,4,2005
-1,"North Carolina",87,5,"Michigan State",71,16,7,1,6,4,2005
-1,"North Carolina",75,1,"Illinois",70,5,5,0,5,2,2005
+"w_seed","w_team","w_score","l_seed","l_team","l_score","game_margin","w_digit","l_digit","digit_margin","seed_gap","round","year"
+1,"Illinois",67,16,"Fairleigh Dickinson",55,12,7,5,2,15,64,2005
+9,"Nevada",61,8,"Texas",57,4,1,7,4,1,64,2005
+12,"UW–Milwaukee",83,5,"Alabama",73,10,3,3,0,7,64,2005
+4,"Boston College",85,13,"Pennsylvania",65,20,5,5,0,9,64,2005
+11,"UAB",82,6,"LSU",68,14,2,8,4,5,64,2005
+3,"Arizona",66,14,"Utah State",53,13,6,3,3,11,64,2005
+7,"Southern Illinois",65,10,"St. Mary's",56,9,5,6,9,3,64,2005
+2,"Oklahoma State",63,15,"Southeastern Louisiana",50,13,3,0,3,13,64,2005
+1,"Washington",88,16,"Montana",77,11,8,7,1,15,64,2005
+8,"Pacific",79,9,"Pittsburgh",71,8,9,1,8,1,64,2005
+5,"Georgia Tech",80,12,"George Washington",68,12,0,8,2,7,64,2005
+4,"Louisville",68,13,"Louisiana-Lafayette",62,6,8,2,6,9,64,2005
+6,"Texas Tech",78,11,"UCLA",66,12,8,6,2,5,64,2005
+3,"Gonzaga",74,14,"Winthrop",64,10,4,4,0,11,64,2005
+7,"West Virginia",63,10,"Creighton",61,2,3,1,2,3,64,2005
+2,"Wake Forest",70,15,"UT-Chattanooga",54,16,0,4,6,13,64,2005
+1,"North Carolina",96,16,"Oakland",68,28,6,8,8,15,64,2005
+9,"Iowa State",64,8,"Minnesota",53,11,4,3,1,1,64,2005
+5,"Villanova",55,12,"New Mexico",47,8,5,7,8,7,64,2005
+4,"Florida",67,13,"Ohio",62,5,7,2,5,9,64,2005
+6,"Wisconsin",57,11,"Northern Iowa",52,5,7,2,5,5,64,2005
+14,"Bucknell",64,3,"Kansas",63,1,4,3,1,11,64,2005
+10,"NC State",75,7,"Charlotte",63,12,5,3,2,3,64,2005
+2,"Connecticut",77,15,"UCF",71,6,7,1,6,13,64,2005
+1,"Duke",57,16,"Delaware State",46,11,7,6,1,15,64,2005
+9,"Mississippi State",93,8,"Stanford",70,23,3,0,3,1,64,2005
+5,"Michigan State",89,12,"Old Dominion",81,8,9,1,8,7,64,2005
+13,"Vermont",60,4,"Syracuse",57,3,0,7,3,9,64,2005
+6,"Utah",60,11,"UTEP",54,6,0,4,6,5,64,2005
+3,"Oklahoma",84,14,"Niagara",67,17,4,7,7,11,64,2005
+7,"Cincinnati",76,10,"Iowa",64,12,6,4,2,3,64,2005
+2,"Kentucky",72,15,"Eastern Kentucky",64,8,2,4,8,13,64,2005
+1,"Illinois",71,9,"Nevada",59,12,1,9,2,8,32,2005
+12,"UW–Milwaukee",83,4,"Boston College",75,8,3,5,8,8,32,2005
+3,"Arizona",85,11,"UAB",63,22,5,3,2,8,32,2005
+2,"Oklahoma State",85,7,"Southern Illinois",77,8,5,7,8,5,32,2005
+1,"Washington",97,8,"Pacific",79,18,7,9,8,7,32,2005
+4,"Louisville",76,5,"Georgia Tech",54,22,6,4,2,1,32,2005
+6,"Texas Tech",71,3,"Gonzaga",69,2,1,9,2,3,32,2005
+7,"West Virginia",111,2,"Wake Forest",105,6,1,5,6,5,32,2005
+1,"North Carolina",92,9,"Iowa State",65,27,2,5,7,8,32,2005
+5,"Villanova",76,4,"Florida",65,11,6,5,1,1,32,2005
+6,"Wisconsin",71,14,"Bucknell",62,9,1,2,9,8,32,2005
+10,"NC State",65,2,"Connecticut",62,3,5,2,3,8,32,2005
+1,"Duke",63,9,"Mississippi State",55,8,3,5,8,8,32,2005
+5,"Michigan State",72,13,"Vermont",61,11,2,1,1,8,32,2005
+6,"Utah",67,3,"Oklahoma",58,9,7,8,9,3,32,2005
+2,"Kentucky",69,7,"Cincinnati",60,9,9,0,9,5,32,2005
+1,"Illinois",77,12,"UW–Milwaukee",63,14,7,3,4,11,16,2005
+3,"Arizona",79,2,"Oklahoma State",78,1,9,8,1,1,16,2005
+4,"Louisville",93,1,"Washington",79,14,3,9,4,3,16,2005
+7,"West Virginia",65,6,"Texas Tech",60,5,5,0,5,1,16,2005
+1,"North Carolina",67,5,"Villanova",66,1,7,6,1,4,16,2005
+6,"Wisconsin",65,10,"NC State",56,9,5,6,9,4,16,2005
+5,"Michigan State",78,1,"Duke",68,10,8,8,0,4,16,2005
+2,"Kentucky",62,6,"Utah",52,10,2,2,0,4,16,2005
+1,"Illinois",90,3,"Arizona",89,1,0,9,1,2,8,2005
+4,"Louisville",93,7,"West Virginia",85,8,3,5,8,3,8,2005
+1,"North Carolina",88,6,"Wisconsin",82,6,8,2,6,5,8,2005
+5,"Michigan State",94,2,"Kentucky",88,6,4,8,6,3,8,2005
+1,"Illinois",72,4,"Louisville",57,15,2,7,5,3,4,2005
+1,"North Carolina",87,5,"Michigan State",71,16,7,1,6,4,4,2005
+1,"North Carolina",75,1,"Illinois",70,5,5,0,5,0,2,2005

@@ -1,64 +1,64 @@
-"w_seed","w_team","w_score","l_seed","l_team","l_score","game_margin","w_digit","l_digit","digit_margin","round","year"
-1,"North Carolina",113,16,"Mount St. Mary's",74,39,3,4,9,64,2008
-9,"Arkansas",86,8,"Indiana",72,14,6,2,4,64,2008
-5,"Notre Dame",68,12,"George Mason",50,18,8,0,8,64,2008
-4,"Washington State",71,13,"Winthrop",40,31,1,0,1,64,2008
-6,"Oklahoma",72,11,"Saint Joseph's",64,8,2,4,8,64,2008
-3,"Louisville",79,14,"Boise State",61,18,9,1,8,64,2008
-7,"Butler",81,10,"South Alabama",61,20,1,1,0,64,2008
-2,"Tennessee",72,15,"American",57,15,2,7,5,64,2008
-1,"Kansas",85,16,"Portland State",61,24,5,1,4,64,2008
-8,"UNLV",71,9,"Kent State",58,13,1,8,3,64,2008
-12,"Villanova",75,5,"Clemson",69,6,5,9,6,64,2008
-13,"Siena",83,4,"Vanderbilt",62,21,3,2,1,64,2008
-11,"Kansas State",80,6,"USC",67,13,0,7,3,64,2008
-3,"Wisconsin",71,14,"Cal State Fullerton",56,15,1,6,5,64,2008
-10,"Davidson",82,7,"Gonzaga",76,6,2,6,6,64,2008
-2,"Georgetown",66,15,"UMBC",47,19,6,7,9,64,2008
-1,"Memphis",87,16,"Texas–Arlington",63,24,7,3,4,64,2008
-8,"Mississippi State",76,9,"Oregon",69,7,6,9,7,64,2008
-5,"Michigan State",72,12,"Temple",61,11,2,1,1,64,2008
-4,"Pittsburgh",82,13,"Oral Roberts",63,19,2,3,9,64,2008
-6,"Marquette",74,11,"Kentucky",66,8,4,6,8,64,2008
-3,"Stanford",77,14,"Cornell",53,24,7,3,4,64,2008
-7,"Miami (FL)",78,10,"Saint Mary's (CA)",64,14,8,4,4,64,2008
-2,"Texas",74,15,"Austin Peay",54,20,4,4,0,64,2008
-1,"UCLA",70,16,"Mississippi Valley State",29,41,0,9,1,64,2008
-9,"Texas A&M",67,8,"BYU",62,5,7,2,5,64,2008
-12,"Western Kentucky",101,5,"Drake",99,2,1,9,2,64,2008
-13,"San Diego",70,4,"Connecticut",69,1,0,9,1,64,2008
-6,"Purdue",90,11,"Baylor",79,11,0,9,1,64,2008
-3,"Xavier",73,14,"Georgia",61,12,3,1,2,64,2008
-7,"West Virginia",75,10,"Arizona",65,10,5,5,0,64,2008
-2,"Duke",71,15,"Belmont",70,1,1,0,1,64,2008
-1,"North Carolina",108,9,"Arkansas",77,31,8,7,1,32,2008
-4,"Washington State",61,5,"Notre Dame",41,20,1,1,0,32,2008
-3,"Louisville",78,6,"Oklahoma",48,30,8,8,0,32,2008
-2,"Tennessee",76,7,"Butler",71,5,6,1,5,32,2008
-1,"Kansas",75,8,"UNLV",56,19,5,6,9,32,2008
-12,"Villanova",84,13,"Siena",72,12,4,2,2,32,2008
-3,"Wisconsin",72,11,"Kansas State",55,17,2,5,7,32,2008
-10,"Davidson",74,2,"Georgetown",70,4,4,0,4,32,2008
-1,"Memphis",77,8,"Mississippi State",74,3,7,4,3,32,2008
-5,"Michigan State",65,4,"Pittsburgh",54,11,5,4,1,32,2008
-3,"Stanford",82,6,"Marquette",81,1,2,1,1,32,2008
-2,"Texas",75,7,"Miami (FL)",72,3,5,2,3,32,2008
-1,"UCLA",51,9,"Texas A&M",49,2,1,9,2,32,2008
-12,"Western Kentucky",72,13,"San Diego",63,9,2,3,9,32,2008
-3,"Xavier",85,6,"Purdue",78,7,5,8,7,32,2008
-7,"West Virginia",73,2,"Duke",67,6,3,7,6,32,2008
-1,"North Carolina",68,4,"Washington State",47,21,8,7,1,16,2008
-3,"Louisville",79,2,"Tennessee",60,19,9,0,9,16,2008
-1,"Kansas",72,12,"Villanova",57,15,2,7,5,16,2008
-10,"Davidson",73,3,"Wisconsin",56,17,3,6,7,16,2008
-1,"Memphis",92,5,"Michigan State",74,18,2,4,8,16,2008
-2,"Texas",82,3,"Stanford",62,20,2,2,0,16,2008
-1,"UCLA",88,12,"Western Kentucky",78,10,8,8,0,16,2008
-3,"Xavier",79,7,"West Virginia",75,4,9,5,4,16,2008
-1,"North Carolina",83,3,"Louisville",73,10,3,3,0,8,2008
-1,"Kansas",59,10,"Davidson",57,2,9,7,2,8,2008
-1,"Memphis",85,2,"Texas",67,18,5,7,8,8,2008
-1,"UCLA",76,3,"Xavier",57,19,6,7,9,8,2008
-1,"Kansas",84,1,"North Carolina",66,18,4,6,8,4,2008
-1,"Memphis",78,1,"UCLA",63,15,8,3,5,4,2008
-1,"Kansas",75,1,"Memphis",68,7,5,8,7,2,2008
+"w_seed","w_team","w_score","l_seed","l_team","l_score","game_margin","w_digit","l_digit","digit_margin","seed_gap","round","year"
+1,"North Carolina",113,16,"Mount St. Mary's",74,39,3,4,9,15,64,2008
+9,"Arkansas",86,8,"Indiana",72,14,6,2,4,1,64,2008
+5,"Notre Dame",68,12,"George Mason",50,18,8,0,8,7,64,2008
+4,"Washington State",71,13,"Winthrop",40,31,1,0,1,9,64,2008
+6,"Oklahoma",72,11,"Saint Joseph's",64,8,2,4,8,5,64,2008
+3,"Louisville",79,14,"Boise State",61,18,9,1,8,11,64,2008
+7,"Butler",81,10,"South Alabama",61,20,1,1,0,3,64,2008
+2,"Tennessee",72,15,"American",57,15,2,7,5,13,64,2008
+1,"Kansas",85,16,"Portland State",61,24,5,1,4,15,64,2008
+8,"UNLV",71,9,"Kent State",58,13,1,8,3,1,64,2008
+12,"Villanova",75,5,"Clemson",69,6,5,9,6,7,64,2008
+13,"Siena",83,4,"Vanderbilt",62,21,3,2,1,9,64,2008
+11,"Kansas State",80,6,"USC",67,13,0,7,3,5,64,2008
+3,"Wisconsin",71,14,"Cal State Fullerton",56,15,1,6,5,11,64,2008
+10,"Davidson",82,7,"Gonzaga",76,6,2,6,6,3,64,2008
+2,"Georgetown",66,15,"UMBC",47,19,6,7,9,13,64,2008
+1,"Memphis",87,16,"Texas–Arlington",63,24,7,3,4,15,64,2008
+8,"Mississippi State",76,9,"Oregon",69,7,6,9,7,1,64,2008
+5,"Michigan State",72,12,"Temple",61,11,2,1,1,7,64,2008
+4,"Pittsburgh",82,13,"Oral Roberts",63,19,2,3,9,9,64,2008
+6,"Marquette",74,11,"Kentucky",66,8,4,6,8,5,64,2008
+3,"Stanford",77,14,"Cornell",53,24,7,3,4,11,64,2008
+7,"Miami (FL)",78,10,"Saint Mary's (CA)",64,14,8,4,4,3,64,2008
+2,"Texas",74,15,"Austin Peay",54,20,4,4,0,13,64,2008
+1,"UCLA",70,16,"Mississippi Valley State",29,41,0,9,1,15,64,2008
+9,"Texas A&M",67,8,"BYU",62,5,7,2,5,1,64,2008
+12,"Western Kentucky",101,5,"Drake",99,2,1,9,2,7,64,2008
+13,"San Diego",70,4,"Connecticut",69,1,0,9,1,9,64,2008
+6,"Purdue",90,11,"Baylor",79,11,0,9,1,5,64,2008
+3,"Xavier",73,14,"Georgia",61,12,3,1,2,11,64,2008
+7,"West Virginia",75,10,"Arizona",65,10,5,5,0,3,64,2008
+2,"Duke",71,15,"Belmont",70,1,1,0,1,13,64,2008
+1,"North Carolina",108,9,"Arkansas",77,31,8,7,1,8,32,2008
+4,"Washington State",61,5,"Notre Dame",41,20,1,1,0,1,32,2008
+3,"Louisville",78,6,"Oklahoma",48,30,8,8,0,3,32,2008
+2,"Tennessee",76,7,"Butler",71,5,6,1,5,5,32,2008
+1,"Kansas",75,8,"UNLV",56,19,5,6,9,7,32,2008
+12,"Villanova",84,13,"Siena",72,12,4,2,2,1,32,2008
+3,"Wisconsin",72,11,"Kansas State",55,17,2,5,7,8,32,2008
+10,"Davidson",74,2,"Georgetown",70,4,4,0,4,8,32,2008
+1,"Memphis",77,8,"Mississippi State",74,3,7,4,3,7,32,2008
+5,"Michigan State",65,4,"Pittsburgh",54,11,5,4,1,1,32,2008
+3,"Stanford",82,6,"Marquette",81,1,2,1,1,3,32,2008
+2,"Texas",75,7,"Miami (FL)",72,3,5,2,3,5,32,2008
+1,"UCLA",51,9,"Texas A&M",49,2,1,9,2,8,32,2008
+12,"Western Kentucky",72,13,"San Diego",63,9,2,3,9,1,32,2008
+3,"Xavier",85,6,"Purdue",78,7,5,8,7,3,32,2008
+7,"West Virginia",73,2,"Duke",67,6,3,7,6,5,32,2008
+1,"North Carolina",68,4,"Washington State",47,21,8,7,1,3,16,2008
+3,"Louisville",79,2,"Tennessee",60,19,9,0,9,1,16,2008
+1,"Kansas",72,12,"Villanova",57,15,2,7,5,11,16,2008
+10,"Davidson",73,3,"Wisconsin",56,17,3,6,7,7,16,2008
+1,"Memphis",92,5,"Michigan State",74,18,2,4,8,4,16,2008
+2,"Texas",82,3,"Stanford",62,20,2,2,0,1,16,2008
+1,"UCLA",88,12,"Western Kentucky",78,10,8,8,0,11,16,2008
+3,"Xavier",79,7,"West Virginia",75,4,9,5,4,4,16,2008
+1,"North Carolina",83,3,"Louisville",73,10,3,3,0,2,8,2008
+1,"Kansas",59,10,"Davidson",57,2,9,7,2,9,8,2008
+1,"Memphis",85,2,"Texas",67,18,5,7,8,1,8,2008
+1,"UCLA",76,3,"Xavier",57,19,6,7,9,2,8,2008
+1,"Kansas",84,1,"North Carolina",66,18,4,6,8,0,4,2008
+1,"Memphis",78,1,"UCLA",63,15,8,3,5,0,4,2008
+1,"Kansas",75,1,"Memphis",68,7,5,8,7,0,2,2008

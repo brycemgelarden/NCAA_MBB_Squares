@@ -1,0 +1,329 @@
+"w_seed","w_team","w_score","l_seed","l_team","l_score","game_margin","w_digit","l_digit","digit_margin","seed_gap","round","year"
+1,"Georgetown",65,4,"Loyola Chicago",53,12,5,3,2,3,16,1985
+2,"Georgia Tech",61,3,"Illinois",53,8,1,3,8,1,16,1985
+1,"St. John's",86,12,"Kentucky",70,16,6,0,6,11,16,1985
+3,"NC State",61,7,"Alabama",55,6,1,5,6,4,16,1985
+8,"Villanova",46,5,"Maryland",43,3,6,3,3,3,16,1985
+2,"North Carolina",62,11,"Auburn",56,6,2,6,6,9,16,1985
+1,"Oklahoma",86,5,"Louisiana Tech",84,2,6,4,2,4,16,1985
+2,"Memphis State",59,11,"Boston College",57,2,9,7,2,9,16,1985
+1,"Duke",74,12,"DePaul",67,7,4,7,7,11,16,1986
+7,"Navy",71,14,"Cleveland State",70,1,1,0,1,7,16,1986
+1,"Kansas",96,5,"Michigan State",86,10,6,6,0,4,16,1986
+6,"NC State",70,7,"Iowa State",66,4,0,6,4,1,16,1986
+1,"Kentucky",68,5,"Alabama",63,5,8,3,5,4,16,1986
+11,"LSU",70,2,"Georgia Tech",64,6,0,4,6,9,16,1986
+8,"Auburn",70,4,"UNLV",63,7,0,3,7,4,16,1986
+2,"Louisville",94,3,"North Carolina",79,15,4,9,5,1,16,1986
+1,"North Carolina",74,5,"Notre Dame",68,6,4,8,6,4,16,1987
+2,"Syracuse",87,6,"Florida",81,6,7,1,6,4,16,1987
+1,"Georgetown",70,5,"Kansas",57,13,0,7,3,4,16,1987
+6,"Providence",103,2,"Alabama",82,21,3,2,1,4,16,1987
+1,"Indiana",88,5,"Duke",82,6,8,2,6,4,16,1987
+10,"LSU",63,3,"DePaul",58,5,3,8,5,7,16,1987
+1,"UNLV",92,12,"Wyoming",78,14,2,8,4,11,16,1987
+2,"Iowa",93,6,"Oklahoma",91,2,3,1,2,4,16,1987
+1,"Temple",69,13,"Richmond",47,22,9,7,2,12,16,1988
+2,"Duke",73,11,"Rhode Island",72,1,3,2,1,9,16,1988
+4,"Kansas State",73,1,"Purdue",70,3,3,0,3,3,16,1988
+6,"Kansas",77,7,"Vanderbilt",64,13,7,4,3,1,16,1988
+1,"Oklahoma",108,5,"Louisville",98,10,8,8,0,4,16,1988
+6,"Villanova",80,2,"Kentucky",74,6,0,4,6,4,16,1988
+1,"Arizona",99,5,"Iowa",79,20,9,9,0,4,16,1988
+2,"North Carolina",78,3,"Michigan",69,9,8,9,9,1,16,1988
+1,"Georgetown",69,5,"NC State",61,8,9,1,8,4,16,1989
+2,"Duke",87,11,"Minnesota",70,17,7,0,7,9,16,1989
+4,"UNLV",68,1,"Arizona",67,1,8,7,1,3,16,1989
+3,"Seton Hall",78,2,"Indiana",65,13,8,5,3,1,16,1989
+5,"Virginia",86,1,"Oklahoma",80,6,6,0,6,4,16,1989
+3,"Michigan",92,2,"North Carolina",87,5,2,7,5,1,16,1989
+1,"Illinois",83,4,"Louisville",69,14,3,9,4,3,16,1989
+2,"Syracuse",83,3,"Missouri",80,3,3,0,3,1,16,1989
+1,"Connecticut",71,5,"Clemson",70,1,1,0,1,4,16,1990
+3,"Duke",90,7,"UCLA",81,9,0,1,9,4,16,1990
+4,"Arkansas",96,8,"North Carolina",73,23,6,3,3,4,16,1990
+10,"Texas",102,6,"Xavier",89,13,2,9,3,4,16,1990
+4,"Georgia Tech",81,1,"Michigan State",80,1,1,0,1,3,16,1990
+6,"Minnesota",82,2,"Syracuse",75,7,2,5,7,4,16,1990
+1,"UNLV",69,12,"Ball State",67,2,9,7,2,11,16,1990
+11,"Loyola Marymount",62,7,"Alabama",60,2,2,0,2,4,16,1990
+1,"North Carolina",93,12,"Eastern Michigan",67,26,3,7,6,11,16,1991
+10,"Temple",72,3,"Oklahoma State",63,9,2,3,9,7,16,1991
+1,"Arkansas",93,4,"Alabama",70,23,3,0,3,3,16,1991
+3,"Kansas",83,2,"Indiana",65,18,3,5,8,1,16,1991
+4,"St. John's",91,1,"Ohio State",74,17,1,4,7,3,16,1991
+2,"Duke",81,11,"Connecticut",67,14,1,7,4,9,16,1991
+1,"UNLV",83,4,"Utah",66,17,3,6,7,3,16,1991
+3,"Seton Hall",81,2,"Arizona",77,4,1,7,4,1,16,1991
+1,"Duke",81,4,"Seton Hall",68,13,1,8,3,3,16,1992
+2,"Kentucky",87,3,"Massachusetts",77,10,7,7,0,1,16,1992
+1,"UCLA",85,12,"New Mexico State",78,7,5,8,7,11,16,1992
+2,"Indiana",85,3,"Florida State",74,11,5,4,1,1,16,1992
+1,"Ohio State",80,4,"North Carolina",73,7,0,3,7,3,16,1992
+6,"Michigan",75,2,"Oklahoma State",72,3,5,2,3,4,16,1992
+4,"Cincinnati",69,9,"UTEP",67,2,9,7,2,5,16,1992
+6,"Memphis State",83,7,"Georgia Tech",79,4,3,9,4,1,16,1992
+1,"North Carolina",80,4,"Arkansas",74,6,0,4,6,3,16,1993
+2,"Cincinnati",71,6,"Virginia",54,17,1,4,7,4,16,1993
+1,"Indiana",82,4,"Louisville",69,13,2,9,3,3,16,1993
+2,"Kansas",93,6,"California",76,17,3,6,7,4,16,1993
+1,"Kentucky",103,5,"Wake Forest",69,34,3,9,4,4,16,1993
+3,"Florida State",81,7,"Western Kentucky",78,3,1,8,3,4,16,1993
+1,"Michigan",72,12,"George Washington",64,8,2,4,8,11,16,1993
+7,"Temple",67,3,"Vanderbilt",59,8,7,9,8,4,16,1993
+9,"Boston College",77,5,"Indiana",68,9,7,8,9,4,16,1994
+3,"Florida",69,2,"Connecticut",60,9,9,0,9,1,16,1994
+1,"Purdue",83,4,"Kansas",78,5,3,8,5,3,16,1994
+2,"Duke",59,6,"Marquette",49,10,9,9,0,4,16,1994
+1,"Arkansas",103,12,"Tulsa",84,19,3,4,9,11,16,1994
+3,"Michigan",78,10,"Maryland",71,7,8,1,7,7,16,1994
+1,"Missouri",98,4,"Syracuse",88,10,8,8,0,3,16,1994
+2,"Arizona",82,3,"Louisville",70,12,2,0,2,1,16,1994
+4,"Oklahoma State",71,1,"Wake Forest",66,5,1,6,5,3,16,1995
+2,"Massachusetts",76,6,"Tulsa",51,25,6,1,5,4,16,1995
+1,"UCLA",86,5,"Mississippi State",67,19,6,7,9,4,16,1995
+2,"Connecticut",99,3,"Maryland",89,10,9,9,0,1,16,1995
+1,"Kentucky",97,5,"Arizona State",73,24,7,3,4,4,16,1995
+2,"North Carolina",74,6,"Georgetown",64,10,4,4,0,4,16,1995
+4,"Virginia",67,1,"Kansas",58,9,7,8,9,3,16,1995
+2,"Arkansas",96,6,"Memphis",91,5,6,1,5,4,16,1995
+1,"Massachusetts",79,12,"Arkansas",63,16,9,3,6,11,16,1996
+2,"Georgetown",98,3,"Texas Tech",90,8,8,0,8,1,16,1996
+1,"Kentucky",101,4,"Utah",70,31,1,0,1,3,16,1996
+2,"Wake Forest",60,6,"Louisville",59,1,0,9,1,4,16,1996
+5,"Mississippi State",60,1,"Connecticut",55,5,0,5,5,4,16,1996
+2,"Cincinnati",87,3,"Georgia Tech",70,17,7,0,7,1,16,1996
+4,"Syracuse",83,8,"Georgia",81,2,3,1,2,4,16,1996
+2,"Kansas",83,3,"Arizona",80,3,3,0,3,1,16,1996
+1,"North Carolina",63,5,"California",57,6,3,7,6,4,16,1997
+6,"Louisville",78,10,"Texas",63,15,8,3,5,4,16,1997
+4,"Arizona",85,1,"Kansas",82,3,5,2,3,3,16,1997
+10,"Providence",71,14,"Chattanooga",65,6,1,5,6,4,16,1997
+1,"Minnesota",90,4,"Clemson",84,6,0,4,6,3,16,1997
+2,"UCLA",74,6,"Iowa State",73,1,4,3,1,4,16,1997
+1,"Kentucky",83,4,"Saint Joseph's",68,15,3,8,5,3,16,1997
+2,"Utah",82,6,"Stanford",77,5,2,7,5,4,16,1997
+1,"North Carolina",73,4,"Michigan State",58,15,3,8,5,3,16,1998
+2,"Connecticut",75,11,"Washington",74,1,5,4,1,9,16,1998
+1,"Arizona",87,4,"Maryland",79,8,7,9,8,3,16,1998
+3,"Utah",65,10,"West Virginia",62,3,5,2,3,7,16,1998
+1,"Duke",80,5,"Syracuse",67,13,0,7,3,4,16,1998
+2,"Kentucky",94,6,"UCLA",68,26,4,8,6,4,16,1998
+8,"Rhode Island",74,13,"Valparaiso",68,6,4,8,6,5,16,1998
+3,"Stanford",67,2,"Purdue",59,8,7,9,8,1,16,1998
+1,"Duke",78,12,"SW Missouri St.",61,17,8,1,7,11,16,1999
+6,"Temple",77,10,"Purdue",55,22,7,5,2,4,16,1999
+1,"Michigan State",54,13,"Oklahoma",46,8,4,6,8,12,16,1999
+3,"Kentucky",58,10,"Miami-OH",43,15,8,3,5,7,16,1999
+4,"Ohio State",72,1,"Auburn",64,8,2,4,8,3,16,1999
+3,"St. John's",76,2,"Maryland",62,14,6,2,4,1,16,1999
+1,"Connecticut",78,5,"Iowa",68,10,8,8,0,4,16,1999
+10,"Gonzaga",73,6,"Florida",72,1,3,2,1,4,16,1999
+5,"Florida",87,1,"Duke",78,9,7,8,9,4,16,2000
+3,"Oklahoma State",68,10,"Seton Hall",66,2,8,6,2,7,16,2000
+8,"North Carolina",74,4,"Tennessee",69,5,4,9,5,4,16,2000
+7,"Tulsa",80,6,"Miami (FL)",71,9,0,1,9,1,16,2000
+1,"Michigan State",75,4,"Syracuse",58,17,5,8,7,3,16,2000
+2,"Iowa State",80,6,"UCLA",56,24,0,6,4,4,16,2000
+8,"Wisconsin",61,4,"LSU",48,13,1,8,3,4,16,2000
+6,"Purdue",75,10,"Gonzaga",66,9,5,6,9,4,16,2000
+1,"Duke",76,4,"UCLA",63,13,6,3,3,3,16,2001
+6,"USC",80,2,"Kentucky",76,4,0,6,4,4,16,2001
+1,"Stanford",78,5,"Cincinnati",65,13,8,5,3,4,16,2001
+3,"Maryland",76,10,"Georgetown",66,10,6,6,0,7,16,2001
+1,"Michigan State",77,12,"Gonzaga",62,15,7,2,5,11,16,2001
+11,"Temple",84,7,"Penn State",72,12,4,2,2,4,16,2001
+1,"Illinois",80,4,"Kansas",64,16,0,4,6,3,16,2001
+2,"Arizona",66,3,"Ole Miss",56,10,6,6,0,1,16,2001
+1,"Maryland",78,4,"Kentucky",68,10,8,8,0,3,16,2002
+2,"Connecticut",71,11,"Southern Illinois",59,12,1,9,2,9,16,2002
+1,"Kansas",73,4,"Illinois",69,4,3,9,4,3,16,2002
+2,"Oregon",72,6,"Texas",70,2,2,0,2,4,16,2002
+5,"Indiana",74,1,"Duke",73,1,4,3,1,4,16,2002
+10,"Kent State",78,3,"Pittsburgh",73,5,8,3,5,7,16,2002
+12,"Missouri",82,8,"UCLA",73,9,2,3,9,4,16,2002
+2,"Oklahoma",88,3,"Arizona",67,21,8,7,1,1,16,2002
+1,"Oklahoma",65,12,"Butler",54,11,5,4,1,11,16,2003
+3,"Syracuse",79,10,"Auburn",78,1,9,8,1,7,16,2003
+1,"Texas",82,5,"Connecticut",78,4,2,8,4,4,16,2003
+7,"Michigan State",60,6,"Maryland",58,2,0,8,2,1,16,2003
+1,"Kentucky",63,5,"Wisconsin",57,6,3,7,6,4,16,2003
+3,"Marquette",77,2,"Pittsburgh",74,3,7,4,3,1,16,2003
+1,"Arizona",88,5,"Notre Dame",71,17,8,1,7,4,16,2003
+2,"Kansas",69,3,"Duke",65,4,9,5,4,1,16,2003
+1,"Saint Joseph's",84,4,"Wake Forest",80,4,4,0,4,3,16,2004
+2,"Oklahoma State",63,3,"Pittsburgh",51,12,3,1,2,1,16,2004
+4,"Kansas",100,9,"UAB",74,26,0,4,6,5,16,2004
+3,"Georgia Tech",72,10,"Nevada",67,5,2,7,5,7,16,2004
+1,"Duke",72,5,"Illinois",62,10,2,2,0,4,16,2004
+7,"Xavier",79,3,"Texas",71,8,9,1,8,4,16,2004
+8,"Alabama",80,5,"Syracuse",71,9,0,1,9,3,16,2004
+2,"Connecticut",73,6,"Vanderbilt",53,20,3,3,0,4,16,2004
+1,"Illinois",77,12,"UW–Milwaukee",63,14,7,3,4,11,16,2005
+3,"Arizona",79,2,"Oklahoma State",78,1,9,8,1,1,16,2005
+4,"Louisville",93,1,"Washington",79,14,3,9,4,3,16,2005
+7,"West Virginia",65,6,"Texas Tech",60,5,5,0,5,1,16,2005
+1,"North Carolina",67,5,"Villanova",66,1,7,6,1,4,16,2005
+6,"Wisconsin",65,10,"NC State",56,9,5,6,9,4,16,2005
+5,"Michigan State",78,1,"Duke",68,10,8,8,0,4,16,2005
+2,"Kentucky",62,6,"Utah",52,10,2,2,0,4,16,2005
+4,"LSU",62,1,"Duke",54,8,2,4,8,3,16,2006
+2,"Texas",74,6,"West Virginia",71,3,4,1,3,4,16,2006
+1,"Memphis",80,13,"Bradley",64,16,0,4,6,12,16,2006
+2,"UCLA",73,3,"Gonzaga",71,2,3,1,2,1,16,2006
+1,"Villanova",60,4,"Boston College",59,1,0,9,1,3,16,2006
+3,"Florida",57,7,"Georgetown",53,4,7,3,4,4,16,2006
+1,"Connecticut",98,5,"Washington",92,6,8,2,6,4,16,2006
+11,"George Mason",63,7,"Wichita State",55,8,3,5,8,4,16,2006
+1,"Florida",65,5,"Butler",57,8,5,7,8,4,16,2007
+3,"Oregon",76,7,"UNLV",72,4,6,2,4,4,16,2007
+1,"Kansas",61,4,"Southern Illinois",58,3,1,8,3,3,16,2007
+2,"UCLA",64,3,"Pittsburgh",55,9,4,5,9,1,16,2007
+1,"North Carolina",74,5,"USC",64,10,4,4,0,4,16,2007
+2,"Georgetown",66,6,"Vanderbilt",65,1,6,5,1,4,16,2007
+1,"Ohio State",85,5,"Tennessee",84,1,5,4,1,4,16,2007
+2,"Memphis",65,3,"Texas A&M",64,1,5,4,1,1,16,2007
+1,"North Carolina",68,4,"Washington State",47,21,8,7,1,3,16,2008
+3,"Louisville",79,2,"Tennessee",60,19,9,0,9,1,16,2008
+1,"Kansas",72,12,"Villanova",57,15,2,7,5,11,16,2008
+10,"Davidson",73,3,"Wisconsin",56,17,3,6,7,7,16,2008
+1,"Memphis",92,5,"Michigan State",74,18,2,4,8,4,16,2008
+2,"Texas",82,3,"Stanford",62,20,2,2,0,1,16,2008
+1,"UCLA",88,12,"Western Kentucky",78,10,8,8,0,11,16,2008
+3,"Xavier",79,7,"West Virginia",75,4,9,5,4,4,16,2008
+1,"Louisville",103,12,"Arizona",64,39,3,4,9,11,16,2009
+2,"Michigan State",67,3,"Kansas",62,5,7,2,5,1,16,2009
+1,"Connecticut",72,5,"Purdue",60,12,2,0,2,4,16,2009
+3,"Missouri",102,2,"Memphis",91,11,2,1,1,1,16,2009
+1,"Pittsburgh",60,4,"Xavier",55,5,0,5,5,3,16,2009
+3,"Villanova",77,2,"Duke",54,23,7,4,3,1,16,2009
+1,"North Carolina",98,4,"Gonzaga",77,21,8,7,1,3,16,2009
+2,"Oklahoma",84,3,"Syracuse",71,13,4,1,3,1,16,2009
+5,"Michigan State",59,9,"Northern Iowa",52,7,9,2,7,4,16,2010
+6,"Tennessee",76,2,"Ohio State",73,3,6,3,3,4,16,2010
+5,"Butler",63,1,"Syracuse",59,4,3,9,4,4,16,2010
+2,"Kansas State",101,6,"Xavier",96,5,1,6,5,4,16,2010
+1,"Kentucky",62,12,"Cornell",45,17,2,5,7,11,16,2010
+2,"West Virginia",69,11,"Washington",56,13,9,6,3,9,16,2010
+1,"Duke",70,4,"Purdue",57,13,0,7,3,3,16,2010
+3,"Baylor",72,10,"Saint Mary's",49,23,2,9,3,7,16,2010
+4,"Kentucky",62,1,"Ohio State",60,2,2,0,2,3,16,2011
+2,"North Carolina",81,11,"Marquette",63,18,1,3,8,9,16,2011
+5,"Arizona",93,1,"Duke",77,16,3,7,6,4,16,2011
+3,"Connecticut",74,2,"San Diego State",67,7,4,7,7,1,16,2011
+1,"Kansas",77,12,"Richmond",57,20,7,7,0,11,16,2011
+11,"VCU",72,10,"Florida State",71,1,2,1,1,1,16,2011
+8,"Butler",61,4,"Wisconsin",54,7,1,4,7,4,16,2011
+2,"Florida",83,3,"BYU",74,9,3,4,9,1,16,2011
+1,"Kentucky",102,4,"Indiana",90,12,2,0,2,3,16,2012
+3,"Baylor",75,10,"Xavier",70,5,5,0,5,7,16,2012
+4,"Louisville",57,1,"Michigan State",44,13,7,4,3,3,16,2012
+7,"Florida",68,3,"Marquette",58,10,8,8,0,4,16,2012
+1,"Syracuse",64,4,"Wisconsin",63,1,4,3,1,3,16,2012
+2,"Ohio State",81,6,"Cincinnati",66,15,1,6,5,4,16,2012
+1,"North Carolina",73,13,"Ohio",65,8,3,5,8,12,16,2012
+2,"Kansas",60,11,"NC State",57,3,0,7,3,9,16,2012
+1,"Louisville",77,12,"Oregon",69,8,7,9,8,11,16,2013
+2,"Duke",71,3,"Michigan State",61,10,1,1,0,1,16,2013
+9,"Wichita State",72,13,"La Salle",58,14,2,8,4,4,16,2013
+2,"Ohio State",73,6,"Arizona",70,3,3,0,3,4,16,2013
+4,"Michigan",87,1,"Kansas",85,2,7,5,2,3,16,2013
+3,"Florida",62,15,"Florida Gulf Coast",50,12,2,0,2,12,16,2013
+4,"Syracuse",61,1,"Indiana",50,11,1,0,1,3,16,2013
+3,"Marquette",71,2,"Miami (FL)",61,10,1,1,0,1,16,2013
+1,"Florida",79,4,"UCLA",68,11,9,8,1,3,16,2014
+11,"Dayton",82,10,"Stanford",72,10,2,2,0,1,16,2014
+4,"Michigan State",61,1,"Virginia",59,2,1,9,2,3,16,2014
+7,"UConn",81,3,"Iowa State",76,5,1,6,5,4,16,2014
+1,"Arizona",70,4,"San Diego State",64,6,0,4,6,3,16,2014
+2,"Wisconsin",69,6,"Baylor",52,17,9,2,7,4,16,2014
+8,"Kentucky",74,4,"Louisville",69,5,4,9,5,4,16,2014
+2,"Michigan",73,11,"Tennessee",71,2,3,1,2,9,16,2014
+1,"Kentucky",78,5,"West Virginia",39,39,8,9,9,4,16,2015
+3,"Notre Dame",81,7,"Wichita State",70,11,1,0,1,4,16,2015
+1,"Wisconsin",79,4,"North Carolina",72,7,9,2,7,3,16,2015
+2,"Arizona",68,6,"Xavier",60,8,8,0,8,4,16,2015
+4,"Louisville",75,8,"NC State",65,10,5,5,0,4,16,2015
+7,"Michigan State",62,3,"Oklahoma",58,4,2,8,4,4,16,2015
+1,"Duke",63,5,"Utah",57,6,3,7,6,4,16,2015
+2,"Gonzaga",74,11,"UCLA",62,12,4,2,2,9,16,2015
+1,"Kansas",79,5,"Maryland",63,16,9,3,6,4,16,2016
+2,"Villanova",92,3,"Miami (FL)",69,23,2,9,3,1,16,2016
+1,"Oregon",82,4,"Duke",68,14,2,8,4,3,16,2016
+2,"Oklahoma",77,3,"Texas A&M",63,14,7,3,4,1,16,2016
+1,"North Carolina",101,5,"Indiana",86,15,1,6,5,4,16,2016
+6,"Notre Dame",61,7,"Wisconsin",56,5,1,6,5,1,16,2016
+1,"Virginia",84,4,"Iowa State",71,13,4,1,3,3,16,2016
+10,"Syracuse",63,11,"Gonzaga",60,3,3,0,3,1,16,2016
+4,"Florida",84,8,"Wisconsin",83,1,4,3,1,4,16,2017
+7,"South Carolina",70,3,"Baylor",50,20,0,0,0,4,16,2017
+1,"Gonzaga",61,4,"West Virginia",58,3,1,8,3,3,16,2017
+11,"Xavier",73,2,"Arizona",71,2,3,1,2,9,16,2017
+1,"Kansas",98,4,"Purdue",66,32,8,6,2,3,16,2017
+3,"Oregon",69,7,"Michigan",68,1,9,8,1,4,16,2017
+1,"North Carolina",92,4,"Butler",80,12,2,0,2,3,16,2017
+2,"Kentucky",86,3,"UCLA",75,11,6,5,1,1,16,2017
+9,"Kansas State",61,5,"Kentucky",58,3,1,8,3,4,16,2018
+11,"Loyola Chicago",69,7,"Nevada",68,1,9,8,1,4,16,2018
+9,"Florida State",75,4,"Gonzaga",60,15,5,0,5,5,16,2018
+3,"Michigan",99,7,"Texas A&M",72,27,9,2,7,4,16,2018
+1,"Villanova",90,5,"West Virginia",78,12,0,8,2,4,16,2018
+3,"Texas Tech",78,2,"Purdue",65,13,8,5,3,1,16,2018
+1,"Kansas",80,5,"Clemson",76,4,0,6,4,4,16,2018
+2,"Duke",69,11,"Syracuse",65,4,9,5,4,9,16,2018
+1,"Duke",75,4,"Virginia Tech",73,2,5,3,2,3,16,2019
+2,"Michigan State",80,3,"LSU",63,17,0,3,7,1,16,2019
+1,"Gonzaga",72,4,"Florida State",58,14,2,8,4,3,16,2019
+3,"Texas Tech",63,2,"Michigan",44,19,3,4,9,1,16,2019
+1,"Virginia",53,12,"Oregon",49,4,3,9,4,11,16,2019
+3,"Purdue",99,2,"Tennessee",94,5,9,4,5,1,16,2019
+5,"Auburn",97,1,"North Carolina",80,17,7,0,7,4,16,2019
+2,"Kentucky",62,3,"Houston",58,4,2,8,4,1,16,2019
+1,"Gonzaga",83,5,"Creighton",65,18,3,5,8,4,16,2021
+6,"USC",82,7,"Oregon",68,14,2,8,4,1,16,2021
+1,"Michigan",76,4,"Florida State",58,18,6,8,8,3,16,2021
+11,"UCLA",88,2,"Alabama",78,10,8,8,0,9,16,2021
+1,"Baylor",62,5,"Villanova",51,11,2,1,1,4,16,2021
+3,"Arkansas",72,15,"Oral Roberts",70,2,2,0,2,12,16,2021
+12,"Oregon State",65,8,"Loyola Chicago",58,7,5,8,7,4,16,2021
+2,"Houston",62,11,"Syracuse",46,16,2,6,6,9,16,2021
+4,"Arkansas",74,1,"Gonzaga",68,6,4,8,6,3,16,2022
+2,"Duke",78,3,"Texas Tech",73,5,8,3,5,1,16,2022
+8,"North Carolina",73,4,"UCLA",66,7,3,6,7,4,16,2022
+15,"Saint Peter's",67,3,"Purdue",64,3,7,4,3,12,16,2022
+5,"Houston",72,1,"Arizona",60,12,2,0,2,4,16,2022
+2,"Villanova",63,11,"Michigan",55,8,3,5,8,9,16,2022
+1,"Kansas",66,4,"Providence",61,5,6,1,5,3,16,2022
+10,"Miami (FL)",70,11,"Iowa State",56,14,0,6,4,1,16,2022
+5,"San Diego State",71,1,"Alabama",64,7,1,4,7,4,16,2023
+6,"Creighton",86,15,"Princeton",75,11,6,5,1,9,16,2023
+9,"Florida Atlantic",62,4,"Tennessee",55,7,2,5,7,5,16,2023
+3,"Kansas State",98,7,"Michigan State",93,5,8,3,5,4,16,2023
+5,"Miami (FL)",89,1,"Houston",75,14,9,5,4,4,16,2023
+2,"Texas",83,3,"Xavier",71,12,3,1,2,1,16,2023
+4,"UConn",88,8,"Arkansas",65,23,8,5,3,4,16,2023
+3,"Gonzaga",79,2,"UCLA",76,3,9,6,3,1,16,2023
+1,"UConn",82,5,"San Diego State",52,30,2,2,0,4,16,2024
+3,"Illinois",72,2,"Iowa State",69,3,2,9,3,1,16,2024
+4,"Alabama",89,1,"North Carolina",87,2,9,7,2,3,16,2024
+6,"Clemson",77,2,"Arizona",72,5,7,2,5,4,16,2024
+4,"Duke",54,1,"Houston",51,3,4,1,3,3,16,2024
+11,"NC State",67,2,"Marquette",58,9,7,8,9,9,16,2024
+1,"Purdue",80,5,"Gonzaga",68,12,0,8,2,4,16,2024
+2,"Tennessee",82,3,"Creighton",75,7,2,5,7,1,16,2024
+1,"Auburn",78,5,"Michigan",65,13,8,5,3,4,16,2025
+2,"Michigan State",73,6,"Ole Miss",70,3,3,0,3,4,16,2025
+1,"Florida",87,4,"Maryland",71,16,7,1,6,3,16,2025
+3,"Texas Tech",85,10,"Arkansas",83,2,5,3,2,7,16,2025
+1,"Duke",100,4,"Arizona",93,7,0,3,7,3,16,2025
+2,"Alabama",113,6,"BYU",88,25,3,8,5,4,16,2025
+1,"Houston",62,4,"Purdue",60,2,2,0,2,3,16,2025
+2,"Tennessee",78,3,"Kentucky",65,13,8,5,3,1,16,2025
+1,"Duke",80,5,"St. John's",75,5,0,5,5,4,16,2026
+2,"UConn",67,3,"Michigan State",63,4,7,3,4,1,16,2026
+9,"Iowa",77,4,"Nebraska",71,6,7,1,6,5,16,2026
+3,"Illinois",65,2,"Houston",55,10,5,5,0,1,16,2026
+1,"Arizona",109,4,"Arkansas",88,21,9,8,1,3,16,2026
+2,"Purdue",79,11,"Texas",77,2,9,7,2,9,16,2026
+1,"Michigan",90,4,"Alabama",77,13,0,7,3,3,16,2026
+6,"Tennessee",76,2,"Iowa State",62,14,6,2,4,4,16,2026

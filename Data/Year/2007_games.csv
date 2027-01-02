@@ -1,64 +1,64 @@
-"w_seed","w_team","w_score","l_seed","l_team","l_score","game_margin","w_digit","l_digit","digit_margin","round","year"
-1,"Florida",112,16,"Jackson State",69,43,2,9,3,64,2007
-9,"Purdue",72,8,"Arizona",63,9,2,3,9,64,2007
-5,"Butler",57,12,"Old Dominion",46,11,7,6,1,64,2007
-4,"Maryland",82,13,"Davidson",70,12,2,0,2,64,2007
-11,"Winthrop",74,6,"Notre Dame",64,10,4,4,0,64,2007
-3,"Oregon",58,14,"Miami (Ohio)",56,2,8,6,2,64,2007
-7,"UNLV",67,10,"Georgia Tech",63,4,7,3,4,64,2007
-2,"Wisconsin",76,15,"Texas A&M-CC",63,13,6,3,3,64,2007
-1,"Kansas",107,16,"Niagara",67,40,7,7,0,64,2007
-8,"Kentucky",67,9,"Villanova",58,9,7,8,9,64,2007
-5,"Virginia Tech",54,12,"Illinois",52,2,4,2,2,64,2007
-4,"Southern Illinois",61,13,"Holy Cross",51,10,1,1,0,64,2007
-11,"VCU",79,6,"Duke",77,2,9,7,2,64,2007
-3,"Pittsburgh",79,14,"Wright State",58,21,9,8,1,64,2007
-7,"Indiana",70,10,"Gonzaga",57,13,0,7,3,64,2007
-2,"UCLA",70,15,"Weber State",42,28,0,2,8,64,2007
-1,"North Carolina",86,16,"Eastern Kentucky",65,21,6,5,1,64,2007
-9,"Michigan State",61,8,"Marquette",49,12,1,9,2,64,2007
-5,"USC",77,12,"Arkansas",60,17,7,0,7,64,2007
-4,"Texas",79,13,"New Mexico State",67,12,9,7,2,64,2007
-6,"Vanderbilt",77,11,"George Washington",44,33,7,4,3,64,2007
-3,"Washington State",70,14,"Oral Roberts",54,16,0,4,6,64,2007
-7,"Boston College",84,10,"Texas Tech",75,9,4,5,9,64,2007
-2,"Georgetown",80,15,"Belmont",55,25,0,5,5,64,2007
-1,"Ohio State",78,16,"Central Connecticut State",57,21,8,7,1,64,2007
-9,"Xavier",79,8,"BYU",77,2,9,7,2,64,2007
-5,"Tennessee",121,12,"Long Beach State",86,35,1,6,5,64,2007
-4,"Virginia",84,13,"Albany",57,27,4,7,7,64,2007
-6,"Louisville",78,11,"Stanford",58,20,8,8,0,64,2007
-3,"Texas A&M",68,14,"Penn",52,16,8,2,6,64,2007
-7,"Nevada",77,10,"Creighton",71,6,7,1,6,64,2007
-2,"Memphis",73,15,"North Texas",58,15,3,8,5,64,2007
-1,"Florida",74,9,"Purdue",67,7,4,7,7,32,2007
-5,"Butler",62,4,"Maryland",59,3,2,9,3,32,2007
-3,"Oregon",75,11,"Winthrop",61,14,5,1,4,32,2007
-7,"UNLV",74,2,"Wisconsin",68,6,4,8,6,32,2007
-1,"Kansas",88,8,"Kentucky",76,12,8,6,2,32,2007
-4,"Southern Illinois",63,5,"Virginia Tech",48,15,3,8,5,32,2007
-3,"Pittsburgh",84,11,"VCU",79,5,4,9,5,32,2007
-2,"UCLA",54,7,"Indiana",49,5,4,9,5,32,2007
-1,"North Carolina",81,9,"Michigan State",67,14,1,7,4,32,2007
-5,"USC",87,4,"Texas",68,19,7,8,9,32,2007
-6,"Vanderbilt",78,3,"Washington State",74,4,8,4,4,32,2007
-2,"Georgetown",62,7,"Boston College",55,7,2,5,7,32,2007
-1,"Ohio State",78,9,"Xavier",71,7,8,1,7,32,2007
-5,"Tennessee",77,4,"Virginia",74,3,7,4,3,32,2007
-3,"Texas A&M",72,6,"Louisville",69,3,2,9,3,32,2007
-2,"Memphis",78,7,"Nevada",62,16,8,2,6,32,2007
-1,"Florida",65,5,"Butler",57,8,5,7,8,16,2007
-3,"Oregon",76,7,"UNLV",72,4,6,2,4,16,2007
-1,"Kansas",61,4,"Southern Illinois",58,3,1,8,3,16,2007
-2,"UCLA",64,3,"Pittsburgh",55,9,4,5,9,16,2007
-1,"North Carolina",74,5,"USC",64,10,4,4,0,16,2007
-2,"Georgetown",66,6,"Vanderbilt",65,1,6,5,1,16,2007
-1,"Ohio State",85,5,"Tennessee",84,1,5,4,1,16,2007
-2,"Memphis",65,3,"Texas A&M",64,1,5,4,1,16,2007
-1,"Florida",85,3,"Oregon",77,8,5,7,8,8,2007
-2,"UCLA",68,1,"Kansas",55,13,8,5,3,8,2007
-2,"Georgetown",96,1,"North Carolina",84,12,6,4,2,8,2007
-1,"Ohio State",92,2,"Memphis",76,16,2,6,6,8,2007
-1,"Florida",76,2,"UCLA",66,10,6,6,0,4,2007
-1,"Ohio State",67,2,"Georgetown",60,7,7,0,7,4,2007
-1,"Florida",84,1,"Ohio State",75,9,4,5,9,2,2007
+"w_seed","w_team","w_score","l_seed","l_team","l_score","game_margin","w_digit","l_digit","digit_margin","seed_gap","round","year"
+1,"Florida",112,16,"Jackson State",69,43,2,9,3,15,64,2007
+9,"Purdue",72,8,"Arizona",63,9,2,3,9,1,64,2007
+5,"Butler",57,12,"Old Dominion",46,11,7,6,1,7,64,2007
+4,"Maryland",82,13,"Davidson",70,12,2,0,2,9,64,2007
+11,"Winthrop",74,6,"Notre Dame",64,10,4,4,0,5,64,2007
+3,"Oregon",58,14,"Miami (Ohio)",56,2,8,6,2,11,64,2007
+7,"UNLV",67,10,"Georgia Tech",63,4,7,3,4,3,64,2007
+2,"Wisconsin",76,15,"Texas A&M-CC",63,13,6,3,3,13,64,2007
+1,"Kansas",107,16,"Niagara",67,40,7,7,0,15,64,2007
+8,"Kentucky",67,9,"Villanova",58,9,7,8,9,1,64,2007
+5,"Virginia Tech",54,12,"Illinois",52,2,4,2,2,7,64,2007
+4,"Southern Illinois",61,13,"Holy Cross",51,10,1,1,0,9,64,2007
+11,"VCU",79,6,"Duke",77,2,9,7,2,5,64,2007
+3,"Pittsburgh",79,14,"Wright State",58,21,9,8,1,11,64,2007
+7,"Indiana",70,10,"Gonzaga",57,13,0,7,3,3,64,2007
+2,"UCLA",70,15,"Weber State",42,28,0,2,8,13,64,2007
+1,"North Carolina",86,16,"Eastern Kentucky",65,21,6,5,1,15,64,2007
+9,"Michigan State",61,8,"Marquette",49,12,1,9,2,1,64,2007
+5,"USC",77,12,"Arkansas",60,17,7,0,7,7,64,2007
+4,"Texas",79,13,"New Mexico State",67,12,9,7,2,9,64,2007
+6,"Vanderbilt",77,11,"George Washington",44,33,7,4,3,5,64,2007
+3,"Washington State",70,14,"Oral Roberts",54,16,0,4,6,11,64,2007
+7,"Boston College",84,10,"Texas Tech",75,9,4,5,9,3,64,2007
+2,"Georgetown",80,15,"Belmont",55,25,0,5,5,13,64,2007
+1,"Ohio State",78,16,"Central Connecticut State",57,21,8,7,1,15,64,2007
+9,"Xavier",79,8,"BYU",77,2,9,7,2,1,64,2007
+5,"Tennessee",121,12,"Long Beach State",86,35,1,6,5,7,64,2007
+4,"Virginia",84,13,"Albany",57,27,4,7,7,9,64,2007
+6,"Louisville",78,11,"Stanford",58,20,8,8,0,5,64,2007
+3,"Texas A&M",68,14,"Penn",52,16,8,2,6,11,64,2007
+7,"Nevada",77,10,"Creighton",71,6,7,1,6,3,64,2007
+2,"Memphis",73,15,"North Texas",58,15,3,8,5,13,64,2007
+1,"Florida",74,9,"Purdue",67,7,4,7,7,8,32,2007
+5,"Butler",62,4,"Maryland",59,3,2,9,3,1,32,2007
+3,"Oregon",75,11,"Winthrop",61,14,5,1,4,8,32,2007
+7,"UNLV",74,2,"Wisconsin",68,6,4,8,6,5,32,2007
+1,"Kansas",88,8,"Kentucky",76,12,8,6,2,7,32,2007
+4,"Southern Illinois",63,5,"Virginia Tech",48,15,3,8,5,1,32,2007
+3,"Pittsburgh",84,11,"VCU",79,5,4,9,5,8,32,2007
+2,"UCLA",54,7,"Indiana",49,5,4,9,5,5,32,2007
+1,"North Carolina",81,9,"Michigan State",67,14,1,7,4,8,32,2007
+5,"USC",87,4,"Texas",68,19,7,8,9,1,32,2007
+6,"Vanderbilt",78,3,"Washington State",74,4,8,4,4,3,32,2007
+2,"Georgetown",62,7,"Boston College",55,7,2,5,7,5,32,2007
+1,"Ohio State",78,9,"Xavier",71,7,8,1,7,8,32,2007
+5,"Tennessee",77,4,"Virginia",74,3,7,4,3,1,32,2007
+3,"Texas A&M",72,6,"Louisville",69,3,2,9,3,3,32,2007
+2,"Memphis",78,7,"Nevada",62,16,8,2,6,5,32,2007
+1,"Florida",65,5,"Butler",57,8,5,7,8,4,16,2007
+3,"Oregon",76,7,"UNLV",72,4,6,2,4,4,16,2007
+1,"Kansas",61,4,"Southern Illinois",58,3,1,8,3,3,16,2007
+2,"UCLA",64,3,"Pittsburgh",55,9,4,5,9,1,16,2007
+1,"North Carolina",74,5,"USC",64,10,4,4,0,4,16,2007
+2,"Georgetown",66,6,"Vanderbilt",65,1,6,5,1,4,16,2007
+1,"Ohio State",85,5,"Tennessee",84,1,5,4,1,4,16,2007
+2,"Memphis",65,3,"Texas A&M",64,1,5,4,1,1,16,2007
+1,"Florida",85,3,"Oregon",77,8,5,7,8,2,8,2007
+2,"UCLA",68,1,"Kansas",55,13,8,5,3,1,8,2007
+2,"Georgetown",96,1,"North Carolina",84,12,6,4,2,1,8,2007
+1,"Ohio State",92,2,"Memphis",76,16,2,6,6,1,8,2007
+1,"Florida",76,2,"UCLA",66,10,6,6,0,1,4,2007
+1,"Ohio State",67,2,"Georgetown",60,7,7,0,7,1,4,2007
+1,"Florida",84,1,"Ohio State",75,9,4,5,9,0,2,2007

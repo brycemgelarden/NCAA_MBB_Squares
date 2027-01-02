@@ -1,64 +1,64 @@
-"w_seed","w_team","w_score","l_seed","l_team","l_score","game_margin","w_digit","l_digit","digit_margin","round","year"
-1,"North Carolina",82,16,"Fairfield",74,8,2,4,8,64,1997
-9,"Colorado",80,8,"Indiana",62,18,0,2,8,64,1997
-5,"California",55,12,"Princeton",52,3,5,2,3,64,1997
-4,"Villanova",101,13,"Long Island",91,10,1,1,0,64,1997
-6,"Louisville",65,11,"Massachusetts",57,8,5,7,8,64,1997
-3,"New Mexico",59,14,"Old Dominion",55,4,9,5,4,64,1997
-10,"Texas",71,7,"Wisconsin",58,13,1,8,3,64,1997
-15,"Coppin State",78,2,"South Carolina",65,13,8,5,3,64,1997
-1,"Kansas",78,16,"Jackson State",64,14,8,4,4,64,1997
-8,"Purdue",83,9,"Rhode Island",76,7,3,6,7,64,1997
-12,"College of Charleston",75,5,"Maryland",66,9,5,6,9,64,1997
-4,"Arizona",65,13,"South Alabama",57,8,5,7,8,64,1997
-6,"Illinois",90,11,"USC",77,13,0,7,3,64,1997
-14,"Chattanooga",73,3,"Georgia",70,3,3,0,3,64,1997
-10,"Providence",81,7,"Marquette",59,22,1,9,2,64,1997
-2,"Duke",71,15,"Murray State",68,3,1,8,3,64,1997
-1,"Minnesota",78,16,"Southwest Texas State",46,32,8,6,2,64,1997
-9,"Temple",62,8,"Ole Miss",40,22,2,0,2,64,1997
-5,"Tulsa",81,12,"Boston University",52,29,1,2,9,64,1997
-4,"Clemson",68,13,"Miami (OH)",56,12,8,6,2,64,1997
-6,"Iowa State",69,11,"Illinois State",57,12,9,7,2,64,1997
-3,"Cincinnati",86,14,"Butler",69,17,6,9,7,64,1997
-7,"Xavier",80,10,"Vanderbilt",68,12,0,8,2,64,1997
-2,"UCLA",109,15,"Charleston Southern",75,34,9,5,4,64,1997
-1,"Kentucky",92,16,"Montana",54,38,2,4,8,64,1997
-8,"Iowa",73,9,"Virginia",60,13,3,0,3,64,1997
-5,"Boston College",73,12,"Valparaiso",66,7,3,6,7,64,1997
-4,"Saint Joseph's",75,13,"Pacific",65,10,5,5,0,64,1997
-6,"Stanford",80,11,"Oklahoma",67,13,0,7,3,64,1997
-3,"Wake Forest",68,14,"Saint Mary's",46,22,8,6,2,64,1997
-7,"Charlotte",79,10,"Georgetown",67,12,9,7,2,64,1997
-2,"Utah",75,15,"Navy",61,14,5,1,4,64,1997
-1,"North Carolina",73,9,"Colorado",56,17,3,6,7,32,1997
-5,"California",75,4,"Villanova",68,7,5,8,7,32,1997
-6,"Louisville",64,3,"New Mexico",63,1,4,3,1,32,1997
-10,"Texas",82,15,"Coppin State",81,1,2,1,1,32,1997
-1,"Kansas",75,8,"Purdue",61,14,5,1,4,32,1997
-4,"Arizona",73,12,"College of Charleston",69,4,3,9,4,32,1997
-14,"Chattanooga",75,6,"Illinois",63,12,5,3,2,32,1997
-10,"Providence",98,2,"Duke",87,11,8,7,1,32,1997
-1,"Minnesota",76,9,"Temple",57,19,6,7,9,32,1997
-4,"Clemson",65,5,"Tulsa",59,6,5,9,6,32,1997
-6,"Iowa State",67,3,"Cincinnati",66,1,7,6,1,32,1997
-2,"UCLA",96,7,"Xavier",83,13,6,3,3,32,1997
-1,"Kentucky",75,8,"Iowa",69,6,5,9,6,32,1997
-4,"Saint Joseph's",81,5,"Boston College",77,4,1,7,4,32,1997
-6,"Stanford",72,3,"Wake Forest",66,6,2,6,6,32,1997
-2,"Utah",77,7,"Charlotte",58,19,7,8,9,32,1997
-1,"North Carolina",63,5,"California",57,6,3,7,6,16,1997
-6,"Louisville",78,10,"Texas",63,15,8,3,5,16,1997
-4,"Arizona",85,1,"Kansas",82,3,5,2,3,16,1997
-10,"Providence",71,14,"Chattanooga",65,6,1,5,6,16,1997
-1,"Minnesota",90,4,"Clemson",84,6,0,4,6,16,1997
-2,"UCLA",74,6,"Iowa State",73,1,4,3,1,16,1997
-1,"Kentucky",83,4,"Saint Joseph's",68,15,3,8,5,16,1997
-2,"Utah",82,6,"Stanford",77,5,2,7,5,16,1997
-1,"North Carolina",97,6,"Louisville",74,23,7,4,3,8,1997
-4,"Arizona",96,10,"Providence",92,4,6,2,4,8,1997
-1,"Minnesota",80,2,"UCLA",72,8,0,2,8,8,1997
-1,"Kentucky",72,2,"Utah",59,13,2,9,3,8,1997
-4,"Arizona",66,1,"North Carolina",58,8,6,8,8,4,1997
-1,"Kentucky",78,1,"Minnesota",69,9,8,9,9,4,1997
-4,"Arizona",84,1,"Kentucky",79,5,4,9,5,2,1997
+"w_seed","w_team","w_score","l_seed","l_team","l_score","game_margin","w_digit","l_digit","digit_margin","seed_gap","round","year"
+1,"North Carolina",82,16,"Fairfield",74,8,2,4,8,15,64,1997
+9,"Colorado",80,8,"Indiana",62,18,0,2,8,1,64,1997
+5,"California",55,12,"Princeton",52,3,5,2,3,7,64,1997
+4,"Villanova",101,13,"Long Island",91,10,1,1,0,9,64,1997
+6,"Louisville",65,11,"Massachusetts",57,8,5,7,8,5,64,1997
+3,"New Mexico",59,14,"Old Dominion",55,4,9,5,4,11,64,1997
+10,"Texas",71,7,"Wisconsin",58,13,1,8,3,3,64,1997
+15,"Coppin State",78,2,"South Carolina",65,13,8,5,3,13,64,1997
+1,"Kansas",78,16,"Jackson State",64,14,8,4,4,15,64,1997
+8,"Purdue",83,9,"Rhode Island",76,7,3,6,7,1,64,1997
+12,"College of Charleston",75,5,"Maryland",66,9,5,6,9,7,64,1997
+4,"Arizona",65,13,"South Alabama",57,8,5,7,8,9,64,1997
+6,"Illinois",90,11,"USC",77,13,0,7,3,5,64,1997
+14,"Chattanooga",73,3,"Georgia",70,3,3,0,3,11,64,1997
+10,"Providence",81,7,"Marquette",59,22,1,9,2,3,64,1997
+2,"Duke",71,15,"Murray State",68,3,1,8,3,13,64,1997
+1,"Minnesota",78,16,"Southwest Texas State",46,32,8,6,2,15,64,1997
+9,"Temple",62,8,"Ole Miss",40,22,2,0,2,1,64,1997
+5,"Tulsa",81,12,"Boston University",52,29,1,2,9,7,64,1997
+4,"Clemson",68,13,"Miami (OH)",56,12,8,6,2,9,64,1997
+6,"Iowa State",69,11,"Illinois State",57,12,9,7,2,5,64,1997
+3,"Cincinnati",86,14,"Butler",69,17,6,9,7,11,64,1997
+7,"Xavier",80,10,"Vanderbilt",68,12,0,8,2,3,64,1997
+2,"UCLA",109,15,"Charleston Southern",75,34,9,5,4,13,64,1997
+1,"Kentucky",92,16,"Montana",54,38,2,4,8,15,64,1997
+8,"Iowa",73,9,"Virginia",60,13,3,0,3,1,64,1997
+5,"Boston College",73,12,"Valparaiso",66,7,3,6,7,7,64,1997
+4,"Saint Joseph's",75,13,"Pacific",65,10,5,5,0,9,64,1997
+6,"Stanford",80,11,"Oklahoma",67,13,0,7,3,5,64,1997
+3,"Wake Forest",68,14,"Saint Mary's",46,22,8,6,2,11,64,1997
+7,"Charlotte",79,10,"Georgetown",67,12,9,7,2,3,64,1997
+2,"Utah",75,15,"Navy",61,14,5,1,4,13,64,1997
+1,"North Carolina",73,9,"Colorado",56,17,3,6,7,8,32,1997
+5,"California",75,4,"Villanova",68,7,5,8,7,1,32,1997
+6,"Louisville",64,3,"New Mexico",63,1,4,3,1,3,32,1997
+10,"Texas",82,15,"Coppin State",81,1,2,1,1,5,32,1997
+1,"Kansas",75,8,"Purdue",61,14,5,1,4,7,32,1997
+4,"Arizona",73,12,"College of Charleston",69,4,3,9,4,8,32,1997
+14,"Chattanooga",75,6,"Illinois",63,12,5,3,2,8,32,1997
+10,"Providence",98,2,"Duke",87,11,8,7,1,8,32,1997
+1,"Minnesota",76,9,"Temple",57,19,6,7,9,8,32,1997
+4,"Clemson",65,5,"Tulsa",59,6,5,9,6,1,32,1997
+6,"Iowa State",67,3,"Cincinnati",66,1,7,6,1,3,32,1997
+2,"UCLA",96,7,"Xavier",83,13,6,3,3,5,32,1997
+1,"Kentucky",75,8,"Iowa",69,6,5,9,6,7,32,1997
+4,"Saint Joseph's",81,5,"Boston College",77,4,1,7,4,1,32,1997
+6,"Stanford",72,3,"Wake Forest",66,6,2,6,6,3,32,1997
+2,"Utah",77,7,"Charlotte",58,19,7,8,9,5,32,1997
+1,"North Carolina",63,5,"California",57,6,3,7,6,4,16,1997
+6,"Louisville",78,10,"Texas",63,15,8,3,5,4,16,1997
+4,"Arizona",85,1,"Kansas",82,3,5,2,3,3,16,1997
+10,"Providence",71,14,"Chattanooga",65,6,1,5,6,4,16,1997
+1,"Minnesota",90,4,"Clemson",84,6,0,4,6,3,16,1997
+2,"UCLA",74,6,"Iowa State",73,1,4,3,1,4,16,1997
+1,"Kentucky",83,4,"Saint Joseph's",68,15,3,8,5,3,16,1997
+2,"Utah",82,6,"Stanford",77,5,2,7,5,4,16,1997
+1,"North Carolina",97,6,"Louisville",74,23,7,4,3,5,8,1997
+4,"Arizona",96,10,"Providence",92,4,6,2,4,6,8,1997
+1,"Minnesota",80,2,"UCLA",72,8,0,2,8,1,8,1997
+1,"Kentucky",72,2,"Utah",59,13,2,9,3,1,8,1997
+4,"Arizona",66,1,"North Carolina",58,8,6,8,8,3,4,1997
+1,"Kentucky",78,1,"Minnesota",69,9,8,9,9,0,4,1997
+4,"Arizona",84,1,"Kentucky",79,5,4,9,5,3,2,1997

@@ -10,18 +10,20 @@ games <- read.csv("Data/Game_Results.csv") %>%
   
   # Drop First Four (play-in) games
   filter(round != 0) %>%
+  
   filter(score1 != score2) %>%
   mutate(
     game_margin  = score1 - score2,
     w_digit      = score1 %% 10,
     l_digit      = score2 %% 10,
-    digit_margin = (w_digit - l_digit) %% 10
+    digit_margin = (w_digit - l_digit) %% 10,
+    seed_gap     = abs(seed1 - seed2)
   ) %>%
   select(
     w_seed = seed1, w_team = team1, w_score = score1,
     l_seed = seed2, l_team = team2, l_score = score2,
     game_margin, w_digit, l_digit, digit_margin,
-    round, year
+    seed_gap, round, year
   )
 
 # Checks
@@ -47,6 +49,21 @@ for (yr in unique(games$year)) {
   write.csv(
     filter(games, year == yr),
     paste0("Data/Year/", yr, "_games.csv"),
+    row.names = FALSE
+  )
+}
+
+### --- ### --- ### --- ### --- ### --- ### --- ### --- ### --- ### --- ### ---
+
+#' One file per round (`64_games.csv`, ... , `2_games.csv`), named by remaining teams
+
+
+dir.create("Data/Round", showWarnings = FALSE)
+
+for (rd in unique(games$round)) {
+  write.csv(
+    filter(games, round == rd),
+    paste0("Data/Round/", rd, "_games.csv"),
     row.names = FALSE
   )
 }

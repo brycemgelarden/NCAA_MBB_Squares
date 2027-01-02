@@ -1,64 +1,64 @@
-"w_seed","w_team","w_score","l_seed","l_team","l_score","game_margin","w_digit","l_digit","digit_margin","round","year"
-1,"Kentucky",79,16,"Hampton",56,23,9,6,3,64,2015
-8,"Cincinnati",66,9,"Purdue",65,1,6,5,1,64,2015
-5,"West Virginia",68,12,"Buffalo",62,6,8,2,6,64,2015
-4,"Maryland",65,13,"Valparaiso",62,3,5,2,3,64,2015
-6,"Butler",56,11,"Texas",48,8,6,8,8,64,2015
-3,"Notre Dame",69,14,"Northeastern",65,4,9,5,4,64,2015
-7,"Wichita State",81,10,"Indiana",76,5,1,6,5,64,2015
-2,"Kansas",75,15,"New Mexico State",56,19,5,6,9,64,2015
-1,"Wisconsin",86,16,"Coastal Carolina",72,14,6,2,4,64,2015
-8,"Oregon",79,9,"Oklahoma State",73,6,9,3,6,64,2015
-5,"Arkansas",56,12,"Wofford",53,3,6,3,3,64,2015
-4,"North Carolina",67,13,"Harvard",65,2,7,5,2,64,2015
-6,"Xavier",76,11,"Ole Miss",57,19,6,7,9,64,2015
-14,"Georgia State",57,3,"Baylor",56,1,7,6,1,64,2015
-10,"Ohio State",75,7,"Virginia Commonwealth",72,3,5,2,3,64,2015
-2,"Arizona",93,15,"Texas Southern",72,21,3,2,1,64,2015
-1,"Villanova",93,16,"Lafayette",52,41,3,2,1,64,2015
-8,"NC State",66,9,"LSU",65,1,6,5,1,64,2015
-5,"Northern Iowa",71,12,"Wyoming",54,17,1,4,7,64,2015
-4,"Louisville",57,13,"California-Irvine",55,2,7,5,2,64,2015
-11,"Dayton",66,6,"Providence",53,13,6,3,3,64,2015
-3,"Oklahoma",69,14,"Albany",60,9,9,0,9,64,2015
-7,"Michigan State",70,10,"Georgia",63,7,0,3,7,64,2015
-2,"Virginia",79,15,"Belmont",67,12,9,7,2,64,2015
-1,"Duke",85,16,"Robert Morris",56,29,5,6,9,64,2015
-8,"San Diego State",76,9,"St. John's",64,12,6,4,2,64,2015
-5,"Utah",57,12,"Stephen F. Austin",50,7,7,0,7,64,2015
-4,"Georgetown",84,13,"Eastern Washington",74,10,4,4,0,64,2015
-11,"UCLA",60,6,"SMU",59,1,0,9,1,64,2015
-14,"UAB",60,3,"Iowa State",59,1,0,9,1,64,2015
-7,"Iowa",83,10,"Davidson",52,31,3,2,1,64,2015
-2,"Gonzaga",86,15,"North Dakota State",76,10,6,6,0,64,2015
-1,"Kentucky",64,8,"Cincinnati",51,13,4,1,3,32,2015
-5,"West Virginia",69,4,"Maryland",59,10,9,9,0,32,2015
-3,"Notre Dame",67,6,"Butler",64,3,7,4,3,32,2015
-7,"Wichita State",78,2,"Kansas",65,13,8,5,3,32,2015
-1,"Wisconsin",72,8,"Oregon",65,7,2,5,7,32,2015
-4,"North Carolina",87,5,"Arkansas",78,9,7,8,9,32,2015
-6,"Xavier",75,14,"Georgia State",67,8,5,7,8,32,2015
-2,"Arizona",73,10,"Ohio State",58,15,3,8,5,32,2015
-8,"NC State",71,1,"Villanova",68,3,1,8,3,32,2015
-4,"Louisville",66,5,"Northern Iowa",53,13,6,3,3,32,2015
-3,"Oklahoma",72,11,"Dayton",66,6,2,6,6,32,2015
-7,"Michigan State",60,2,"Virginia",54,6,0,4,6,32,2015
-1,"Duke",68,8,"San Diego State",49,19,8,9,9,32,2015
-5,"Utah",75,4,"Georgetown",64,11,5,4,1,32,2015
-11,"UCLA",92,14,"UAB",75,17,2,5,7,32,2015
-2,"Gonzaga",87,7,"Iowa",68,19,7,8,9,32,2015
-1,"Kentucky",78,5,"West Virginia",39,39,8,9,9,16,2015
-3,"Notre Dame",81,7,"Wichita State",70,11,1,0,1,16,2015
-1,"Wisconsin",79,4,"North Carolina",72,7,9,2,7,16,2015
-2,"Arizona",68,6,"Xavier",60,8,8,0,8,16,2015
-4,"Louisville",75,8,"NC State",65,10,5,5,0,16,2015
-7,"Michigan State",62,3,"Oklahoma",58,4,2,8,4,16,2015
-1,"Duke",63,5,"Utah",57,6,3,7,6,16,2015
-2,"Gonzaga",74,11,"UCLA",62,12,4,2,2,16,2015
-1,"Kentucky",68,3,"Notre Dame",66,2,8,6,2,8,2015
-1,"Wisconsin",85,2,"Arizona",78,7,5,8,7,8,2015
-7,"Michigan State",76,4,"Louisville",70,6,6,0,6,8,2015
-1,"Duke",66,2,"Gonzaga",52,14,6,2,4,8,2015
-1,"Wisconsin",71,1,"Kentucky",64,7,1,4,7,4,2015
-1,"Duke",81,7,"Michigan State",61,20,1,1,0,4,2015
-1,"Duke",68,1,"Wisconsin",63,5,8,3,5,2,2015
+"w_seed","w_team","w_score","l_seed","l_team","l_score","game_margin","w_digit","l_digit","digit_margin","seed_gap","round","year"
+1,"Kentucky",79,16,"Hampton",56,23,9,6,3,15,64,2015
+8,"Cincinnati",66,9,"Purdue",65,1,6,5,1,1,64,2015
+5,"West Virginia",68,12,"Buffalo",62,6,8,2,6,7,64,2015
+4,"Maryland",65,13,"Valparaiso",62,3,5,2,3,9,64,2015
+6,"Butler",56,11,"Texas",48,8,6,8,8,5,64,2015
+3,"Notre Dame",69,14,"Northeastern",65,4,9,5,4,11,64,2015
+7,"Wichita State",81,10,"Indiana",76,5,1,6,5,3,64,2015
+2,"Kansas",75,15,"New Mexico State",56,19,5,6,9,13,64,2015
+1,"Wisconsin",86,16,"Coastal Carolina",72,14,6,2,4,15,64,2015
+8,"Oregon",79,9,"Oklahoma State",73,6,9,3,6,1,64,2015
+5,"Arkansas",56,12,"Wofford",53,3,6,3,3,7,64,2015
+4,"North Carolina",67,13,"Harvard",65,2,7,5,2,9,64,2015
+6,"Xavier",76,11,"Ole Miss",57,19,6,7,9,5,64,2015
+14,"Georgia State",57,3,"Baylor",56,1,7,6,1,11,64,2015
+10,"Ohio State",75,7,"Virginia Commonwealth",72,3,5,2,3,3,64,2015
+2,"Arizona",93,15,"Texas Southern",72,21,3,2,1,13,64,2015
+1,"Villanova",93,16,"Lafayette",52,41,3,2,1,15,64,2015
+8,"NC State",66,9,"LSU",65,1,6,5,1,1,64,2015
+5,"Northern Iowa",71,12,"Wyoming",54,17,1,4,7,7,64,2015
+4,"Louisville",57,13,"California-Irvine",55,2,7,5,2,9,64,2015
+11,"Dayton",66,6,"Providence",53,13,6,3,3,5,64,2015
+3,"Oklahoma",69,14,"Albany",60,9,9,0,9,11,64,2015
+7,"Michigan State",70,10,"Georgia",63,7,0,3,7,3,64,2015
+2,"Virginia",79,15,"Belmont",67,12,9,7,2,13,64,2015
+1,"Duke",85,16,"Robert Morris",56,29,5,6,9,15,64,2015
+8,"San Diego State",76,9,"St. John's",64,12,6,4,2,1,64,2015
+5,"Utah",57,12,"Stephen F. Austin",50,7,7,0,7,7,64,2015
+4,"Georgetown",84,13,"Eastern Washington",74,10,4,4,0,9,64,2015
+11,"UCLA",60,6,"SMU",59,1,0,9,1,5,64,2015
+14,"UAB",60,3,"Iowa State",59,1,0,9,1,11,64,2015
+7,"Iowa",83,10,"Davidson",52,31,3,2,1,3,64,2015
+2,"Gonzaga",86,15,"North Dakota State",76,10,6,6,0,13,64,2015
+1,"Kentucky",64,8,"Cincinnati",51,13,4,1,3,7,32,2015
+5,"West Virginia",69,4,"Maryland",59,10,9,9,0,1,32,2015
+3,"Notre Dame",67,6,"Butler",64,3,7,4,3,3,32,2015
+7,"Wichita State",78,2,"Kansas",65,13,8,5,3,5,32,2015
+1,"Wisconsin",72,8,"Oregon",65,7,2,5,7,7,32,2015
+4,"North Carolina",87,5,"Arkansas",78,9,7,8,9,1,32,2015
+6,"Xavier",75,14,"Georgia State",67,8,5,7,8,8,32,2015
+2,"Arizona",73,10,"Ohio State",58,15,3,8,5,8,32,2015
+8,"NC State",71,1,"Villanova",68,3,1,8,3,7,32,2015
+4,"Louisville",66,5,"Northern Iowa",53,13,6,3,3,1,32,2015
+3,"Oklahoma",72,11,"Dayton",66,6,2,6,6,8,32,2015
+7,"Michigan State",60,2,"Virginia",54,6,0,4,6,5,32,2015
+1,"Duke",68,8,"San Diego State",49,19,8,9,9,7,32,2015
+5,"Utah",75,4,"Georgetown",64,11,5,4,1,1,32,2015
+11,"UCLA",92,14,"UAB",75,17,2,5,7,3,32,2015
+2,"Gonzaga",87,7,"Iowa",68,19,7,8,9,5,32,2015
+1,"Kentucky",78,5,"West Virginia",39,39,8,9,9,4,16,2015
+3,"Notre Dame",81,7,"Wichita State",70,11,1,0,1,4,16,2015
+1,"Wisconsin",79,4,"North Carolina",72,7,9,2,7,3,16,2015
+2,"Arizona",68,6,"Xavier",60,8,8,0,8,4,16,2015
+4,"Louisville",75,8,"NC State",65,10,5,5,0,4,16,2015
+7,"Michigan State",62,3,"Oklahoma",58,4,2,8,4,4,16,2015
+1,"Duke",63,5,"Utah",57,6,3,7,6,4,16,2015
+2,"Gonzaga",74,11,"UCLA",62,12,4,2,2,9,16,2015
+1,"Kentucky",68,3,"Notre Dame",66,2,8,6,2,2,8,2015
+1,"Wisconsin",85,2,"Arizona",78,7,5,8,7,1,8,2015
+7,"Michigan State",76,4,"Louisville",70,6,6,0,6,3,8,2015
+1,"Duke",66,2,"Gonzaga",52,14,6,2,4,1,8,2015
+1,"Wisconsin",71,1,"Kentucky",64,7,1,4,7,0,4,2015
+1,"Duke",81,7,"Michigan State",61,20,1,1,0,6,4,2015
+1,"Duke",68,1,"Wisconsin",63,5,8,3,5,0,2,2015
