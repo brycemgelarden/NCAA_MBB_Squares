@@ -1,8 +1,3 @@
----
-output:
-  pdf_document: default
-  html_document: default
----
 # Pricing the Madness: The Fair Value of Every Square in an NCAA Men's Basketball Tournament Pool
 
 An analysis of NCAA Men's Basketball Tournament final scores, beginning in 1985, aiming to find the fair value of every square.
