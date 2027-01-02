@@ -50,6 +50,8 @@ The final dataset contains 2,582 games from 41 tournaments (**Table 1**).
 
 Table: Games in the final dataset (`games.csv`), by round
 
+\newpage
+
 ## Variables
 
 Each row of the final dataset represents a single game. Eight variables are recorded in the original data, and five are derived from them (**Table 2**).
@@ -85,6 +87,8 @@ In both games, the two digits alone give the last digit of the winning margin. T
 
 All cleaning is done by a single script, which applies the five score corrections, removes the excluded games, and adds the derived variables. It also checks that each tournament has the expected number of games and that every winner appears in the following round with the same seed.  The full script is given in the [Appendix](#appendix) and is also available as `Data/preprocessing.R` in the project's [GitHub repository](https://github.com/brycemgelarden/NCAA_MBB_Squares).
 
+\newpage
+
 # Scores and Margins
 
 ```{r score-summary, echo=FALSE}
@@ -111,7 +115,7 @@ knitr::kable(score_table, digits = 1, caption = "Scores, totals, and margins")
 
 \endgroup
 
-**Table 3** acknowledges that a typical NCAA Tournament game finishes around 77--65. The average winning margin is 12 points, but the median is 10 due to a small number of blowout games that pull the average up.
+**Table 3** acknowledges that a typical NCAA Tournament game finishes with a final score around 77--65. The average winning margin is 12 points, but the median is 10, because lopsided games pull the average up.
 
 ```{r margin-plot, echo=FALSE, fig.width=6.5, fig.height=3.2, fig.align="center", fig.cap="Winning margins, with the two most common, 2 and 3 points, marked"}
 ggplot(games, aes(game_margin, fill = game_margin %in% 2:3)) +
@@ -124,7 +128,7 @@ ggplot(games, aes(game_margin, fill = game_margin %in% 2:3)) +
   theme(panel.grid.major.x = element_blank(), panel.grid.minor = element_blank())
 ```
 
-**Figure 1** shows the winning margins across all games, with the two most common, 2 and 3 points, in red. Most games (84 percent) are decided by 20 points or fewer. The remaining 16 percent are what pull the average up: without them, it would fall from 12 to 9. A square, however, depends only on how the margin ends, which **Figure 2** shows.
+**Figure 1** shows the winning margins across all games in the data, with the two most frequent, 2 and 3 points, in red. Most games (84 percent) are decided by 20 points or fewer. The remaining 16 percent are what pull the average up: without them, it would fall from 12 to 9. A square, however, depends only on how the margin ends, which **Figure 2** shows.
 
 ```{r digit-margin-plot, echo=FALSE, fig.width=6.5, fig.height=3, fig.align="center", fig.cap="Digit margins, with a dashed line where all ten would fall if they were equally common"}
 digit_counts <- games %>% count(digit_margin)
@@ -146,7 +150,7 @@ Each margin collapses to its last digit, so every game falls into one of ten dig
 
 ## By Year
 
-```{r year-plot, echo=FALSE, fig.width=6.5, fig.height=4.2, fig.align="center", fig.cap="Each tournament's average compared with the 1985--2026 average. The shaded bands show the range expected from chance alone."}
+```{r year-plot, echo=FALSE, fig.width=6.5, fig.height=4.2, fig.align="center", fig.cap="Each tournament's average compared with the 1985--2026 average. The shaded bands show the 95 percent range expected from chance alone."}
 year_change <- function(x, label) {
   games %>%
     mutate(value = x) %>%
@@ -228,6 +232,8 @@ margin_late <- games$game_margin[games$round <= 16]
 
 t.test(margin_64, margin_32)
 t.test(margin_32, margin_late)
+# Sweet 16 through the championship
+oneway.test(game_margin ~ round, data = filter(games, round <= 16))
 ```
 
 Margins shrink in the early rounds (**Figure 4**). The average falls from 13.2 points in the Round of 64 to 11.4 in the Round of 32 and 9.8 from the Sweet 16 onward, and each drop is statistically significant ($p < 0.001$, Welch's $t$-tests). From the Sweet 16 on, the rounds cannot be told apart.
@@ -267,7 +273,7 @@ Margins grow with the gap between the two seeds, from an average of 9.7 points w
 
 # Square Frequencies
 
-```{r square-heatmap, echo=FALSE, fig.width=6, fig.height=6, fig.align="center", out.width="85%", fig.cap="Times each square has hit, 1985--2026. Red squares have hit more often than the average of 25.8, and blue squares less often."}
+```{r square-heatmap, echo=FALSE, fig.width=6, fig.height=6, fig.align="center", out.width="70%", fig.cap="Times each square has hit, 1985--2026. Red squares have hit more often than the average of 25.8, and blue squares less often."}
 squares <- games %>% count(w_digit, l_digit)
 average <- nrow(games) / 100
 
@@ -304,7 +310,7 @@ knitr::kable(empty_squares, digits = 1, format.args = list(big.mark = ","),
              caption = "How thinly each round covers the board")
 ```
 
-These counts combine all six rounds, and they cannot be separated with confidence. **Table 4** shows why. The Round of 64 averages 13 games per square, but the championship has fewer games than squares, and 63 of the 100 have never hit. Counting describes the full board, but it cannot describe the board in each round. Pricing a square requires both, and that requires a model.
+These counts combine all six rounds, and they cannot be separated with confidence. **Table 4** shows why. The Round of 64 averages 13 games per square, but the championship has fewer games than squares, and 63 of the 100 have never hit. Counting describes the full board, but it cannot describe the board in each round. Pricing a square requires its probability in every round, thus requiring a model.
 
 \newpage
 

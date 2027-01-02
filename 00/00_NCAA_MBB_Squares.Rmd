@@ -78,7 +78,7 @@ A model learns from the observed scores instead.  Each game, no matter the final
 
 # Scope
 
-This study uses final scores from the NCAA Division I Men's Basketball Tournament from 1985, when the field expanded to 64 teams, through 2026. Play-in games are excluded, as is one 2021 first-round game officially ruled a no contest, and no tournament was held in 2020. We consider boards whose digits are assigned only once, before the first game. This study does not try to predict which teams will win, nor does it offer betting advice. It is an analysis of what each square is worth in a game of random assignment.
+This study uses final scores from the NCAA Division I Men's Basketball Tournament from 1985, when the field expanded to 64 teams [@burnsed2018], through 2026. Play-in games are excluded, as is one 2021 first-round game officially ruled a no contest, and no tournament was held in 2020. We consider boards whose digits are assigned only once, before the first game. This study does not try to predict which teams will win, nor does it offer betting advice. It is an analysis of what each square is worth in a game of random assignment.
 
 ___
 

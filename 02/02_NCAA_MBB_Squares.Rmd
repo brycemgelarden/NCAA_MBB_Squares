@@ -1,118 +1,118 @@
 ---
-title: "02: Uniformity and Independence Testing"
-subtitle: "NCAA MBB Squares Analysis"
-author: "Gelarden, Bryce M."
-output: 
+title: "02: Uniformity and Dependence in Final Score Digits"
+subtitle: "Pricing the Madness: The Fair Value of Every Square in an NCAA Men's Basketball Tournament Pool"
+author: "Bryce M. Gelarden"
+date: "January 2027"
+output:
   pdf_document:
     toc: true
+    number_sections: true
+    extra_dependencies:
+      float: null
+      caption: ["labelfont=bf"]
+bibliography: ../references.bib
+link-citations: true
 ---
 
-
 ```{r setup, include=FALSE}
-knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
-library(tidyverse)
-games <- read.csv("02_Game_Results.csv")
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE, fig.pos = "H")
+library(dplyr)
+library(ggplot2)
+
+games <- read.csv("../Data/games.csv")
 ```
 
 \newpage
 
-## Introduction
+# Introduction
 
-This report (`02_NCAA_MBB_Squares`) is intended to expand on the initial report (`01_NCAA_MBB_Squares`).
+Report 01 showed that some squares have hit far more often than others. Even on a perfectly fair board, however, some squares would come out ahead by luck. This report tests whether the differences are larger than luck would produce, and then asks where they come from.
 
-The initial report showed that some squares have hit far more often than others. 
+Using all `r format(nrow(games), big.mark = ",")` games from 41 tournaments, we ask:
 
-Even in a perfectly fair board, some squares would come out ahead by luck. This report uses 41 tournaments (1985 - 2026, less 2020) and asks:
+1. **Are all 100 squares equally likely to hit?**
+2. **Is either digit uneven on its own?**
+3. **Are the two digits related?**
+4. **If so, what is it about the pairing that matters?**
 
-1. **Are all 100 squares equally likely to hit?** If so, each would appear about `r round(nrow(games) / 100)` times.
+# Uniformity
 
-2. **Is either digit uneven on its own?** We test the winner's and loser's last digits separately.
+## All 100 Squares
 
-3. **Are the two digits related?** If not, knowing one would tell us nothing about the other.
-
-
-
-\newpage
-
-## The Data
-
-The data covers `r nrow(games)` games. Scores through 2025 come from [KStreet13's repository](https://github.com/kstreet13/marchMadnessScores), and 2026 was added by hand. First Four games are excluded, since most squares pools start at the Round of 64. The 2021 Oregon/VCU no contest is kept as 0-0, as in the source.
-
-## The Board (Updated)
-
-```{r heatmap, echo=FALSE, fig.cap="Times each square has hit, 1985-2026"}
-squares <- games %>% count(digit1, digit2)
-
-ggplot(squares, aes(factor(digit1), factor(digit2), fill = n)) +
-  geom_tile(color = "white") +
-  geom_text(aes(label = n)) +
-  scale_fill_gradient(low = "white", high = "#e31a1c") +
-  scale_x_discrete(position = "top") +
-  scale_y_discrete(limits = rev(as.character(0:9))) +
-  labs(x = "Winner's last digit", y = "Loser's last digit", fill = "Hits") +
-  theme_minimal()
-```
-
-The hottest squares, (2,0), (2,8) and (4,1), have each hit 45 times. The coldest, (7,7), has hit 12.
-
-\newpage
-
-## Test 1: Are All Squares Created Equal?
-
-If every square had the same chance of hitting, each would appear about `r round(nrow(games) / 100, 1)` times. We test that using a chi-square goodness-of-fit test.
+If every square had the same chance of hitting, each would have hit about `r round(nrow(games) / 100, 1)` times. We test this with a chi-square goodness-of-fit test.
 
 - $H_0$: all 100 squares are equally likely
 - $H_a$: at least some squares are more likely than others
 
 $$\chi^2 = \sum_{i=1}^{100} \frac{(O_i - E)^2}{E}, \qquad df = 100 - 1 = 99$$
 
-```{r chisq-squares}
-squares <- games %>% count(digit1, digit2)
+where $O_i$ is the number of times square $i$ has hit and $E$ is the number expected if all squares were equally likely.
+
+```{r test-squares}
+squares <- games %>% count(w_digit, l_digit)
 stopifnot(nrow(squares) == 100)
 
 test_squares <- chisq.test(squares$n)
-test_squares
 ```
 
-We reject $H_0$: $\chi^2(99) = `r round(test_squares$statistic, 1)`$. If all squares were equally likely, results this uneven would almost never happen by chance.
+We reject $H_0$ ($\chi^2(99) = `r round(test_squares$statistic, 1)`$, $p < 0.001$). If all squares were equally likely, results this uneven would almost never happen by chance.
 
-\newpage
+## Each Digit Alone
 
-## Test 2: Is Either Digit Uneven on Its Own?
+One explanation is that certain digits are simply more common. We test the winner's and loser's last digits separately, where $H_0$ is that all ten digits are equally likely ($df = 10 - 1 = 9$).
 
-$H_0$: each last digit (0-9) is equally likely, with $df = 10 - 1 = 9$.
-
-```{r chisq-single}
-test_winner <- chisq.test(table(games$digit1))
-test_loser  <- chisq.test(table(games$digit2))
-test_winner
-test_loser
+```{r test-digits}
+test_winner <- chisq.test(table(games$w_digit))
+test_loser  <- chisq.test(table(games$l_digit))
 ```
 
-We fail to reject $H_0$ for either digit (winner: $p = `r round(test_winner$p.value, 2)`$, loser: $p = `r round(test_loser$p.value, 2)`$). Neither shows a clear pattern on its own.
+We fail to reject $H_0$ for the winner's digit ($p = `r round(test_winner$p.value, 2)`$) or the loser's digit ($p = `r round(test_loser$p.value, 2)`$). Neither shows a clear pattern on its own.
 
-\newpage
+# Independence
 
-
-## Test 3: Are the Two Digits Related?
+If neither digit is uneven alone, the difference must come from how the two are paired.
 
 - $H_0$: the winner's and loser's last digits are independent
 - $H_a$: the two digits are related
 
-```{r chisq-digits}
-test_digits <- chisq.test(table(games$digit1, games$digit2))
-test_digits
+```{r test-independence}
+test_pairs <- chisq.test(table(games$w_digit, games$l_digit))
 ```
 
-They are: $\chi^2(81) = `r round(test_digits$statistic, 1)`$. Knowing the winner's last digit tells us something about the loser's.
+We reject $H_0$ ($\chi^2(81) = `r round(test_pairs$statistic, 1)`$, $p < 0.001$). Knowing the winner's last digit tells us something about the loser's. **Table 1** summarizes all four tests.
 
-\newpage
+```{r test-table, echo=FALSE}
+format_p <- function(p) ifelse(p < 0.001, "< 0.001", sprintf("%.2f", p))
+tests <- list(test_squares, test_winner, test_loser, test_pairs)
 
-## Conclusion
+data.frame(
+  question = c("Are all 100 squares equally likely?",
+               "Are the winner's digits equally likely?",
+               "Are the loser's digits equally likely?",
+               "Are the two digits independent?"),
+  statistic = sapply(tests, function(t) round(unname(t$statistic), 1)),
+  df        = sapply(tests, function(t) unname(t$parameter)),
+  p         = sapply(tests, function(t) format_p(t$p.value)),
+  answer    = sapply(tests, function(t) ifelse(t$p.value < 0.05, "No", "No evidence against it"))
+) %>%
+  knitr::kable(col.names = c("Question", "Chi-square", "df", "p", "Answer"),
+               align = "lrrrl", caption = "Chi-square tests of uniformity and independence")
+```
 
-The board is uneven, coming from how the two digits pair up (Test 3), not from either digit alone (Test 2).  The 100 squares are not equally likely:
+The board is uneven, and the unevenness comes from how the two digits pair up, not from either digit alone. These tests show that the pairing matters, but not why.
 
-- Neither the winner's nor the loser's digit shows a clear pattern alone
-- The two digits are not independent
+# The Digit Margin
 
-Tests in this report show that the pairing matters, but not exactly why.  Winning margins and the way basketball scores cluster would be the next place to look.
+<!-- Does the digit margin explain the pairing? Is anything left over once it is accounted for? -->
+
+# Why Digit Margins Are Uneven
+
+<!-- Literature: late-game strategy, fouling, holding for the last shot, rule changes -->
+
+# Competitive and Lopsided Matchups
+
+<!-- Boards side by side: seed gap of 12 or more, and everything else -->
+
+___
+
+# References {-}

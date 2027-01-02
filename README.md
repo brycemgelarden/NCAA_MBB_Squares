@@ -1,3 +1,8 @@
+---
+output:
+  pdf_document: default
+  html_document: default
+---
 # Pricing the Madness: The Fair Value of Every Square in an NCAA Men's Basketball Tournament Pool
 
 An analysis of NCAA Men's Basketball Tournament final scores, beginning in 1985, aiming to find the fair value of every square.
@@ -6,15 +11,14 @@ An analysis of NCAA Men's Basketball Tournament final scores, beginning in 1985,
 
 ## Reports
 
-| Report | Question |
-|:--|:--|
-| [00: Introduction](00/00_NCAA_MBB_Squares.pdf) | What is a squares pool, and why does pricing one need a model? |
+| Report |
+|:--|
+| [00: Introduction](00/00_NCAA_MBB_Squares.pdf) |
+| [01: Data and Descriptive Statistics](01/01_NCAA_MBB_Squares.pdf) |
+| [02: Uniformity and Dependence in Final Score Digits](02/02_NCAA_MBB_Squares.pdf) |
 
-## Data
 
-Scores for 1985-2025 come from [KStreet13's marchMadnessScores](https://github.com/kstreet13/marchMadnessScores) (MIT License, Copyright (c) 2025 Kelly Street). Scores for 2026 were entered by hand.
-
-To rebuild the data, open `NCAA_MBB_Squares.Rproj` and run `Data/preprocessing.R` (this requires the `dplyr` package)
+To rebuild the data, open `NCAA_MBB_Squares.Rproj` and run `Data/preprocessing.R` (`dplyr` package required)
 
 ## Author
 
